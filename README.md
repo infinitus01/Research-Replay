@@ -22,6 +22,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-26 | [Blood R1 — paged KV resize and vision-key lineage](cases/2026-12-26-blood-paged-kv-resize-lineage-r1/README.md) | Synthetic CPU contract | PASS (limited); native Metal/Mac HOLD |
 | 2026-12-26 | [KVBits R1 — independent affine-attention algebra](cases/2026-12-26-kvbits-affine-attention-r1/README.md) | Synthetic CPU math | PASS (limited); native GPU/model HOLD |
 
+| 2026-12-26 | [SelfForge R1 — paired evaluation receipt integrity](cases/2026-12-26-selfforge-receipt-integrity-r1/README.md) | Synthetic CPU decision contract | PASS (limited); actual model performance HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
