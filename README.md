@@ -1,0 +1,22 @@
+# Research-Replay｜公開研究驗算庫
+
+Reproducible research, independent verification, negative controls, benchmark data, and SHA-256 replay archives.
+
+本庫保存可公開的原始測試、固定條件、驗算程式及獨立重播證據，供讀者從 X 貼文追溯。每個案例獨立版本化，歷史證據不覆蓋。
+
+## 證據標準 / Evidence policy
+
+- **PASS**：凍結的測試條件下通過可重播驗收。不是對所有場景的保證。
+- **FAIL**：可核對的反例或不符合驗收條件。保留負結果。
+- **HOLD / UNKNOWN**：未驗證、缺資料，或目前不能作出結論。
+- 明確區分理論、合成 CPU、原生軟體、RTL 模擬及實機結果。
+- 包含上游固定版本、輸入、程式、基準與負對照、原始輸出及 SHA-256；每次後續修正另建版本。
+- 不公開私人資料、金鑰或未獲授權的原始資料。第三方檔案沿用其原始授權，各案例個別標示；本庫不宣稱替第三方授權。
+
+## 案例 / Cases
+
+| 日期 | 案例 | 證據層級 | 狀態 |
+|---|---|---|---|
+| 2026-12-26 | Leo R1 — distributed KV prefix lineage | Synthetic CPU contract | PASS (limited); native performance HOLD |
+
+研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
