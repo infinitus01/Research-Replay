@@ -19,6 +19,7 @@ Reproducible research, independent verification, negative controls, benchmark da
 |---|---|---|---|
 | 2026-12-26 | [Leo R1 — distributed KV prefix lineage](cases/2026-12-26-leo-prefix-lineage-r1/README.md) | Synthetic CPU contract | PASS (limited); native performance HOLD |
 | 2026-12-26 | [DSpark R1 — shard offset and token identity](cases/2026-12-26-dspark-shard-offset-r1/README.md) | Synthetic CPU contract | PASS (limited); native GPU HOLD |
+| 2026-12-26 | [Blood R1 — paged KV resize and vision-key lineage](cases/2026-12-26-blood-paged-kv-resize-lineage-r1/README.md) | Synthetic CPU contract | PASS (limited); native Metal/Mac HOLD |
 
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
