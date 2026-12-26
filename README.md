@@ -17,6 +17,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 日期 | 案例 | 證據層級 | 狀態 |
 |---|---|---|---|
-| 2026-12-26 | Leo R1 — distributed KV prefix lineage | Synthetic CPU contract | PASS (limited); native performance HOLD |
+| 2026-12-26 | [Leo R1 — distributed KV prefix lineage](cases/2026-12-26-leo-prefix-lineage-r1/README.md) | Synthetic CPU contract | PASS (limited); native performance HOLD |
 
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
+
+各案例提供完整驗算包及重播指令；大型二進位封存若無法透過 Releases 上傳，採無損文字編碼並附 SHA-256 還原驗證。/ Each case provides a lossless replay archive and integrity-checking instructions.
