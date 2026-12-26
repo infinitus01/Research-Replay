@@ -25,6 +25,7 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-26 | [SelfForge R1 — paired evaluation receipt integrity](cases/2026-12-26-selfforge-receipt-integrity-r1/README.md) | Synthetic CPU decision contract | PASS (limited); actual model performance HOLD |
 | 2026-12-26 | [vLLM EC R1 — pending-save observability](cases/2026-12-26-ec-pending-save-observability-r1/README.md) | Synthetic CPU contract | PASS (limited); native GPU/transport HOLD |
 | 2026-12-26 | [Docling R1 — Excel pivot cache isolation](cases/2026-12-26-docling-pivot-cache-isolation-r1/README.md) | Source helper + installed openpyxl | PASS (limited); native conversion/performance HOLD |
+| 2026-12-26 | [ORCHID R1 — joint posterior semantics](cases/2026-12-26-orchid-posterior-semantics-r1/README.md) | Installed pycalphad 0.12.1 + synthetic CPU | PASS (limited); real material posterior HOLD |
 
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
