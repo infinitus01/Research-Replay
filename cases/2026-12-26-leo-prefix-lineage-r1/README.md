@@ -19,7 +19,7 @@ Negative control: once local parent-chain validation is enforced, the terminal-o
 
 ## 下載及重播 / Download and replay
 
-本案的 ZIP 使用 Base64 **無損保存**在 GitHub，避免二進位檔上傳受限。直接下載 [archive.zip.b64](archive.zip.b64) 與 [restore.py](restore.py) 至同一資料夾；或者從專案首頁 Code → Download ZIP 下載完整儲存庫再進入本案例目錄。使用 Python 3（僅標準函式庫，無需安裝模型或 GPU）。
+**直接下載原始 [archive.zip](archive.zip)**（689,402 bytes，已核原始 ZIP SHA-256 相同）。解壓後進入 `20261226_1630_leo_prefix`，執行 `python review.py` 及 `python ROOT_AUDIT.py`。亦保留前版無損 Base64 及還原工具作備援：下載 [archive.zip.b64](archive.zip.b64) 與 [restore.py](restore.py) 至同一資料夾，執行下列指令；使用 Python 3 僅標準函式庫，無需安裝模型或 GPU。
 
 ```sh
 python restore.py

@@ -21,4 +21,4 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
-各案例提供完整驗算包及重播指令；大型二進位封存若無法透過 Releases 上傳，採無損文字編碼並附 SHA-256 還原驗證。/ Each case provides a lossless replay archive and integrity-checking instructions.
+各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
