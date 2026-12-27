@@ -93,6 +93,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 2026-12-28 | [SGLang R1 — packed MoE BF16 payload isolation](cases/2026-12-28-sglang-packed-moe-bf16-payload-isolation-r1/README.md) | Source-derived CPU integer semantics + independent raw-byte oracle | PASS (limited); 262,144→0 ID mismatches in 524,288 patterns; native GPU/NaN reachability HOLD |
 
+| 2026-12-28 | [OCCT R1 — STEP trim angular unit contract](cases/2026-12-28-occt-step-rectangular-trim-angle-units-r1/README.md) | Source-derived CPU + Decimal physical-unit oracle | PASS (limited); 750→0 endpoint/width errors in 1,350 cases; native STEP geometry HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
