@@ -87,6 +87,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 2026-12-28 | [Open3D R1 — RGBD stride projection provenance](cases/2026-12-28-open3d-rgbd-stride-projection-provenance-r1/README.md) | Source-derived CPU + dense raster and reverse-projection oracle | PASS (limited); 14,400 cases, 960 color-step mismatch and 1,488 compressed coordinate counterexamples; native HOLD |
 
+| 2026-12-28 | [SGLang Split-KV R1 — empty-state and offset contract](cases/2026-12-28-sglang-splitkv-empty-state-offset-contract-r1/README.md) | Source-derived CPU Float32 + exact Fraction/Decimal and integer oracle | PASS (limited); 212→0 numeric mismatches in 1,225 cases; 11,922 symbolic offsets, native GPU HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
