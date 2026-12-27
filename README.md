@@ -49,6 +49,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 2026-12-27 | [Warp R2 — particle integration and precision](cases/2026-12-27-warp-particle-integration-precision-r2/README.md) | NumPy CPU plus independent scalar RK4 and energy audit | PASS (limited convergence); float32 gate FAIL; native Warp/GPU HOLD |
 
+| 2026-12-27 | [llama.cpp schema R1 — forbidden-key prefix](cases/2026-12-27-llama-schema-forbidden-key-prefix-r1/README.md) | Pinned source-derived grammar + independent string recognizer and trie model | PASS (limited); prefix rejection reproduced; native GBNF/JSON HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
