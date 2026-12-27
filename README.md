@@ -85,6 +85,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 2026-12-28 | [SGLang R2 — RTX 3090 count allocation](cases/2026-12-28-sglang-lazy-count-gpu-r2/README.md) | Source-derived actual PyTorch CUDA tensor test + CPU Counter | PASS (limited); 296.75 MiB active saving, 8192 checks × 2 replay; native SGLang HOLD |
 
+| 2026-12-28 | [Open3D R1 — RGBD stride projection provenance](cases/2026-12-28-open3d-rgbd-stride-projection-provenance-r1/README.md) | Source-derived CPU + dense raster and reverse-projection oracle | PASS (limited); 14,400 cases, 960 color-step mismatch and 1,488 compressed coordinate counterexamples; native HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
