@@ -42,6 +42,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-27 | [scikit-image RAG R1 — boundary lineage](cases/2026-12-27-rag-boundary-lineage-r1/README.md) | Pinned source AST + restricted Graph adapter + independent exact quotient | PASS (limited); native NetworkX/scikit-image/performance HOLD |
 
 | 2026-12-27 | [llama.cpp Vulkan R1 — gated delta reduction](cases/2026-12-27-llama-vulkan-gated-delta-reduction-r1/README.md) | Exact CPU recurrence + explicit binary32 model + independent audit | PASS (exact); bitwise equality FAIL in model; native Vulkan/throughput HOLD |
+ 
+| 2026-12-27 | [SciPy cut_tree R1 — merge interference](cases/2026-12-27-scipy-cut-tree-merge-interference-r1/README.md) | Pinned AST subset + explicit mock policies + independent static/symbolic audit | PASS (limited); merged NameError; native clustering/backend/performance HOLD |
 
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
