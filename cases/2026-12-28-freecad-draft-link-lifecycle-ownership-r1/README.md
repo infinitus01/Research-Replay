@@ -1,0 +1,10 @@
+# FreeCAD R1 — Draft Link lifecycle ownership
+
+- Original project: [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD).
+- Original open issue: [#35298](https://github.com/FreeCAD/FreeCAD/issues/35298).
+- Frozen source snapshot: [e7084887](https://github.com/FreeCAD/FreeCAD/commit/e7084887c22f6683a5fc7242f227f1dc1064219f). This snapshot is not proven affected or fixed.
+- Test: 12,288 bounded synthetic combinations of group membership, deletion mode, owner match, eligibility, and distinct identity. In the source-derived model, the old deletion rule violates the proposed exclusive-disposable permission contract in 3,292 cases (4,096 deletions), including 2,752 cases with protected original/external identities. Candidate: 0 mismatches against the explicit finite oracle. Name-based and blanket-retain mutations expose separate failures. Independent root set oracle matches all 12,288 rows across seven outcome columns; clean normal and optimized replays match exactly.
+- **PASS (bounded contract); HOLD (native FreeCAD, actual issue cause, recursive teardown and visibility).** Installed headless FreeCAD 1.0.0 could import Part, but Draft required unavailable PySide; no document-level reproduction or patch is claimed. Counts are enumerated cases, not real-world failure rates.
+- [Download archive.zip](archive.zip), 124,208 bytes, SHA-256 `438a1b3b65c5c1d6fe2e822dc5a8c7999754cce55e9f1d79ff8ced9dd228e193`.
+- Reproduction: extract archive, verify outer SHA256SUMS, extract primary.zip to a fresh directory, then run `python verify.py .`, `python -O verify.py .`, `python run.py replay.jsonl > replay_summary.json`, `python -O run.py replay_O.jsonl > replay_summary_O.json`, and compare to frozen raw.jsonl and summary.json; run `python audit.py` for the independent set results. Outer root oracle: `python root_oracle.py fresh_root.csv`; compare with root_raw.csv. On Windows use `Get-FileHash archive.zip -Algorithm SHA256` and `fc.exe /b`; Linux use sha256sum and cmp.
+- Original source references and license are retained as receipts; no upstream patch or native performance claim.
