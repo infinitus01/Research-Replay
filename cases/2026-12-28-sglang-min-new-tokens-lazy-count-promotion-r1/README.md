@@ -1,0 +1,10 @@
+# SGLang R1 — lazy count promotion for min-new-tokens
+
+- Original project: [sgl-project/sglang](https://github.com/sgl-project/sglang).
+- Open proposed PR [#62137](https://github.com/sgl-project/sglang/pull/62137).
+- Frozen base [486d0b45](https://github.com/sgl-project/sglang/commit/486d0b45cd6ce635bb70a881a9c82084e93ccb0d), proposed head [69baf6f1](https://github.com/FrogEye22/sglang/commit/69baf6f16844db971ea1d056c5f04947d8e11880).
+- Scope: a finite source-derived CPU model, exactly 4,096 acceptance keys with both batch orders, 312 reset keys and 416 promotion keys. Dense/lazy compared with exact semantic oracle; zero mismatch in the frozen domain. Delayed replay and allocate-only-on-growth mutants fail (184 and 104 promotion keys); omission of verify allocation fails 208, premature free fails 416. Independent root performed 16,384 acceptance branch checks, 624 reset, 832 promotion using Counter and Fraction.
+- Logical allocation example: 512×151936×4 bytes = 311,164,928 B = 296.75 MiB for a dense count table. A min-length-only path can defer that logical allocation; this is a formula, not an actual memory measurement or a speed claim.
+- **PASS (bounded model); HOLD (native SGLang, PyTorch/CUDA/graph, actual VRAM/performance, and general production correctness).** All counts are enumerated test cases, not real-world rates. Source files reproduced unmodified under included Apache-2.0 license; no upstream modification.
+- [Download archive.zip](archive.zip), 185,805 bytes, SHA-256 `f3b27c75039aff3cb8c0e3363faf4bf7e3d9533e79e30a686020e6ef3b538210`.
+- Reproduction: verify outer SHA256SUMS, extract primary.zip to a fresh directory, `python verify.py .`, `python -O verify.py .`, `python run.py replay.jsonl > replay_summary.json`, `python -O run.py replay_O.jsonl > replay_summary_O.json`; compare to raw.jsonl / summary.json. Run `python audit.py` and compare independent_formula.json. From the outer archive, run `python root_oracle.py PATH_TO_RAW_JSONL` and compare root_summary.json. Use `sha256sum`/ `cmp` on Linux or `Get-FileHash`/ `fc.exe /b` on Windows.
