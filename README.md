@@ -114,3 +114,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-28 | [SymPy Hadamard R1 — axis namespace orientation](cases/2026-12-28-sympy-hadamard-axis-namespace-r1/README.md) | 64 axis pairs, 2,187 exact matrices, independent expanded sum and installed-version diagnostic | PASS (limited); old 16→0 wrong orientations and 1,134→0 numeric mismatches; native pinned HOLD, PR unmerged |
 
 | 2026-12-28 | [OpenCV R1 — REDUCE_L2 intermediate range](cases/2026-12-28-opencv-reduce-l2-intermediate-range-r1/README.md) | Source-derived scalar CPU + independent exact midpoint oracle | PASS (limited); old 1,554→0 gate failures among 3,072; native dispatch/perf HOLD |
+
+| 2026-12-28 | [NVIDIA Warp R1 — scaled BSR transpose metadata](cases/2026-12-28-warp-bsr-scaled-transpose-contract-r1/README.md) | Source-derived finite CPU + independent dense-index oracle | PASS (limited); old 3,072→0 missing property among 11,520; native Warp/CUDA HOLD, PR unmerged |
