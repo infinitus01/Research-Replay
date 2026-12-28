@@ -126,3 +126,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-28 | [Markov lumpability R1 — state reconstruction and history](cases/2026-12-28-markov-lumpability-error-bound-r1/README.md) | Finite exact rational CPU + independent integer matrix/path oracle | PASS (bounded 15,925); identical marginals, unequal histories; controlled and hardware HOLD |
 
 | 2026-12-28 | [CH-JEPA R1 — coordinate authority](cases/2026-12-28-chjepa-coordinate-authority-r1/README.md) | Read-only source audit + synthetic observation/coordinate oracle | PASS (bounded 4,560); 600 indistinguishable pairs; native DROID and coordinate provenance HOLD |
+
+| 2026-12-28 | [llama.cpp R1 — partial stop at terminal budget](cases/2026-12-28-llamacpp-partial-stop-limit-stream-contract-r1/README.md) | Source-derived ASCII contract + independent prefix oracle | PASS (bounded 46,800; old 8,067 omissions, candidate 0; stream equality alone insufficient); native HOLD |
