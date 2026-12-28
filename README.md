@@ -132,3 +132,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-28 | [glTF-Blender-IO R1 — animation pointer identity](cases/2026-12-28-gltf-animation-pointer-identity-r1/README.md) | Source-derived CPU + independent RFC token/identity oracle | PASS (9,372 bounded cases: old joint failures 7,920, candidate 0; 864 wrong resolved IDs); native HOLD |
 
 | 2026-12-28 | [MLX-LM R1 — sampled-token logprobs identity](cases/2026-12-28-mlx-lm-sampled-token-logprobs-identity-r1/README.md) | Source-derived CPU + independent direct ID/score oracle | PASS (bounded 15,424 cases: old wrong main 11,568, candidate 0); native MLX/HTTP/GPU HOLD, PR unmerged |
+
+| 2026-12-29 | [V-JEPA2 R1 — monitored sampling weight transparency](cases/2026-12-29-vjepa2-monitored-sampling-weight-transparency-r1/README.md) | Source-derived CPU + independent exact Fraction oracle | PASS (37,440 bounded cases: old monitored 18,720 blocked, candidate 0; wrong rank stride 25,904); native DataLoader/GPU HOLD, PR unmerged |
