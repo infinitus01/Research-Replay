@@ -136,3 +136,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [V-JEPA2 R1 — monitored sampling weight transparency](cases/2026-12-29-vjepa2-monitored-sampling-weight-transparency-r1/README.md) | Source-derived CPU + independent exact Fraction oracle | PASS (37,440 bounded cases: old monitored 18,720 blocked, candidate 0; wrong rank stride 25,904); native DataLoader/GPU HOLD, PR unmerged |
 
 | 2026-12-29 | [vLLM R1 — synthetic rejection empty residual](cases/2026-12-29-vllm-synthetic-rejection-empty-residual-r1/README.md) | Source-derived integer CPU + independent frozen reference | PASS (bounded 28,704 eligible: old 378 identity/198 forbidden support, candidate 0; native distribution/GPU HOLD, PR closed unmerged) |
+
+| 2026-12-29 | [SymPy R1 — regular polygon affine-scale orientation](cases/2026-12-29-sympy-regular-polygon-affine-scale-orientation-r1/README.md) | Source-derived exact CPU + independent cyclotomic affine vertices/shoelace | PASS (14,400 bounded cases: old joint failures 11,040, pinned candidate 0; 7,200 legitimate cyclic starting-index changes); native/latest PR HOLD |
