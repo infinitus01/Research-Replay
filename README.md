@@ -112,3 +112,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
 
 | 2026-12-28 | [SymPy Hadamard R1 — axis namespace orientation](cases/2026-12-28-sympy-hadamard-axis-namespace-r1/README.md) | 64 axis pairs, 2,187 exact matrices, independent expanded sum and installed-version diagnostic | PASS (limited); old 16→0 wrong orientations and 1,134→0 numeric mismatches; native pinned HOLD, PR unmerged |
+
+| 2026-12-28 | [OpenCV R1 — REDUCE_L2 intermediate range](cases/2026-12-28-opencv-reduce-l2-intermediate-range-r1/README.md) | Source-derived scalar CPU + independent exact midpoint oracle | PASS (limited); old 1,554→0 gate failures among 3,072; native dispatch/perf HOLD |
