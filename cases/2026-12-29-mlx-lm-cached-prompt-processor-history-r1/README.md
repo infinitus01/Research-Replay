@@ -1,0 +1,9 @@
+# MLX-LM R1 — cached prompt processor history
+
+Original project: [MLX-LM](https://github.com/ml-explore/mlx-lm), [PR #2223](https://github.com/ml-explore/mlx-lm/pull/2223), [pinned base](https://github.com/ml-explore/mlx-lm/commit/bd0c171d51c5791b9640688ae23b915cf3fdf4b5), [pinned candidate](https://github.com/faizanamer123/mlx-lm/commit/ca8b935815b957fd33ccadcfc047d1bc544f8937). Open/unmerged at inspection, MIT source license included.
+
+**Source-derived finite CPU test, not native MLX inference.** Original prompt identities, cache prefix lengths, prefill chunk widths, ordinary and first speculative iterations, two deterministic mock-sampling profiles. 29,538 scenarios and 108,306 callbacks per variant. Old 23,004 failing scenarios / 84,348 wrong histories; candidate 0. Appending prefix in the wrong order: 22,356 failing scenarios. No first-target trim: 19,692. A synthetic repetition-penalty case changes argmax with the wrong history. Frozen independent prompt+mock output oracle, 8×108,306=866,448 callback comparisons, normal and optimized replays match raw SHA-256. This verifies supplied prefix identity under finite scope only; later speculative rewinds, real KV cache validity, quantized/vision inputs, model quality and speed remain HOLD. The PR author's native tests were not run here; counts are enumerated cases, not real fault rates.
+
+Download [archive.zip](archive.zip) (103,752 bytes); SHA-256 `a68c134d4b8f6b1c719633d674a86b3c821527c70dd98f8e85268815cf3e40e3`. Extract, run `python replay.py` (Python 3, Windows/Linux). Compact archive contains exact source pins and MIT license, scripts, controls, summary, independent comparison, raw output hashes and manifest. Regenerate all 236,304 raw rows byte-for-byte locally.
+
+快取存在不表示處理器讀到完整有序歷史；修正版有限 CPU 探針 PASS，原生 MLX 與實際模型仍 HOLD。
