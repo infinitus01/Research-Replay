@@ -122,3 +122,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-28 | [MuJoCo R1 — heightfield vertical-prism witness](cases/2026-12-28-mujoco-heightfield-vertical-prism-witness-r1/README.md) | Source-derived exact geometry + independent barycentric/altitude oracle | PASS (limited); 6,870 old accepts rejected by added witness gate among 30,000; native collision HOLD, PR unmerged |
 
 | 2026-12-28 | [Phonopy QHA R1 — tabulated free-energy derivative](cases/2026-12-28-phonopy-qha-tabulated-free-energy-derivative-r1/README.md) | Source-derived CPU + independent exact Lagrange oracle | PASS (stored arithmetic 1,620/1,620); 12 F32-storage Cv sign reversals; native QHA/DFT HOLD, PR merged |
+
+| 2026-12-28 | [Markov lumpability R1 — state reconstruction and history](cases/2026-12-28-markov-lumpability-error-bound-r1/README.md) | Finite exact rational CPU + independent integer matrix/path oracle | PASS (bounded 15,925); identical marginals, unequal histories; controlled and hardware HOLD |
