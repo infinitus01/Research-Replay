@@ -118,3 +118,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-28 | [NVIDIA Warp R1 — scaled BSR transpose metadata](cases/2026-12-28-warp-bsr-scaled-transpose-contract-r1/README.md) | Source-derived finite CPU + independent dense-index oracle | PASS (limited); old 3,072→0 missing property among 11,520; native Warp/CUDA HOLD, PR unmerged |
 
 | 2026-12-28 | [NumPy R1 — quadratic small-root contract](cases/2026-12-28-numpy-quadratic-small-root-contract-r1/README.md) | Source-derived binary64 CPU + independent exact-coefficient oracle | PASS (limited); candidate 740/740, installed old diagnostic 566/740; stress controls 9 PASS / 1 FAIL / 3 HOLD; native pinned HOLD, PR closed unmerged |
+
+| 2026-12-28 | [MuJoCo R1 — heightfield vertical-prism witness](cases/2026-12-28-mujoco-heightfield-vertical-prism-witness-r1/README.md) | Source-derived exact geometry + independent barycentric/altitude oracle | PASS (limited); 6,870 old accepts rejected by added witness gate among 30,000; native collision HOLD, PR unmerged |
