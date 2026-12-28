@@ -142,3 +142,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [Ollama R1 — collate retry input identity](cases/2026-12-29-ollama-collate-retry-input-identity-r1/README.md) | Source-derived CPU + independent frozen run-partition oracle | PASS (32,760 bounded calls per variant: old 4,158 first inputs mutated, 12,474 later content failures; candidate 0); native Go/model HOLD |
 
 | 2026-12-29 | [MLX-LM R1 — cached prompt processor history](cases/2026-12-29-mlx-lm-cached-prompt-processor-history-r1/README.md) | Source-derived CPU + frozen independent prompt-prefix oracle | PASS (29,538 scenarios, old 23,004 failures, candidate 0; 108,306 callbacks per variant); native MLX/KV/model HOLD |
+
+| 2026-12-29 | [SymPy R1 — affine rank exact-coordinate contract](cases/2026-12-29-sympy-affine-rank-exact-coordinate-contract-r1/README.md) | Source-derived exact CPU + frozen homogeneous-minor oracle | PASS (3,426 labelled cases, old threshold 1,416 wrong, pinned candidate 0; float difference 60/180 stored binary64 wrong); native/merged head HOLD |
