@@ -124,3 +124,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-28 | [Phonopy QHA R1 — tabulated free-energy derivative](cases/2026-12-28-phonopy-qha-tabulated-free-energy-derivative-r1/README.md) | Source-derived CPU + independent exact Lagrange oracle | PASS (stored arithmetic 1,620/1,620); 12 F32-storage Cv sign reversals; native QHA/DFT HOLD, PR merged |
 
 | 2026-12-28 | [Markov lumpability R1 — state reconstruction and history](cases/2026-12-28-markov-lumpability-error-bound-r1/README.md) | Finite exact rational CPU + independent integer matrix/path oracle | PASS (bounded 15,925); identical marginals, unequal histories; controlled and hardware HOLD |
+
+| 2026-12-28 | [CH-JEPA R1 — coordinate authority](cases/2026-12-28-chjepa-coordinate-authority-r1/README.md) | Read-only source audit + synthetic observation/coordinate oracle | PASS (bounded 4,560); 600 indistinguishable pairs; native DROID and coordinate provenance HOLD |
