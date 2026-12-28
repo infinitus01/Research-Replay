@@ -97,6 +97,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 2026-12-28 | [NumPy R1 — mixed dtype isin identity](cases/2026-12-28-numpy-isin-mixed-dtype-identity-r1/README.md) | Source-derived CPU + installed NumPy 2.3.5 + independent exact-value oracle | PASS (limited); 1,216→0 incorrect calls in 2,880; candidate PR unmerged, pinned native HOLD |
 
+| 2026-12-28 | [Trimesh R1 — fixed-mass URDF inertia scale](cases/2026-12-28-trimesh-urdf-fixed-mass-inertia-scale-r1/README.md) | Source-derived exact CPU + independent 27-point quadrature | PASS (limited); 1,620→0 row mismatches among 1,944 cases; native export HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
