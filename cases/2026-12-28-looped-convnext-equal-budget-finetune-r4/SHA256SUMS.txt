@@ -1,0 +1,1 @@
+4c9164e05079d3bc888cef3655520f405a90754132c7cec5f2aff77d2b06c18c  LoopedConvNeXt_R4_public.zip

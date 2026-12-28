@@ -99,6 +99,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 2026-12-28 | [Trimesh R1 — fixed-mass URDF inertia scale](cases/2026-12-28-trimesh-urdf-fixed-mass-inertia-scale-r1/README.md) | Source-derived exact CPU + independent 27-point quadrature | PASS (limited); 1,620→0 row mismatches among 1,944 cases; native export HOLD |
 
+| 2026-12-28 | [Looped ConvNeXt R4 — equal-budget fine-tuning](./cases/2026-12-28-looped-convnext-equal-budget-finetune-r4/README.md) | Native RTX 3090 fine-tuning + independent prediction/actual-stop replay + CPU accounting | PASS (limited); fixed2 201/250 vs mixed adaptive198/250; skill margin FAIL, independent blind evaluation HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
