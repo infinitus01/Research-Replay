@@ -103,6 +103,8 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 | 2026-12-28 | [SciPy R1 — principal angle mask ordering](cases/2026-12-28-scipy-subspace-angle-mask-order-r1/README.md) | Pinned source-derived IEEE64 + independent rank/atan2 oracle; installed native diagnostic separately | PASS (limited); old1997 general/2295 full gate, fixed0 among3875; pinned native HOLD |
 
+| 2026-12-28 | [FreeCAD R1 — PartDesign scoped purge](cases/2026-12-28-freecad-partdesign-scoped-purge-r1/README.md) | Fixed source-derived CPU state model + closed-form and independent bitmask check | PASS (limited); 582→0 behavior mismatches in 1,536 cases, 434 with same heights; native GUI/OCC HOLD |
+
 研究與社群觀點分離；未完成的實機驗證不應被描述為實測效能。
 
 各案例優先提供直接下載原始 ZIP 與 SHA-256 驗證，必要時保留無損文字編碼備援。/ Each case provides a lossless replay archive and integrity-checking instructions.
