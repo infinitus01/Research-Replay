@@ -146,3 +146,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [SymPy R1 — affine rank exact-coordinate contract](cases/2026-12-29-sympy-affine-rank-exact-coordinate-contract-r1/README.md) | Source-derived exact CPU + frozen homogeneous-minor oracle | PASS (3,426 labelled cases, old threshold 1,416 wrong, pinned candidate 0; float difference 60/180 stored binary64 wrong); native/merged head HOLD |
 
 | 2026-12-29 | [Warp R1 — deterministic half accumulation](cases/2026-12-29-warp-deterministic-half-accumulation-contract-r1/README.md) | Source-derived CPU + fixed-unit dyadic oracle | PASS (3,564 bounded rows, old 1,035 mismatches, candidate 0; two separate cancellation controls still fail FP32); native CUDA/Warp HOLD |
+
+| 2026-12-29 | [pymatgen R1 — scattering parameter authority and numerical resolution](cases/2026-12-29-pymatgen-scattering-parameter-authority-r1/README.md) | Source-derived CPU + separate Decimal80 oracle | PASS stable 594 keys × 6; strict float64 Cl sign FAIL 1 and direct TEM 36/360 diagnostics FAIL; original paper/native/latest head HOLD |
