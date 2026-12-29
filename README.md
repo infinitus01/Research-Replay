@@ -178,3 +178,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [NumPy unwrap accumulation precision R1](cases/2026-12-29-numpy-unwrap-accumulation-precision-r1/) — 39,552 labeled histories, 296,688 observations; old 3,042 wrong finite values, candidate 0; 18 overflow HOLD, native NumPy HOLD.
 
 - [FPGA abstract capacity/version contract R1](cases/2026-12-29-fpga-abstract-capacity-version-contract-r1/) — nine finite CPU replays; request/epoch/lane identity and capacity checks, 188 same-data wrong-tag results under injected early valid, hardware HOLD.
+
+- [OpenCV convertTo width invariance R1](cases/2026-12-29-opencv-convert-width-invariance-r1/) — 43,252 source-derived observations; vector-grid 2,984 post-saturation mismatches, 67 raw errors masked, scalar and ideal FP64 0; native HOLD.

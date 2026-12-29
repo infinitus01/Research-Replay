@@ -1,0 +1,13 @@
+# OpenCV convertTo width invariance R1
+Source-derived finite CPU model, not native OpenCV or a patch.
+
+- Original project: [OpenCV](https://github.com/opencv/opencv)
+- Reporter issue: [#32070](https://github.com/opencv/opencv/issues/32070)
+- Fixed source: [f7b7576188f56055e9f9fcf06c5a0b26eb8456ec](https://github.com/opencv/opencv/blob/f7b7576188f56055e9f9fcf06c5a0b26eb8456ec/modules/core/src/convert_scale.simd.hpp#L80-L113) (blob 374184e5f637975240e0424c0a22380d1702d125). Apache-2.0 upstream LICENSE independently read, no upstream source included. Source defines 64f→8u through cvt_32f, float coefficients, vector float load/FMA and scalar double input multiply/add. The issue's native behavior is author-reported, not our experiment.
+- Domain: exact binary64 inputs base=±2^e, e=0,8,16,23,24,25,28,31,32,33,40; integer delta -2..260, a=1,b=−base. All coefficients exactly representable FP32. Vector model quantizes source and subtracts in FP32; scalar retains f64 input. Independent integer nearest-even oracle predicts quantization and exact clip(delta,0,255). Source-like out-of-place lanes 4/8/16, two-lane blocks and final overlap, widths 1/7/8/15/16/17/31/32/33; three fixed patterns.
+- Results: 43,252 position/scalar observations. Grid scalar 0/5,786 wrong; vector branch 2,984/5,786 wrong after saturation, 3,051 raw intermediate wrong incl 67 masked by saturation. 1,782 width-labelled rows, 31,680 element observations, 4,944 invalid values across model widths; 5,148 positions intentionally overlapped by tail handling across rows. Ideal full f64 candidate 0 wrong; not an actual upstream patch.
+- Witness: for base=2^32, delta 255, binary64 subtract gives 255 but FP32 source rounds to base, so raw=0 and result 0. Delta 256 is a tie to even (same 0); delta257 becomes 512 and saturates to255, hiding raw error with correct final byte. The same identical input can differ across modeled widths when route changes. This is not a universal dispatch claim.
+- HOLD: native dispatch, CPU specific rounding/intrinsics, FMA differences for other coefficients, NaN/Inf, in-place type changes, actual OpenCV performance. No native library invoked.
+- Replay: Python 3 stdlib. First run python oracle.py, python primary.py; compare actual.csv and expected.csv exactly. The frozen SHA256 expected.csv is 37f66d6fc13607c84923e8429c2f3fc50318d557018175f33118e4b21352adda. Run python -O primary.py and again compare output SHA256. All zero comparison differences in both modes; exact independent integer vs IEEE struct model. python replay.py implements the checks.
+
+[Compact replay ZIP](OpenCV_ConvertWidth_R1_Compact.zip) — SHA-256 `c2804dc3a0ad27c04edd646a33d68d75ad2ebb56126bff5a2954bbe76cee2664` (6,960 bytes).
