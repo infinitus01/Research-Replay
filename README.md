@@ -172,3 +172,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [Belady FIFO anomaly R1](cases/2026-12-29-belady-fifo-anomaly-r1/README.md) | Independent finite page-cache CPU model | PASS 136 DP cells and 22,980 canonical traces; FIFO 3→4 misses 9→10 at 12 references, 11→13 at 16; native timing HOLD |
 
 - [ONNX AveragePool ceil padding R1](cases/2026-12-29-onnx-averagepool-ceil-padding-r1/) — 8,681 source-derived exact CPU cases; native runtime HOLD.
+
+- [llama.cpp Jinja UTF-8 empty replace R1](cases/2026-12-29-llamacpp-jinja-utf8-empty-replace-r1/) — 126,045 source-derived CPU cases; old 73,520 invalid UTF-8 outputs, candidate 0; native runtime HOLD.
