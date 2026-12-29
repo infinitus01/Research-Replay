@@ -154,3 +154,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [vLLM HiSparse R1 — restored prompt admission cap](cases/2026-12-29-vllm-hisparse-restored-admission-cap-r1/README.md) | Source-derived CPU + independent page-set oracle | PASS (14,400 labeled cases; candidate reduces demand in 768; 1,812 capacity decisions change); native scheduler/liveness/GPU HOLD |
 
 | 2026-12-29 | [DeepMD ASE R1 — model input cache identity](cases/2026-12-29-deepmd-ase-model-input-cache-identity-r1/README.md) | Source-derived CPU + immutable identity oracle | PASS 49,152 timepoints: old stale 19,538 (893 same-value), candidate 0; native DeepMD/ASE/GPU HOLD |
+
+| 2026-12-29 | [llama.cpp R1 — GGUF shard alignment contract](cases/2026-12-29-llamacpp-gguf-shard-alignment-contract-r1/README.md) | Source-derived byte-level CPU + independent offset oracle | PASS 1,728 filesets; old 654 fail, 1,134 silent wrong tensors; candidate 0; native GGUF/model HOLD |
