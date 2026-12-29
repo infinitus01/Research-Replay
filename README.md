@@ -158,3 +158,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [llama.cpp R1 — GGUF shard alignment contract](cases/2026-12-29-llamacpp-gguf-shard-alignment-contract-r1/README.md) | Source-derived byte-level CPU + independent offset oracle | PASS 1,728 filesets; old 654 fail, 1,134 silent wrong tensors; candidate 0; native GGUF/model HOLD |
 
 | 2026-12-29 | [MuJoCo sysid R1 — named-state time offset](cases/2026-12-29-mujoco-sysid-state-mapping-time-offset-r1/README.md) | Source-derived CPU + pre-frozen semantic column oracle | PASS 2,304 layouts; old wrong identity 2,304 (864 same-value), candidate 0; native MuJoCo HOLD |
+
+| 2026-12-29 | [h5py R1 — variable-length numeric byte-order identity](cases/2026-12-29-h5py-vlen-numeric-byteorder-identity-r1/README.md) | Source-derived CPU + independent IEEE and integer oracle | PASS 4,368 cases; old 2,184 identity failures (172 same-value), candidate 0; native HDF5/NumPy HOLD |
