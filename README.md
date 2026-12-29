@@ -174,3 +174,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [ONNX AveragePool ceil padding R1](cases/2026-12-29-onnx-averagepool-ceil-padding-r1/) — 8,681 source-derived exact CPU cases; native runtime HOLD.
 
 - [llama.cpp Jinja UTF-8 empty replace R1](cases/2026-12-29-llamacpp-jinja-utf8-empty-replace-r1/) — 126,045 source-derived CPU cases; old 73,520 invalid UTF-8 outputs, candidate 0; native runtime HOLD.
+
+- [NumPy unwrap accumulation precision R1](cases/2026-12-29-numpy-unwrap-accumulation-precision-r1/) — 39,552 labeled histories, 296,688 observations; old 3,042 wrong finite values, candidate 0; 18 overflow HOLD, native NumPy HOLD.
