@@ -160,3 +160,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [MuJoCo sysid R1 — named-state time offset](cases/2026-12-29-mujoco-sysid-state-mapping-time-offset-r1/README.md) | Source-derived CPU + pre-frozen semantic column oracle | PASS 2,304 layouts; old wrong identity 2,304 (864 same-value), candidate 0; native MuJoCo HOLD |
 
 | 2026-12-29 | [h5py R1 — variable-length numeric byte-order identity](cases/2026-12-29-h5py-vlen-numeric-byteorder-identity-r1/README.md) | Source-derived CPU + independent IEEE and integer oracle | PASS 4,368 cases; old 2,184 identity failures (172 same-value), candidate 0; native HDF5/NumPy HOLD |
+
+| 2026-12-29 | [OpenCV PCA R1 — retained variance count](cases/2026-12-29-opencv-pca-retained-variance-count-r1/README.md) | Source-derived CPU + independent exact integer oracle | PASS 21,648 grid cases; old 7,128 count failures (5,676 shortfalls), candidate 0; finite precision counterexample; native OpenCV HOLD |
