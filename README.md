@@ -156,3 +156,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [DeepMD ASE R1 — model input cache identity](cases/2026-12-29-deepmd-ase-model-input-cache-identity-r1/README.md) | Source-derived CPU + immutable identity oracle | PASS 49,152 timepoints: old stale 19,538 (893 same-value), candidate 0; native DeepMD/ASE/GPU HOLD |
 
 | 2026-12-29 | [llama.cpp R1 — GGUF shard alignment contract](cases/2026-12-29-llamacpp-gguf-shard-alignment-contract-r1/README.md) | Source-derived byte-level CPU + independent offset oracle | PASS 1,728 filesets; old 654 fail, 1,134 silent wrong tensors; candidate 0; native GGUF/model HOLD |
+
+| 2026-12-29 | [MuJoCo sysid R1 — named-state time offset](cases/2026-12-29-mujoco-sysid-state-mapping-time-offset-r1/README.md) | Source-derived CPU + pre-frozen semantic column oracle | PASS 2,304 layouts; old wrong identity 2,304 (864 same-value), candidate 0; native MuJoCo HOLD |
