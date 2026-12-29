@@ -164,3 +164,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [OpenCV PCA R1 — retained variance count](cases/2026-12-29-opencv-pca-retained-variance-count-r1/README.md) | Source-derived CPU + independent exact integer oracle | PASS 21,648 grid cases; old 7,128 count failures (5,676 shortfalls), candidate 0; finite precision counterexample; native OpenCV HOLD |
 
 | 2026-12-29 | [vLLM R1 — partial first-block auxiliary row lineage](cases/2026-12-29-vllm-aux-partial-first-block-lineage-r1/README.md) | Source-derived CPU + independent row/interval oracle | PASS 15,768 labeled schedules, old 5,568 output failures, candidate 0; merged revision/native/GPU HOLD |
+
+| 2026-12-29 | [PyTorch R1 — autograd inlined return identity](cases/2026-12-29-pytorch-autograd-inlined-alias-identity-r1/README.md) | Source-derived CPU + eager truth-table oracle | PASS candidate 0/480; old 432 identities differ despite same values; 168 dirty-grad legality HOLD, latest revision/native/GPU HOLD |
