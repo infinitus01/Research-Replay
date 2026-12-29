@@ -182,3 +182,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [OpenCV convertTo width invariance R1](cases/2026-12-29-opencv-convert-width-invariance-r1/) — 43,252 source-derived observations; vector-grid 2,984 post-saturation mismatches, 67 raw errors masked, scalar and ideal FP64 0; native HOLD.
 
 - [SymPy finite entropy zero support R1](cases/2026-12-30-sympy-finite-entropy-zero-support-r1/) — 35,880 finite CPU rows, old dictionary zero-term 10,392 NaN, candidate 0; native HOLD.
+
+- [llama.cpp RoPE K-shift magnitude R1](cases/2026-12-30-llamacpp-rope-kshift-magnitude-r1/) — 3,872 exact synthetic keys; old 2,160 amplitude mismatches, corrected 0; native HOLD.
