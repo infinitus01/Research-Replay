@@ -150,3 +150,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [pymatgen R1 — scattering parameter authority and numerical resolution](cases/2026-12-29-pymatgen-scattering-parameter-authority-r1/README.md) | Source-derived CPU + separate Decimal80 oracle | PASS stable 594 keys × 6; strict float64 Cl sign FAIL 1 and direct TEM 36/360 diagnostics FAIL; original paper/native/latest head HOLD |
 
 | 2026-12-29 | [NSGA-II R1 — monotone objective coordinates and crowding](cases/2026-12-29-nsga2-crowding-monotone-coordinate-r1/README.md) | Exact finite mathematical replay + independent integer/Fraction check | PASS rank invariance, affine 0 changes; x-square 4,961 changed/3,413 strict reversals; native material search/full benchmark HOLD |
+
+| 2026-12-29 | [vLLM HiSparse R1 — restored prompt admission cap](cases/2026-12-29-vllm-hisparse-restored-admission-cap-r1/README.md) | Source-derived CPU + independent page-set oracle | PASS (14,400 labeled cases; candidate reduces demand in 768; 1,812 capacity decisions change); native scheduler/liveness/GPU HOLD |
