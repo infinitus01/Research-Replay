@@ -152,3 +152,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [NSGA-II R1 — monotone objective coordinates and crowding](cases/2026-12-29-nsga2-crowding-monotone-coordinate-r1/README.md) | Exact finite mathematical replay + independent integer/Fraction check | PASS rank invariance, affine 0 changes; x-square 4,961 changed/3,413 strict reversals; native material search/full benchmark HOLD |
 
 | 2026-12-29 | [vLLM HiSparse R1 — restored prompt admission cap](cases/2026-12-29-vllm-hisparse-restored-admission-cap-r1/README.md) | Source-derived CPU + independent page-set oracle | PASS (14,400 labeled cases; candidate reduces demand in 768; 1,812 capacity decisions change); native scheduler/liveness/GPU HOLD |
+
+| 2026-12-29 | [DeepMD ASE R1 — model input cache identity](cases/2026-12-29-deepmd-ase-model-input-cache-identity-r1/README.md) | Source-derived CPU + immutable identity oracle | PASS 49,152 timepoints: old stale 19,538 (893 same-value), candidate 0; native DeepMD/ASE/GPU HOLD |
