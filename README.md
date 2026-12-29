@@ -184,3 +184,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [SymPy finite entropy zero support R1](cases/2026-12-30-sympy-finite-entropy-zero-support-r1/) — 35,880 finite CPU rows, old dictionary zero-term 10,392 NaN, candidate 0; native HOLD.
 
 - [llama.cpp RoPE K-shift magnitude R1](cases/2026-12-30-llamacpp-rope-kshift-magnitude-r1/) — 3,872 exact synthetic keys; old 2,160 amplitude mismatches, corrected 0; native HOLD.
+
+- [FreeCAD Netgen element schema R1](cases/2026-12-30-freecad-netgen-element-schema-r1/) — 8,040 synthetic labels, 22,800 rows; old compatibility model rejected 4,424, candidate 0; 120 invalid rows pass count-only; native HOLD.
