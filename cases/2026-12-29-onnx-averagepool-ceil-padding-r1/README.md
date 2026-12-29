@@ -1,0 +1,5 @@
+# ONNX AveragePool ceil padding and alignment R1
+
+Original: [ONNX](https://github.com/onnx/onnx), [PR #9106](https://github.com/onnx/onnx/pull/9106). Fixed [base](https://github.com/onnx/onnx/commit/63bf4c64d08523805d08d8fb2010bb3a938d9a96), [candidate](https://github.com/njh1205/onnx/commit/50c3e1d66c1b91d787785d1a8952254a332f79fc). Independent exact rational CPU surrogate, not native ONNX results. 8,681 labeled cases: old 1,396 fail, candidate 490 fail (all leading extension shifts); conceptual tail-only 0. 30 candidate cases have identical numerical values but mismatched membership. Native ONNX/GPU HOLD. No upstream code redistributed.
+
+[Download replay ZIP](archive.zip) (6,829 bytes), SHA-256 `ede6bff213197db7d3690de3a99405e40eeaddfd63f9d8b5ba8da0eb0e43e099`. Extract in an empty folder and run `python replay.py` (Windows/Linux Python 3.10+, stdlib; tested Linux only). Includes contract, separate reference and candidate, exact replay and report. First replay attempt caught platform-specific half-packing exception; corrected replay handles both permitted exception types; oracle/primary unchanged.

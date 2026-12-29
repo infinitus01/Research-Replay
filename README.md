@@ -170,3 +170,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [Abstract source-evidence R1](cases/2026-12-29-abstract-evidence-source-identity-r1/README.md) | Generic synthetic finite logic (not native hardware or identification) | PASS 2,916; 6 accepted-summary rows still UNKNOWN; 972 derived-evidence false permits; native and real provenance HOLD |
 | 2026-12-29 | [FreeCAD FEM R1 — Density prerequisite](cases/2026-12-29-freecad-fem-density-prerequisite-r1/README.md) | Generic source-derived CPU + independent writer key-read oracle | PASS 2,688; older guard 490 false permits, candidate 0; presence is not physical validity; native HOLD |
 | 2026-12-29 | [Belady FIFO anomaly R1](cases/2026-12-29-belady-fifo-anomaly-r1/README.md) | Independent finite page-cache CPU model | PASS 136 DP cells and 22,980 canonical traces; FIFO 3→4 misses 9→10 at 12 references, 11→13 at 16; native timing HOLD |
+
+- [ONNX AveragePool ceil padding R1](cases/2026-12-29-onnx-averagepool-ceil-padding-r1/) — 8,681 source-derived exact CPU cases; native runtime HOLD.
