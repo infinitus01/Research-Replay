@@ -162,3 +162,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2026-12-29 | [h5py R1 — variable-length numeric byte-order identity](cases/2026-12-29-h5py-vlen-numeric-byteorder-identity-r1/README.md) | Source-derived CPU + independent IEEE and integer oracle | PASS 4,368 cases; old 2,184 identity failures (172 same-value), candidate 0; native HDF5/NumPy HOLD |
 
 | 2026-12-29 | [OpenCV PCA R1 — retained variance count](cases/2026-12-29-opencv-pca-retained-variance-count-r1/README.md) | Source-derived CPU + independent exact integer oracle | PASS 21,648 grid cases; old 7,128 count failures (5,676 shortfalls), candidate 0; finite precision counterexample; native OpenCV HOLD |
+
+| 2026-12-29 | [vLLM R1 — partial first-block auxiliary row lineage](cases/2026-12-29-vllm-aux-partial-first-block-lineage-r1/README.md) | Source-derived CPU + independent row/interval oracle | PASS 15,768 labeled schedules, old 5,568 output failures, candidate 0; merged revision/native/GPU HOLD |
