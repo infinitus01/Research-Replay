@@ -186,3 +186,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [llama.cpp RoPE K-shift magnitude R1](cases/2026-12-30-llamacpp-rope-kshift-magnitude-r1/) — 3,872 exact synthetic keys; old 2,160 amplitude mismatches, corrected 0; native HOLD.
 
 - [FreeCAD Netgen element schema R1](cases/2026-12-30-freecad-netgen-element-schema-r1/) — 8,040 synthetic labels, 22,800 rows; old compatibility model rejected 4,424, candidate 0; 120 invalid rows pass count-only; native HOLD.
+
+- [Blender Metal subgroup count identity R1](cases/2026-12-30-blender-subgroup-count-identity-r1/) — 3,400 synthetic labels; old 1,843 wrong totals and 180 equal-total attribution errors, candidate 0; native Metal HOLD.
