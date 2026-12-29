@@ -190,3 +190,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [Blender Metal subgroup count identity R1](cases/2026-12-30-blender-subgroup-count-identity-r1/) — 3,400 synthetic labels; old 1,843 wrong totals and 180 equal-total attribution errors, candidate 0; native Metal HOLD.
 
 - [OpenVINO divide operand-order contract R1](cases/2026-12-30-openvino-divide-operand-contract-r1/) — 2,800 exact synthetic cases; old 700 false fusion-eligibility tags, 646 wrong outputs, 54 coincident whole outputs, candidate 0; native HOLD.
+
+- [SciPy weighted quantile positive-support identity R1](cases/2026-12-30-scipy-weighted-quantile-support-identity-r1/) — 40,000 synthetic integer-frequency labels; each tie policy 3,900 wrong support, 1,530 same guarded value despite wrong support; filtered rank 0 mismatches; native HOLD.
