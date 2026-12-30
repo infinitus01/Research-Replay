@@ -218,3 +218,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [OpenCV masked depth point identity R1](cases/2026-12-31-opencv-masked-depth-identity-r1/) — 4,096 finite raster settings; 236,928 rational coordinate checks; equal depth and unordered point set can conceal ordering differences; native HOLD.
 - [Blender IndexMask selection identity R1](cases/2026-12-31-blender-indexmask-selection-identity-r1/) — 393,216 finite small selection settings and 360 boundary settings; count/sum equality does not establish original ID, universe and offset; native HOLD.
 
+- [SciPy RGI grid orientation and dtype identity R1](cases/2026-12-31-scipy-rgi-grid-orientation-identity-r1/) — 920 finite grid settings and 173,760 analytic scalar checks; numerical agreement does not establish axis-label or dtype identity; native HOLD.
+
