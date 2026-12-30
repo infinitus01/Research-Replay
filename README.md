@@ -202,3 +202,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [llama.cpp EXAONE NFC guard R1](cases/2026-12-30-llamacpp-exaone-nfc-r1/) — 87,832 finite pair-pretype labels, 21,950 old EXAONE-MOE canonical identity failures, 43,900 overbroad NFC mutations, candidate 0; real tokenizer HOLD.
 
 - [llama.cpp lazy-load progress contract R1](cases/2026-12-30-llamacpp-lazy-load-progress-contract-r1/) — 61,440 synthetic cases, candidate 0 mismatches, old 24,960 eager-domain mismatches; 10,824 premature cleanup cases under naive eager gating; native HOLD.
+
+- [vLLM KV pending-store event gate R1](cases/2026-12-30-vllm-pending-store-gate-r1/) — 15,120 event orders × 24 labels; 1,000 wrong-generation overlap orders without original-ID/all-rank gates, 240 after single-ACK gating, zero with original-ID/all-ACK. Equal bytes can obscure 1,000 identity mismatches; native HOLD.
