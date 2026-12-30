@@ -224,3 +224,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [2026-12-31 FreeCAD Offscreen Buffer Identity R1](cases/2026-12-31-freecad-offscreen-buffer-identity-r1/) — 840 valid synthetic PNGs, encoding/pixel/provenance identity; CPU-only, native HOLD.
 
 - [NumPy accumulate prefix identity R1](cases/2026-12-31-numpy-accumulate-prefix-identity-r1) — CPU finite prefix/crossing identity; native NumPy HOLD.
+
+- [scikit-image shape index R1](cases/2026-12-31-skimage-shape-index-r1) — finite analytical Hessian sign/scale checks; native HOLD.
