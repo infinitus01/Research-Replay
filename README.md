@@ -212,3 +212,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [FreeCAD animation frame generation R1](cases/2026-12-30-freecad-frame-generation-r1/) — 28,224 synthetic labels, 141,120 receipt checks; identical frame payload and index do not establish generation/time identity. Native HOLD.
 
 - [Docling heading marker identity R1](cases/2026-12-30-docling-heading-identity-r1/) — 16,200 finite abstract ordinal observations: 5,894 unique, 1,234 ambiguous, 9,072 inconsistent; native HOLD.
+
+- [ExecuTorch RoPE theta identity R1](cases/2026-12-31-executorch-rope-theta-identity-r1/) — 89,056 finite mathematical labels; identical vector norms can conceal inconsistent frequency bases and changed relative scores; independent complex oracle passes; native HOLD.
