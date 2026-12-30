@@ -220,3 +220,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 
 - [SciPy RGI grid orientation and dtype identity R1](cases/2026-12-31-scipy-rgi-grid-orientation-identity-r1/) — 920 finite grid settings and 173,760 analytic scalar checks; numerical agreement does not establish axis-label or dtype identity; native HOLD.
 
+
+- [2026-12-31 FreeCAD Offscreen Buffer Identity R1](cases/2026-12-31-freecad-offscreen-buffer-identity-r1/) — 840 valid synthetic PNGs, encoding/pixel/provenance identity; CPU-only, native HOLD.
