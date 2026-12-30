@@ -200,3 +200,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [vLLM Mamba softplus small-step R1](cases/2026-12-30-vllm-mamba-softplus-small-step-r1/) — 2,194 synthetic binary32 labels, 1,335 old zero-positive losses, candidate zero such losses and at most one ULP vs mathematical truth; native HOLD.
 
 - [llama.cpp EXAONE NFC guard R1](cases/2026-12-30-llamacpp-exaone-nfc-r1/) — 87,832 finite pair-pretype labels, 21,950 old EXAONE-MOE canonical identity failures, 43,900 overbroad NFC mutations, candidate 0; real tokenizer HOLD.
+
+- [llama.cpp lazy-load progress contract R1](cases/2026-12-30-llamacpp-lazy-load-progress-contract-r1/) — 61,440 synthetic cases, candidate 0 mismatches, old 24,960 eager-domain mismatches; 10,824 premature cleanup cases under naive eager gating; native HOLD.
