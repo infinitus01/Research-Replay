@@ -226,3 +226,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [NumPy accumulate prefix identity R1](cases/2026-12-31-numpy-accumulate-prefix-identity-r1) — CPU finite prefix/crossing identity; native NumPy HOLD.
 
 - [scikit-image shape index R1](cases/2026-12-31-skimage-shape-index-r1) — finite analytical Hessian sign/scale checks; native HOLD.
+
+- [Pandas interval identity R1](./cases/2026-12-31-pandas-interval-identity-r1/README.md) — 104,040 synthetic point queries; 528 worlds preserve per-ID totals despite changed assignments. CPU-only, native HOLD.
