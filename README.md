@@ -214,3 +214,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [Docling heading marker identity R1](cases/2026-12-30-docling-heading-identity-r1/) — 16,200 finite abstract ordinal observations: 5,894 unique, 1,234 ambiguous, 9,072 inconsistent; native HOLD.
 
 - [ExecuTorch RoPE theta identity R1](cases/2026-12-31-executorch-rope-theta-identity-r1/) — 89,056 finite mathematical labels; identical vector norms can conceal inconsistent frequency bases and changed relative scores; independent complex oracle passes; native HOLD.
+
+- [OpenCV masked depth point identity R1](cases/2026-12-31-opencv-masked-depth-identity-r1/) — 4,096 finite raster settings; 236,928 rational coordinate checks; equal depth and unordered point set can conceal ordering differences; native HOLD.
