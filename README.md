@@ -196,3 +196,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [Hong–Kung red-blue pebble R1](cases/2026-12-30-hong-kung-red-blue-pebble-r1/) — 64 synthetic DAGs × 4 capacities; two independent exact solvers, 256/256 agreement; six vertices/six edges can yield 3 vs 4 I/O at S=3; native HOLD.
 
 - [OpenCV Pad2 crop-wrap identity R1](cases/2026-12-30-opencv-pad2-crop-wrap-identity-r1/) — 30,172 labels, 12,380 valid, 4,468 old identity failures and 830 same parity-valued cases, candidate 0; native HOLD.
+
+- [vLLM Mamba softplus small-step R1](cases/2026-12-30-vllm-mamba-softplus-small-step-r1/) — 2,194 synthetic binary32 labels, 1,335 old zero-positive losses, candidate zero such losses and at most one ULP vs mathematical truth; native HOLD.
