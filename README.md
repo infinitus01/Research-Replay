@@ -208,3 +208,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [Warp array_inner accumulator and replay identity R1](cases/2026-12-30-warp-array-inner-accumulator-r1/) — 56,160 finite numeric observations; default FP32 6,566 misrounded, wide sum only 4,960, wide products and sum zero; FP32 output alias persists; native HOLD.
 
 - [FreeCAD TechDraw rational Bézier R1](cases/2026-12-30-freecad-rational-bezier-r1/) — 20,200 exact rational points and 16,160 circle sampling labels; endpoints equal while geometry deviates; sampled standard cubic can exceed fixed tolerance; native HOLD.
+
+- [FreeCAD animation frame generation R1](cases/2026-12-30-freecad-frame-generation-r1/) — 28,224 synthetic labels, 141,120 receipt checks; identical frame payload and index do not establish generation/time identity. Native HOLD.
