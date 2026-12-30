@@ -216,3 +216,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [ExecuTorch RoPE theta identity R1](cases/2026-12-31-executorch-rope-theta-identity-r1/) — 89,056 finite mathematical labels; identical vector norms can conceal inconsistent frequency bases and changed relative scores; independent complex oracle passes; native HOLD.
 
 - [OpenCV masked depth point identity R1](cases/2026-12-31-opencv-masked-depth-identity-r1/) — 4,096 finite raster settings; 236,928 rational coordinate checks; equal depth and unordered point set can conceal ordering differences; native HOLD.
+- [Blender IndexMask selection identity R1](cases/2026-12-31-blender-indexmask-selection-identity-r1/) — 393,216 finite small selection settings and 360 boundary settings; count/sum equality does not establish original ID, universe and offset; native HOLD.
+
