@@ -1,0 +1,7 @@
+# Warp array_inner accumulation and replay identity R1
+
+Original [NVIDIA/warp](https://github.com/NVIDIA/warp), [issue #2672](https://github.com/NVIDIA/warp/issues/2672), [fixed commit 891b0cb9](https://github.com/NVIDIA/warp/commit/891b0cb9e04b1552784faa1a53e6e54d264890ad). This archive contains original finite CPU verifier code only; no upstream binaries/source excerpts or personal data.
+
+4,680 sequences × 4 orders × 3 precision strategies: 56,160 observations. FP32 multiplication+accumulation gave 6,566 misrounded observations; widening only the sum gave 4,960; widening multiplication and sum before FP32 output gave zero in this roster. Independent exact rational/binary32 nearest-neighbor audit and normal/-O clean replay PASS. The two exact results 2^24 and 2^24+1 still round identically. An abstract captured-mode/version/layout/count identity gate rejects 30/32 easy-output-equal wrong contracts; native Warp/APIC/CUDA and throughput remain HOLD.
+
+[Download archive.zip](archive.zip) — 6,618 bytes, SHA-256 `d700f47b7f8062a6616aad3e391a3c7a01e5d454c003872e61fe81cc325e3937`. Extract into a fresh folder. Run `python3 solve.py > result.replay.json`, `python3 audit.py`, `python3 contract_gate.py`; on Windows use `py -3` instead. Check SHA256SUMS after regenerating `rows.json`. The upstream reported 1,052,609 versus 1,064,960 is matched by our synthetic sequential component model, not native reproduction. No runtime changes.

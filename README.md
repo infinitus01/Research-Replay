@@ -204,3 +204,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [llama.cpp lazy-load progress contract R1](cases/2026-12-30-llamacpp-lazy-load-progress-contract-r1/) — 61,440 synthetic cases, candidate 0 mismatches, old 24,960 eager-domain mismatches; 10,824 premature cleanup cases under naive eager gating; native HOLD.
 
 - [vLLM KV pending-store event gate R1](cases/2026-12-30-vllm-pending-store-gate-r1/) — 15,120 event orders × 24 labels; 1,000 wrong-generation overlap orders without original-ID/all-rank gates, 240 after single-ACK gating, zero with original-ID/all-ACK. Equal bytes can obscure 1,000 identity mismatches; native HOLD.
+
+- [Warp array_inner accumulator and replay identity R1](cases/2026-12-30-warp-array-inner-accumulator-r1/) — 56,160 finite numeric observations; default FP32 6,566 misrounded, wide sum only 4,960, wide products and sum zero; FP32 output alias persists; native HOLD.
