@@ -1,0 +1,13 @@
+{
+  "generated": {
+    "cases.csv": "64a535384dfed0b517a584b88753fa2e94e923751dce2b50e3026c88cf247ef0",
+    "summary.json": "d79bba05bbaa8df4181ca3c6ee173f86f510b09d0c4d20602004035e1eadb7b5"
+  },
+  "static": {
+    "CONTRACT.md": "3852a646124d15b7de634e80c0646a708609295c39fa66418021897ce8a0122a",
+    "README.md": "faa05cf48ebc205c388f7299bf3c5ab81f9f0a374bde39dac455b0d9346ef5f1",
+    "audit.py": "8c425fd076f8233da7c45e1ea2e11ecf230ab0150eb71612c940aac65f53ded0",
+    "generate.py": "f2e62f39931db5dbe009ebbae74f5369ad3099d6cc97befe7a94ed6a60364bd7",
+    "replay.py": "381f5026d305aab906e74ff6fda4f96a9f35cb45050d7789c2aca3ea77f5667a"
+  }
+}
