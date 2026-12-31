@@ -254,3 +254,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [2026-12-31 FreeCAD CSV Schema Identity R1](cases/2026-12-31-freecad-csv-schema-identity-r1/README.md): finite table contract test; 720 declared roundtrips, 384 same-shape delimiter ambiguities, 36 locale ambiguities; native HOLD.
 
 - [2026-12-31 Benjamini–Yekutieli FDR dependence R1](cases/2026-12-31-benjamini-yekutieli-fdr-dependence-r1/README.md) — exact finite all-null distributions; identical valid marginal p-values, BH 5% vs 12.25% at m=6. [Replay ZIP](cases/2026-12-31-benjamini-yekutieli-fdr-dependence-r1/archive.zip); real-study dependence HOLD.
+
+- [2026-12-31 Simplex feasible span R1](cases/2026-12-31-simplex-feasible-span-r1/README.md) — 30,940 synthetic bounded configurations; 23,560 clipped feasible but rank-deficient, zero in the inward-axis control. [Source PR #27522](https://github.com/scipy/scipy/pull/27522) and [Replay ZIP](cases/2026-12-31-simplex-feasible-span-r1/archive.zip). Native optimizer HOLD.
