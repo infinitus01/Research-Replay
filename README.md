@@ -228,3 +228,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [scikit-image shape index R1](cases/2026-12-31-skimage-shape-index-r1) — finite analytical Hessian sign/scale checks; native HOLD.
 
 - [Pandas interval identity R1](./cases/2026-12-31-pandas-interval-identity-r1/README.md) — 104,040 synthetic point queries; 528 worlds preserve per-ID totals despite changed assignments. CPU-only, native HOLD.
+
+- [Blackwell decision value R1](./cases/2026-12-31-blackwell-decision-value-r1/README.md) — 109,375 finite exact risk checks, same information/accuracy but decision value reverses with loss.
