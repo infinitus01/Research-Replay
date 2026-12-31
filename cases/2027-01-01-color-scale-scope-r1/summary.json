@@ -1,0 +1,35 @@
+{
+  "gates": {
+    "clipped": 4,
+    "incompatible": 22,
+    "known_in_range": 18,
+    "unknown": 44,
+    "zero_range_unknown": 12
+  },
+  "scopes": {
+    "linear": {
+      "all_color_alias": 46,
+      "false_different": 80,
+      "false_equal": 550,
+      "global_threshold_errors": 0,
+      "local_threshold_errors": 280,
+      "pairs": 400,
+      "partition_checks": 40,
+      "permuted_field_checks": 120,
+      "positions": 1200,
+      "singleton_unknown": 40
+    },
+    "log2": {
+      "all_color_alias": 46,
+      "false_different": 80,
+      "false_equal": 550,
+      "global_threshold_errors": 0,
+      "local_threshold_errors": 280,
+      "pairs": 400,
+      "partition_checks": 40,
+      "permuted_field_checks": 120,
+      "positions": 1200,
+      "singleton_unknown": 40
+    }
+  }
+}
