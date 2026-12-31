@@ -232,3 +232,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [Blackwell decision value R1](./cases/2026-12-31-blackwell-decision-value-r1/README.md) — 109,375 finite exact risk checks, same information/accuracy but decision value reverses with loss.
 
 - [SymPy finite Range inclusion identity R1](./cases/2026-12-31-sympy-range-inclusion-identity-r1/README.md) — 153,664 finite set comparisons, endpoints alone fail 90 times; same set does not guarantee same traversal. CPU-only, native HOLD.
+
+- [Matplotlib relative coordinate identity R1](./cases/2026-12-31-matplotlib-relative-coordinate-identity-r1/README.md) — 39,375 finite geometry cases; common translation has zero relative direction drift, 2,628 of 2,700 fixed-point center pairs differ in direction. CPU-only, native HOLD.
