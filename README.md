@@ -230,3 +230,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [Pandas interval identity R1](./cases/2026-12-31-pandas-interval-identity-r1/README.md) — 104,040 synthetic point queries; 528 worlds preserve per-ID totals despite changed assignments. CPU-only, native HOLD.
 
 - [Blackwell decision value R1](./cases/2026-12-31-blackwell-decision-value-r1/README.md) — 109,375 finite exact risk checks, same information/accuracy but decision value reverses with loss.
+
+- [SymPy finite Range inclusion identity R1](./cases/2026-12-31-sympy-range-inclusion-identity-r1/README.md) — 153,664 finite set comparisons, endpoints alone fail 90 times; same set does not guarantee same traversal. CPU-only, native HOLD.
