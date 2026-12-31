@@ -252,3 +252,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [2026-12-31 Animation Timebase Identity R1](cases/2026-12-31-freecad-animation-timebase-identity-r1/README.md) — rational sample/display time semantics and interior event identity; native FreeCAD HOLD.
 
 - [2026-12-31 FreeCAD CSV Schema Identity R1](cases/2026-12-31-freecad-csv-schema-identity-r1/README.md): finite table contract test; 720 declared roundtrips, 384 same-shape delimiter ambiguities, 36 locale ambiguities; native HOLD.
+
+- [2026-12-31 Benjamini–Yekutieli FDR dependence R1](cases/2026-12-31-benjamini-yekutieli-fdr-dependence-r1/README.md) — exact finite all-null distributions; identical valid marginal p-values, BH 5% vs 12.25% at m=6. [Replay ZIP](cases/2026-12-31-benjamini-yekutieli-fdr-dependence-r1/archive.zip); real-study dependence HOLD.
