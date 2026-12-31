@@ -246,3 +246,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [SciPy eigen target identity R1](cases/2026-12-31-scipy-eigen-target-identity-r1/README.md) — 1,512 exact rational matrices; 34,608 subsets with zero residual, 25,144 wrong largest-algebraic targets; boundary ties need separate projector semantics. Finite CPU only, native HOLD. [Source issue #26112](https://github.com/scipy/scipy/issues/26112). [Replay ZIP](cases/2026-12-31-scipy-eigen-target-identity-r1/archive.zip).
 
 - [FreeCAD box selection contract R1](cases/2026-12-31-freecad-box-selection-contract-r1/README.md) — 29,160 synthetic closed-window polygon cases; 5,336 center-selected but not enclosed, 12,022 intersection cases have no vertex inside. Finite CPU PASS, native CAD HOLD. [Source issue #35365](https://github.com/FreeCAD/FreeCAD/issues/35365). [Replay ZIP](cases/2026-12-31-freecad-box-selection-contract-r1/archive.zip).
+
+- [2026-12-31 Assembly occurrence / undo–redo identity R1](cases/2026-12-31-freecad-assembly-occurrence-identity-r1/README.md) — 50,000 self-authored synthetic rows, exact identity/BOM/visibility/cache gates; native FreeCAD HOLD.
