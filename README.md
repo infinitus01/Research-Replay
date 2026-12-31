@@ -250,3 +250,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [2026-12-31 Assembly occurrence / undo–redo identity R1](cases/2026-12-31-freecad-assembly-occurrence-identity-r1/README.md) — 50,000 self-authored synthetic rows, exact identity/BOM/visibility/cache gates; native FreeCAD HOLD.
 
 - [2026-12-31 Animation Timebase Identity R1](cases/2026-12-31-freecad-animation-timebase-identity-r1/README.md) — rational sample/display time semantics and interior event identity; native FreeCAD HOLD.
+
+- [2026-12-31 FreeCAD CSV Schema Identity R1](cases/2026-12-31-freecad-csv-schema-identity-r1/README.md): finite table contract test; 720 declared roundtrips, 384 same-shape delimiter ambiguities, 36 locale ambiguities; native HOLD.
