@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "center_only": {
+      "decision_changed": 308,
+      "iou_changed": 464,
+      "rows": 1600,
+      "threshold_flips": 396
+    },
+    "common": {
+      "decision_changed": 0,
+      "iou_changed": 0,
+      "rows": 1600,
+      "threshold_flips": 0
+    },
+    "side_only": {
+      "decision_changed": 308,
+      "iou_changed": 464,
+      "rows": 1600,
+      "threshold_flips": 396
+    }
+  },
+  "degenerate_unknown": 3
+}
