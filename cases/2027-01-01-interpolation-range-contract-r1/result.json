@@ -1,0 +1,12 @@
+{
+  "cases": 7744,
+  "clipped": 1920,
+  "endpoint_pass": 7744,
+  "exact_pass": 6064,
+  "masked_by_basic": 1680,
+  "monotone_pass": 7744,
+  "range_pass": 7744,
+  "reverse_pass": 6064,
+  "samples": 42592,
+  "wrong_samples": 6720
+}
