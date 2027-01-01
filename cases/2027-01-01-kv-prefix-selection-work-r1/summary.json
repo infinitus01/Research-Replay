@@ -1,0 +1,13 @@
+{
+  "batch_equal_flag_reads": 0,
+  "batch_higher_flag_reads": 0,
+  "batch_lower_flag_reads": 65536,
+  "batch_rows": 65536,
+  "direct_flags": 917504,
+  "equal_count_distinct_identity": 2358,
+  "index_visits": 131072,
+  "materialized_index_writes": 65536,
+  "same_selection": 38416,
+  "shared_flags": 524288,
+  "single_rows": 61440
+}
