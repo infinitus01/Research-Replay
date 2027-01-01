@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "composition_cases": 26244,
+    "composition_different": 352,
+    "delta1_cases": 16380,
+    "delta1_different": 3692,
+    "delta2_cases": 16380,
+    "delta2_different": 1988,
+    "delta3_cases": 16380,
+    "delta3_different": 964,
+    "inexact_intermediate": 864,
+    "interval_contains": 26244,
+    "round_cases": 49140,
+    "round_different": 6644,
+    "singleton": 25532,
+    "singleton_correct": 25532
+  },
+  "witnesses": {
+    "composition_example": [
+      -4,
+      -3,
+      -4,
+      "+",
+      "-",
+      2,
+      "-7/4",
+      "-2",
+      "-3/4",
+      "-3/4",
+      "-1",
+      "-1",
+      "-1/2",
+      "-1",
+      "-1/2"
+    ],
+    "fixed_example": [
+      "21/16",
+      "3/2",
+      "5/4",
+      "1"
+    ],
+    "round_example": [
+      21,
+      2,
+      3,
+      "21/256",
+      "3/32",
+      "5/64",
+      "1/16"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "composition_cases": 26244,
+    "composition_different": 352,
+    "delta1_cases": 16380,
+    "delta1_different": 3692,
+    "delta2_cases": 16380,
+    "delta2_different": 1988,
+    "delta3_cases": 16380,
+    "delta3_different": 964,
+    "inexact_intermediate": 864,
+    "interval_contains": 26244,
+    "round_cases": 49140,
+    "round_different": 6644,
+    "singleton": 25532,
+    "singleton_correct": 25532
+  },
+  "method": "independent finite representable grid, exact fractions, every row and aggregate, no imports from solve.py",
+  "status": "PASS"
+}
