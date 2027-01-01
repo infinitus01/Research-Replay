@@ -1,0 +1,1 @@
+{"audited_cases":173,"audited_pairs":4968,"counts":{"-1":3024,"0":558,"1":1386,"edge_threshold":108,"point_edge":558},"independent_method":"polygon clipping with exact squared-distance differences; explicit lattice combinatorics","status":"PASS"}

@@ -1,0 +1,29 @@
+{
+  "audit": "independent polygon clipping by squared-distance differences",
+  "audit_s": 300,
+  "cases": 173,
+  "contact_codes": {
+    "-1": "empty",
+    "0": "point",
+    "1": "positive segment"
+  },
+  "cpu_threads": 1,
+  "degenerate": "HOLD",
+  "graph_policies": [
+    "point-inclusive",
+    "positive-edge",
+    "positive-edge with length >= 1/4"
+  ],
+  "license": "Apache-2.0 upstream; no upstream code copied",
+  "max_attempts": 3,
+  "revision": "ed450436e4a39ffa9138a21721c120326562c3ee",
+  "run_id": "20270102_0500_voronoi_contact_dimension_contract_r1",
+  "scope": "original finite exact rational geometry in 2D closed rectangle, no runtime or physical claim",
+  "solve_s": 300,
+  "solver": "parametric bisector halfplane intervals",
+  "source": "https://github.com/mesa/mesa/pull/5453",
+  "source_blob": "5c65bc1dede4759199b83c91b5a57b0284e30986",
+  "source_license_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+  "squared_length_scaling": "scale^2",
+  "threshold_length": "1/4"
+}
