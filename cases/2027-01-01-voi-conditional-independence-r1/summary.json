@@ -1,0 +1,26 @@
+{
+  "worlds": 11664,
+  "decision_violation": 2936,
+  "decision_equality": 4455,
+  "decision_submodular_strict": 4273,
+  "info_violation": 0,
+  "info_monotone_violation": 0,
+  "max_decision_synergy_per_1000": 148,
+  "example": [
+    8,
+    7,
+    7,
+    7,
+    7,
+    800,
+    800,
+    800,
+    826,
+    0.0,
+    0.07675112299560694,
+    0.07675112299560694,
+    0.14503606884028808,
+    -26,
+    0.008466177150925791
+  ]
+}
