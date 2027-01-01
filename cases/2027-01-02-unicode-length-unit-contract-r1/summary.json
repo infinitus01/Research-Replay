@@ -1,0 +1,12 @@
+{
+  "byte_count_diff": 4650,
+  "byte_equal": 134226,
+  "byte_incomplete": 117594,
+  "byte_slices": 299584,
+  "byte_valid_different": 47764,
+  "scalar_slices": 1198336,
+  "strings": 4681,
+  "total_bytes": 45140,
+  "total_scalars": 18056,
+  "utf16_count_diff": 3126
+}

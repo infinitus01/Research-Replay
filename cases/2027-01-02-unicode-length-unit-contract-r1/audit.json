@@ -1,0 +1,7 @@
+{
+  "byte_slices_verified": 299584,
+  "method": "scalar UTF-8 byte boundaries, independent clamped index loop, per-string digest",
+  "scalar_slices_verified": 1198336,
+  "status": "PASS",
+  "strings_verified": 4681
+}
