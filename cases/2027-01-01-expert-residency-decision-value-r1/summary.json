@@ -1,0 +1,68 @@
+{
+  "borrow": {
+    "better": 269,
+    "n": 512,
+    "tie": 26,
+    "worse": 217
+  },
+  "route": {
+    "0": {
+      "cand_good_d1": 2592,
+      "cand_good_d3": 12960,
+      "cand_good_d5": 15552,
+      "cand_raw_d1": 2592,
+      "cand_raw_d3": 12960,
+      "cand_raw_d5": 15552,
+      "decision_agree": 15552,
+      "miss_saved": 0,
+      "miss_saved_decision_wrong": 0,
+      "n": 15552,
+      "ref_good_d1": 2592,
+      "ref_good_d3": 12960,
+      "ref_good_d5": 15552,
+      "route_changed_decision_agree": 0,
+      "same_order": 15552,
+      "same_set": 15552,
+      "same_value": 15552
+    },
+    "1": {
+      "cand_good_d1": 6132,
+      "cand_good_d3": 13364,
+      "cand_good_d5": 13876,
+      "cand_raw_d1": 7360,
+      "cand_raw_d3": 15040,
+      "cand_raw_d5": 15552,
+      "decision_agree": 13876,
+      "miss_saved": 6848,
+      "miss_saved_decision_wrong": 1676,
+      "n": 15552,
+      "ref_good_d1": 2592,
+      "ref_good_d3": 12960,
+      "ref_good_d5": 15552,
+      "route_changed_decision_agree": 4884,
+      "same_order": 6176,
+      "same_set": 8992,
+      "same_value": 12236
+    },
+    "2": {
+      "cand_good_d1": 10080,
+      "cand_good_d3": 12512,
+      "cand_good_d5": 12544,
+      "cand_raw_d1": 12832,
+      "cand_raw_d3": 15520,
+      "cand_raw_d5": 15552,
+      "decision_agree": 12544,
+      "miss_saved": 12800,
+      "miss_saved_decision_wrong": 3008,
+      "n": 15552,
+      "ref_good_d1": 2592,
+      "ref_good_d3": 12960,
+      "ref_good_d5": 15552,
+      "route_changed_decision_agree": 8256,
+      "same_order": 3008,
+      "same_set": 4288,
+      "same_value": 9728
+    }
+  },
+  "scope": "exact finite artificial costs; no accuracy or measured time/power claim"
+}
