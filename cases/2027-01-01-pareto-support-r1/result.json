@@ -1,0 +1,16 @@
+{
+  "epsilon_exact": 65535,
+  "front_points": 96929,
+  "independent_sweep_exact": 65535,
+  "minimal_counterexample": [
+    3,
+    328,
+    "0:3;1:2;2:0",
+    "0:3;1:2;2:0",
+    "0:3;2:0"
+  ],
+  "missing_occurrences": 576,
+  "supported_points": 96353,
+  "worlds": 65535,
+  "worlds_missing": 576
+}
