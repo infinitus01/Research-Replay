@@ -1,0 +1,67 @@
+{
+  "by_delta": {
+    "-1": {
+      "bound_pass": 8575,
+      "cases": 8575,
+      "compressed": 8575,
+      "exact_symmetry": 0,
+      "mismatch": 7350,
+      "output_fail": 4900
+    },
+    "-2": {
+      "bound_pass": 8575,
+      "cases": 8575,
+      "compressed": 0,
+      "exact_symmetry": 0,
+      "mismatch": 0,
+      "output_fail": 0
+    },
+    "0": {
+      "bound_pass": 8575,
+      "cases": 8575,
+      "compressed": 8575,
+      "exact_symmetry": 8575,
+      "mismatch": 0,
+      "output_fail": 0
+    },
+    "1": {
+      "bound_pass": 8575,
+      "cases": 8575,
+      "compressed": 8575,
+      "exact_symmetry": 0,
+      "mismatch": 7350,
+      "output_fail": 4900
+    },
+    "2": {
+      "bound_pass": 8575,
+      "cases": 8575,
+      "compressed": 0,
+      "exact_symmetry": 0,
+      "mismatch": 0,
+      "output_fail": 0
+    }
+  },
+  "example": {
+    "approx": "4",
+    "error": "4",
+    "input": [
+      0,
+      0,
+      16
+    ],
+    "true": "8",
+    "weights": [
+      "1/4",
+      "0",
+      "1/2"
+    ]
+  },
+  "total": {
+    "bound_pass": 42875,
+    "cases": 42875,
+    "compressed": 25725,
+    "exact_symmetry": 8575,
+    "mismatch": 14700,
+    "output_fail": 9800
+  }
+}
