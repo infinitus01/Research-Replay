@@ -1,0 +1,15 @@
+{
+  "derived_points": 12500,
+  "empty": 3125,
+  "endpoint_miss": 2500,
+  "full": 5625,
+  "image_control_domain": 9375,
+  "image_wrong": 2480,
+  "image_zero": 4039,
+  "image_zero_spatial_nonzero": 214,
+  "partial": 10000,
+  "point": 3750,
+  "project_undefined_visible": 5000,
+  "spatial_zero": 3825,
+  "total": 22500
+}
