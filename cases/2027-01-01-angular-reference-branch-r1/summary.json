@@ -1,0 +1,17 @@
+{
+  "axis_reversed_branch_wrong": 352,
+  "candidate_points": 384,
+  "classification": {
+    "NONE": 240,
+    "ONE": 32,
+    "TWO": 176,
+    "WHOLE": 2
+  },
+  "plane_cases": 450,
+  "side_cases": 98,
+  "side_swap_wrong": 72,
+  "swapped_branch_wrong": 352,
+  "turn_axis_reversed_wrong": 8,
+  "turn_cases": 18,
+  "unselected_unknown": 178
+}
