@@ -1,0 +1,10 @@
+{
+  "distinct_coefficient_snapshot": 576,
+  "distinct_snapshot_same_temperature": 144,
+  "four_cases": 4096,
+  "global_pass_local_fail": 2048,
+  "same_diagonal": 768,
+  "stale_wrong": 432,
+  "swapped_distinct_source": 2048,
+  "three_cases": 768
+}
