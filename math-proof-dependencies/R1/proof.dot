@@ -1,0 +1,41 @@
+digraph Proof {
+ graph [rankdir=TB, bgcolor="#f6f8fc", pad="0.25", nodesep="0.28", ranksep="0.47", splines=polyline, fontname="Noto Sans CJK TC", fontsize=17, labelloc=t, label="算術張量曲線｜證明依賴樹與驗收迴圈 R1\n實線：已核直接 Lean 呼叫　　藍虛線：稿件主張或需核對的對應　　橙虛線：驗收流程，非證明循環"];
+ node [shape=box, style="rounded,filled", color="#93a5ba", fontcolor="#172b46", fillcolor="#ffffff", fontname="Noto Sans CJK TC", fontsize=11, margin="0.14,0.10"];
+ edge [color="#275b87", penwidth=1.55, arrowsize=.63, fontname="Noto Sans CJK TC", fontsize=9, fontcolor="#365a79"];
+ subgraph cluster_lean {
+ label="A｜Lean 原始碼：已核直接呼叫 ≠ 已驗證完整證明"; color="#b7c8da"; style="rounded"; fontsize=13; fontcolor="#294d72";
+ dict [label="haveDictionary F\nglobalization F", URL="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Carta/HilbertSpaceFormulation.lean"];
+ ram [label="Closure.ramanujan F\n局部 temperedness 依賴",fillcolor="#fff0dc"];
+ l2 [label="HilbDual.almostL2\nof_tempered"];
+ rank [label="Closure.rankin_product F\n張量積依賴"];
+ tower [label="Closure.existsTower\nClosure.ze → .cusp … .rh",fillcolor="#fff0dc"];
+ {rank=same;dict;ram;l2;rank;tower}
+ aut [label="AutRH.of_inputs → Carta.autRH\n多路合流；下游證明共用", fillcolor="#d8e9fa", color="#5284b2", penwidth=2];
+ exists [label="Carta.exists_autRH F\n共用證明封裝", fillcolor="#1d4f79",fontcolor="#ffffff",color="#1d4f79",penwidth=2,URL="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Carta/HilbertSpaceFormulation.lean"];
+ grh [label="GrandRiemannHypothesis\nIncompleteRH：去除有限 S\n標準與 Rankin–Selberg",fillcolor="#e4f1fc",URL="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GrandRiemannHypothesis.lean"];
+ gr [label="GeneralizedRamanujan\nAlmostL2 與球面 Satake 根",fillcolor="#e4f1fc",URL="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GeneralizedRamanujan.lean#L245-L275"];
+ dict->aut;ram->aut;l2->aut;rank->aut;tower->aut;aut->exists;exists->grh;exists->gr;
+ {rank=same;grh;gr}
+ }
+ subgraph cluster_papers {
+ label="B｜原始稿件範圍（39 篇中的局部抽讀）"; color="#b7c8da"; style="rounded"; fontsize=13; fontcolor="#294d72";
+ base [label="較早 Dedekind ζ / Artin 結果\n稿件引用；獨立證明 HOLD",fillcolor="#fff0dc"];
+ i [label="I / II：算術幾何與譜\n稿件主張"];
+ iv [label="IV：completed divisor\n全階循環交集、單射非零 profile",fillcolor="#fff0dc",URL="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.tex#L12977-L13069"];
+ vii [label="VII：completed L 零點與重數\n各處 temperedness",fillcolor="#e4f1fc",URL="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.tex#L191-L208"];
+ cat [label="39 篇／19,125 頁\n目錄只列 11 篇 formal sources\nreview: unchecked；未讀其餘全部",fillcolor="#f0f2f6"];
+ base->i [style=dashed]; i->iv [style=dashed,label="主張脈絡"]; iv->vii [style=dashed]; cat->vii [style=dotted,arrowhead=none]; 
+ }
+ vii->grh [style=dashed,color="#668eba",label="命題對照 HOLD",constraint=false];
+ vii->gr [style=dashed,color="#668eba",label="定義身分 HOLD",constraint=false];
+ subgraph cluster_review {
+ label="C｜研究迴圈：先查共用節點，再回到主命題（非數學證明依賴）"; color="#e1b87e";style="rounded";fontsize=13;fontcolor="#8d531b";
+ node [fillcolor="#fff4e5",color="#d9953f"];
+ gate1 [label="① 命題及量詞\n與原問題一致？"]; gate2 [label="② 定義與型別\n含完整／不完整 L？"];gate3 [label="③ 依賴、核心引理\n原生 kernel ／axioms"];gate4 [label="④ 反例與獨立重播\n只排除其實際範圍"];gate5 [label="⑤ PASS / HOLD / FAIL\n缺證據不升格"];
+ {rank=same;gate1;gate2;gate3;gate4;gate5}
+ edge [style=dashed,color="#c17a26",fontcolor="#8d531b"];gate1->gate2->gate3->gate4->gate5;gate5:s->gate1:s [label="不成立／新證據：重查",constraint=false];
+ }
+ grh->gate1 [style=dashed,color="#c17a26"]; gr->gate2 [style=dashed,color="#c17a26"]; vii->gate3 [style=dashed,color="#c17a26"];
+ footer [shape=plaintext,style="",fontcolor="#51677f",fontsize=10,label="固定版本 a2bbc6fd79ca59f967fa6599169d1e688ca75185｜局部來源與有限反例 PASS；完整證明、原生 Lean、普遍結論 HOLD｜未證實任何數學證明循環"];
+ gate3->footer [style=invis];
+}

@@ -1,0 +1,397 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>數學研究樹狀迴圈 R1</title><style>body{font:16px/1.7 system-ui,"Noto Sans TC",sans-serif;background:#f6f8fc;color:#172b46;margin:0}main{max-width:1500px;margin:auto;padding:24px}h1{line-height:1.2}section{background:#fff;border:1px solid #cad6e5;border-radius:14px;margin:20px 0;padding:16px;overflow:auto}svg{width:100%;height:auto;min-width:880px}a{color:#225f96}details{padding:12px;background:#e7eff9;border-radius:8px}code{overflow-wrap:anywhere}</style><main><h1>OpenAI 數學｜樹狀依賴與驗收迴圈 R1</h1><p>已讀原始碼的直接依賴、稿件中的聲稱與審查回饋必須分開。圖中橙色回路是研究者重查的流程，不是指控定理循環論證。這是局部圖，不是39篇全部的完整引用圖。</p><section><h2>01　算術張量曲線</h2><svg width="1232pt" height="637pt"
+ viewBox="0.00 0.00 1232.00 637.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(18 619)">
+<title>Proof</title>
+<polygon fill="#f6f8fc" stroke="transparent" points="-18,18 -18,-619 1214,-619 1214,18 -18,18"/>
+<text text-anchor="middle" x="598" y="-583.4" font-family="Noto Sans CJK TC" font-size="17.00">算術張量曲線｜證明依賴樹與驗收迴圈 R1</text>
+<text text-anchor="middle" x="598" y="-564.4" font-family="Noto Sans CJK TC" font-size="17.00">實線：已核直接 Lean 呼叫　　藍虛線：稿件主張或需核對的對應　　橙虛線：驗收流程，非證明循環</text>
+<g id="clust1" class="cluster">
+<title>cluster_lean</title>
+<path fill="#f6f8fc" stroke="#b7c8da" d="M20,-188C20,-188 757,-188 757,-188 763,-188 769,-194 769,-200 769,-200 769,-535 769,-535 769,-541 763,-547 757,-547 757,-547 20,-547 20,-547 14,-547 8,-541 8,-535 8,-535 8,-200 8,-200 8,-194 14,-188 20,-188"/>
+<text text-anchor="middle" x="388.5" y="-532.6" font-family="Noto Sans CJK TC" font-size="13.00" fill="#294d72">A｜Lean 原始碼：已核直接呼叫 ≠ 已驗證完整證明</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_review</title>
+<path fill="#f6f8fc" stroke="#e1b87e" d="M431,-63C431,-63 1171,-63 1171,-63 1177,-63 1183,-69 1183,-75 1183,-75 1183,-149 1183,-149 1183,-155 1177,-161 1171,-161 1171,-161 431,-161 431,-161 425,-161 419,-155 419,-149 419,-149 419,-75 419,-75 419,-69 425,-63 431,-63"/>
+<text text-anchor="middle" x="801" y="-146.6" font-family="Noto Sans CJK TC" font-size="13.00" fill="#8d531b">C｜研究迴圈：先查共用節點，再回到主命題（非數學證明依賴）</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_papers</title>
+<path fill="#f6f8fc" stroke="#b7c8da" d="M789,-194C789,-194 1176,-194 1176,-194 1182,-194 1188,-200 1188,-206 1188,-206 1188,-535 1188,-535 1188,-541 1182,-547 1176,-547 1176,-547 789,-547 789,-547 783,-547 777,-541 777,-535 777,-535 777,-206 777,-206 777,-200 783,-194 789,-194"/>
+<text text-anchor="middle" x="982.5" y="-532.6" font-family="Noto Sans CJK TC" font-size="13.00" fill="#294d72">B｜原始稿件範圍（39 篇中的局部抽讀）</text>
+</g>
+<!-- dict -->
+<g id="node1" class="node">
+<title>dict</title>
+<g id="a_node1"><a xlink:href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Carta/HilbertSpaceFormulation.lean" xlink:title="haveDictionary F\nglobalization F">
+<path fill="#ffffff" stroke="#93a5ba" d="M749.5,-495C749.5,-495 666.5,-495 666.5,-495 660.5,-495 654.5,-489 654.5,-483 654.5,-483 654.5,-469 654.5,-469 654.5,-463 660.5,-457 666.5,-457 666.5,-457 749.5,-457 749.5,-457 755.5,-457 761.5,-463 761.5,-469 761.5,-469 761.5,-483 761.5,-483 761.5,-489 755.5,-495 749.5,-495"/>
+<text text-anchor="middle" x="708" y="-479.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">haveDictionary F</text>
+<text text-anchor="middle" x="708" y="-467.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">globalization F</text>
+</a>
+</g>
+</g>
+<!-- aut -->
+<g id="node6" class="node">
+<title>aut</title>
+<path fill="#d8e9fa" stroke="#5284b2" stroke-width="2" d="M499.5,-422C499.5,-422 340.5,-422 340.5,-422 334.5,-422 328.5,-416 328.5,-410 328.5,-410 328.5,-396 328.5,-396 328.5,-390 334.5,-384 340.5,-384 340.5,-384 499.5,-384 499.5,-384 505.5,-384 511.5,-390 511.5,-396 511.5,-396 511.5,-410 511.5,-410 511.5,-416 505.5,-422 499.5,-422"/>
+<text text-anchor="middle" x="420" y="-406.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">AutRH.of_inputs → Carta.autRH</text>
+<text text-anchor="middle" x="420" y="-394.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">多路合流；下游證明共用</text>
+</g>
+<!-- dict&#45;&gt;aut -->
+<g id="edge1" class="edge">
+<title>dict&#45;&gt;aut</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M654.28,-459.89C648.13,-458.16 644,-457 644,-457 644,-457 566.19,-438.59 502.29,-423.47"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="502.79,-421.32 496.15,-422.02 501.77,-425.61 502.79,-421.32"/>
+</g>
+<!-- ram -->
+<g id="node2" class="node">
+<title>ram</title>
+<path fill="#fff0dc" stroke="#93a5ba" d="M622,-495C622,-495 502,-495 502,-495 496,-495 490,-489 490,-483 490,-483 490,-469 490,-469 490,-463 496,-457 502,-457 502,-457 622,-457 622,-457 628,-457 634,-463 634,-469 634,-469 634,-483 634,-483 634,-489 628,-495 622,-495"/>
+<text text-anchor="middle" x="562" y="-479.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">Closure.ramanujan F</text>
+<text text-anchor="middle" x="562" y="-467.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">局部 temperedness 依賴</text>
+</g>
+<!-- ram&#45;&gt;aut -->
+<g id="edge2" class="edge">
+<title>ram&#45;&gt;aut</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M525.8,-456.9C506.36,-447.18 482.28,-435.14 462.02,-425.01"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="462.75,-422.91 456.13,-422.07 460.78,-426.86 462.75,-422.91"/>
+</g>
+<!-- l2 -->
+<g id="node3" class="node">
+<title>l2</title>
+<path fill="#ffffff" stroke="#93a5ba" d="M458,-495C458,-495 366,-495 366,-495 360,-495 354,-489 354,-483 354,-483 354,-469 354,-469 354,-463 360,-457 366,-457 366,-457 458,-457 458,-457 464,-457 470,-463 470,-469 470,-469 470,-483 470,-483 470,-489 464,-495 458,-495"/>
+<text text-anchor="middle" x="412" y="-479.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">HilbDual.almostL2</text>
+<text text-anchor="middle" x="412" y="-467.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">of_tempered</text>
+</g>
+<!-- l2&#45;&gt;aut -->
+<g id="edge3" class="edge">
+<title>l2&#45;&gt;aut</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M414.06,-456.72C415.01,-448.25 416.16,-438.06 417.19,-428.91"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="419.4,-428.98 417.92,-422.47 415.02,-428.48 419.4,-428.98"/>
+</g>
+<!-- rank -->
+<g id="node4" class="node">
+<title>rank</title>
+<path fill="#ffffff" stroke="#93a5ba" d="M322,-495C322,-495 196,-495 196,-495 190,-495 184,-489 184,-483 184,-483 184,-469 184,-469 184,-463 190,-457 196,-457 196,-457 322,-457 322,-457 328,-457 334,-463 334,-469 334,-469 334,-483 334,-483 334,-489 328,-495 322,-495"/>
+<text text-anchor="middle" x="259" y="-479.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">Closure.rankin_product F</text>
+<text text-anchor="middle" x="259" y="-467.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">張量積依賴</text>
+</g>
+<!-- rank&#45;&gt;aut -->
+<g id="edge4" class="edge">
+<title>rank&#45;&gt;aut</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M300.04,-456.9C322.37,-447.05 350.09,-434.83 373.25,-424.62"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="374.16,-426.63 379.03,-422.07 372.38,-422.59 374.16,-426.63"/>
+</g>
+<!-- tower -->
+<g id="node5" class="node">
+<title>tower</title>
+<path fill="#fff0dc" stroke="#93a5ba" d="M151.5,-495C151.5,-495 28.5,-495 28.5,-495 22.5,-495 16.5,-489 16.5,-483 16.5,-483 16.5,-469 16.5,-469 16.5,-463 22.5,-457 28.5,-457 28.5,-457 151.5,-457 151.5,-457 157.5,-457 163.5,-463 163.5,-469 163.5,-469 163.5,-483 163.5,-483 163.5,-489 157.5,-495 151.5,-495"/>
+<text text-anchor="middle" x="90" y="-479.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">Closure.existsTower</text>
+<text text-anchor="middle" x="90" y="-467.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">Closure.ze → .cusp … .rh</text>
+</g>
+<!-- tower&#45;&gt;aut -->
+<g id="edge5" class="edge">
+<title>tower&#45;&gt;aut</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M163.65,-459.15C212.75,-448.59 277.61,-434.63 329.81,-423.4"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="330.41,-425.53 336.11,-422.05 329.49,-421.22 330.41,-425.53"/>
+</g>
+<!-- exists -->
+<g id="node7" class="node">
+<title>exists</title>
+<g id="a_node7"><a xlink:href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Carta/HilbertSpaceFormulation.lean" xlink:title="Carta.exists_autRH F\n共用證明封裝">
+<path fill="#1d4f79" stroke="#1d4f79" stroke-width="2" d="M499,-334C499,-334 397,-334 397,-334 391,-334 385,-328 385,-322 385,-322 385,-308 385,-308 385,-302 391,-296 397,-296 397,-296 499,-296 499,-296 505,-296 511,-302 511,-308 511,-308 511,-322 511,-322 511,-328 505,-334 499,-334"/>
+<text text-anchor="middle" x="448" y="-318.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#ffffff">Carta.exists_autRH F</text>
+<text text-anchor="middle" x="448" y="-306.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#ffffff">共用證明封裝</text>
+</a>
+</g>
+</g>
+<!-- aut&#45;&gt;exists -->
+<g id="edge6" class="edge">
+<title>aut&#45;&gt;exists</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M425.94,-383.76C430.06,-371.11 435.59,-354.11 440.09,-340.3"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="442.22,-340.89 442.07,-334.21 438.02,-339.52 442.22,-340.89"/>
+</g>
+<!-- grh -->
+<g id="node8" class="node">
+<title>grh</title>
+<g id="a_node8"><a xlink:href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GrandRiemannHypothesis.lean" xlink:title="GrandRiemannHypothesis\nIncompleteRH：去除有限 S\n標準與 Rankin–Selberg">
+<path fill="#e4f1fc" stroke="#93a5ba" d="M515.5,-246C515.5,-246 380.5,-246 380.5,-246 374.5,-246 368.5,-240 368.5,-234 368.5,-234 368.5,-208 368.5,-208 368.5,-202 374.5,-196 380.5,-196 380.5,-196 515.5,-196 515.5,-196 521.5,-196 527.5,-202 527.5,-208 527.5,-208 527.5,-234 527.5,-234 527.5,-240 521.5,-246 515.5,-246"/>
+<text text-anchor="middle" x="448" y="-230.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">GrandRiemannHypothesis</text>
+<text text-anchor="middle" x="448" y="-218.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">IncompleteRH：去除有限 S</text>
+<text text-anchor="middle" x="448" y="-206.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">標準與 Rankin–Selberg</text>
+</a>
+</g>
+</g>
+<!-- exists&#45;&gt;grh -->
+<g id="edge7" class="edge">
+<title>exists&#45;&gt;grh</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M448,-295.82C448,-283.47 448,-266.83 448,-252.48"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="450.21,-252.37 448,-246.07 445.8,-252.37 450.21,-252.37"/>
+</g>
+<!-- gr -->
+<g id="node9" class="node">
+<title>gr</title>
+<g id="a_node9"><a xlink:href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Challenges/GeneralizedRamanujan.lean#L245-L275" xlink:title="GeneralizedRamanujan\nAlmostL2 與球面 Satake 根">
+<path fill="#e4f1fc" stroke="#93a5ba" d="M692,-240C692,-240 560,-240 560,-240 554,-240 548,-234 548,-228 548,-228 548,-214 548,-214 548,-208 554,-202 560,-202 560,-202 692,-202 692,-202 698,-202 704,-208 704,-214 704,-214 704,-228 704,-228 704,-234 698,-240 692,-240"/>
+<text text-anchor="middle" x="626" y="-224.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">GeneralizedRamanujan</text>
+<text text-anchor="middle" x="626" y="-212.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">AlmostL2 與球面 Satake 根</text>
+</a>
+</g>
+</g>
+<!-- exists&#45;&gt;gr -->
+<g id="edge8" class="edge">
+<title>exists&#45;&gt;gr</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" d="M483.17,-295.82C512.54,-280.64 554.46,-258.98 585.28,-243.04"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="586.32,-244.99 590.91,-240.14 584.3,-241.07 586.32,-244.99"/>
+</g>
+<!-- gate1 -->
+<g id="node15" class="node">
+<title>gate1</title>
+<path fill="#fff4e5" stroke="#d9953f" d="M514.5,-109C514.5,-109 439.5,-109 439.5,-109 433.5,-109 427.5,-103 427.5,-97 427.5,-97 427.5,-83 427.5,-83 427.5,-77 433.5,-71 439.5,-71 439.5,-71 514.5,-71 514.5,-71 520.5,-71 526.5,-77 526.5,-83 526.5,-83 526.5,-97 526.5,-97 526.5,-103 520.5,-109 514.5,-109"/>
+<text text-anchor="middle" x="477" y="-93.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">① 命題及量詞</text>
+<text text-anchor="middle" x="477" y="-81.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">與原問題一致？</text>
+</g>
+<!-- grh&#45;&gt;gate1 -->
+<g id="edge20" class="edge">
+<title>grh&#45;&gt;gate1</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M453.45,-195.74C458.61,-172.79 466.32,-138.52 471.49,-115.5"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="473.65,-115.95 472.88,-109.32 469.35,-114.98 473.65,-115.95"/>
+</g>
+<!-- gate2 -->
+<g id="node16" class="node">
+<title>gate2</title>
+<path fill="#fff4e5" stroke="#d9953f" d="M673.5,-109C673.5,-109 578.5,-109 578.5,-109 572.5,-109 566.5,-103 566.5,-97 566.5,-97 566.5,-83 566.5,-83 566.5,-77 572.5,-71 578.5,-71 578.5,-71 673.5,-71 673.5,-71 679.5,-71 685.5,-77 685.5,-83 685.5,-83 685.5,-97 685.5,-97 685.5,-103 679.5,-109 673.5,-109"/>
+<text text-anchor="middle" x="626" y="-93.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">② 定義與型別</text>
+<text text-anchor="middle" x="626" y="-81.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">含完整／不完整 L？</text>
+</g>
+<!-- gr&#45;&gt;gate2 -->
+<g id="edge21" class="edge">
+<title>gr&#45;&gt;gate2</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M626,-201.79C626,-179.22 626,-140.67 626,-115.52"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="628.21,-115.42 626,-109.12 623.8,-115.42 628.21,-115.42"/>
+</g>
+<!-- base -->
+<g id="node10" class="node">
+<title>base</title>
+<path fill="#fff0dc" stroke="#93a5ba" d="M1158.5,-495C1158.5,-495 1021.5,-495 1021.5,-495 1015.5,-495 1009.5,-489 1009.5,-483 1009.5,-483 1009.5,-469 1009.5,-469 1009.5,-463 1015.5,-457 1021.5,-457 1021.5,-457 1158.5,-457 1158.5,-457 1164.5,-457 1170.5,-463 1170.5,-469 1170.5,-469 1170.5,-483 1170.5,-483 1170.5,-489 1164.5,-495 1158.5,-495"/>
+<text text-anchor="middle" x="1090" y="-479.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">較早 Dedekind ζ / Artin 結果</text>
+<text text-anchor="middle" x="1090" y="-467.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">稿件引用；獨立證明 HOLD</text>
+</g>
+<!-- i -->
+<g id="node11" class="node">
+<title>i</title>
+<path fill="#ffffff" stroke="#93a5ba" d="M1136.5,-422C1136.5,-422 1043.5,-422 1043.5,-422 1037.5,-422 1031.5,-416 1031.5,-410 1031.5,-410 1031.5,-396 1031.5,-396 1031.5,-390 1037.5,-384 1043.5,-384 1043.5,-384 1136.5,-384 1136.5,-384 1142.5,-384 1148.5,-390 1148.5,-396 1148.5,-396 1148.5,-410 1148.5,-410 1148.5,-416 1142.5,-422 1136.5,-422"/>
+<text text-anchor="middle" x="1090" y="-406.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">I / II：算術幾何與譜</text>
+<text text-anchor="middle" x="1090" y="-394.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">稿件主張</text>
+</g>
+<!-- base&#45;&gt;i -->
+<g id="edge9" class="edge">
+<title>base&#45;&gt;i</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" stroke-dasharray="5,2" d="M1090,-456.72C1090,-448.25 1090,-438.06 1090,-428.91"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="1092.21,-428.77 1090,-422.47 1087.8,-428.77 1092.21,-428.77"/>
+</g>
+<!-- iv -->
+<g id="node12" class="node">
+<title>iv</title>
+<g id="a_node12"><a xlink:href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.tex#L12977-L13069" xlink:title="IV：completed divisor\n全階循環交集、單射非零 profile">
+<path fill="#fff0dc" stroke="#93a5ba" d="M1168,-334C1168,-334 1012,-334 1012,-334 1006,-334 1000,-328 1000,-322 1000,-322 1000,-308 1000,-308 1000,-302 1006,-296 1012,-296 1012,-296 1168,-296 1168,-296 1174,-296 1180,-302 1180,-308 1180,-308 1180,-322 1180,-322 1180,-328 1174,-334 1168,-334"/>
+<text text-anchor="middle" x="1090" y="-318.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">IV：completed divisor</text>
+<text text-anchor="middle" x="1090" y="-306.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">全階循環交集、單射非零 profile</text>
+</a>
+</g>
+</g>
+<!-- i&#45;&gt;iv -->
+<g id="edge10" class="edge">
+<title>i&#45;&gt;iv</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" stroke-dasharray="5,2" d="M1090,-383.76C1090,-371.22 1090,-354.41 1090,-340.68"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="1092.21,-340.51 1090,-334.21 1087.8,-340.51 1092.21,-340.51"/>
+<text text-anchor="middle" x="1108.5" y="-359.8" font-family="Noto Sans CJK TC" font-size="9.00" fill="#365a79">主張脈絡</text>
+</g>
+<!-- vii -->
+<g id="node13" class="node">
+<title>vii</title>
+<g id="a_node13"><a xlink:href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.tex#L191-L208" xlink:title="VII：completed L 零點與重數\n各處 temperedness">
+<path fill="#e4f1fc" stroke="#93a5ba" d="M952.5,-240C952.5,-240 811.5,-240 811.5,-240 805.5,-240 799.5,-234 799.5,-228 799.5,-228 799.5,-214 799.5,-214 799.5,-208 805.5,-202 811.5,-202 811.5,-202 952.5,-202 952.5,-202 958.5,-202 964.5,-208 964.5,-214 964.5,-214 964.5,-228 964.5,-228 964.5,-234 958.5,-240 952.5,-240"/>
+<text text-anchor="middle" x="882" y="-224.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">VII：completed L 零點與重數</text>
+<text text-anchor="middle" x="882" y="-212.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">各處 temperedness</text>
+</a>
+</g>
+</g>
+<!-- iv&#45;&gt;vii -->
+<g id="edge11" class="edge">
+<title>iv&#45;&gt;vii</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" stroke-dasharray="5,2" d="M1048.91,-295.82C1014.43,-280.58 965.19,-258.8 929.13,-242.85"/>
+<polygon fill="#275b87" stroke="#275b87" stroke-width="1.55" points="929.66,-240.67 923.01,-240.14 927.88,-244.7 929.66,-240.67"/>
+</g>
+<!-- vii&#45;&gt;grh -->
+<g id="edge13" class="edge">
+<title>vii&#45;&gt;grh</title>
+<path fill="none" stroke="#668eba" stroke-width="1.55" stroke-dasharray="5,2" d="M807.49,-240.04C757.97,-252.7 702,-267 702,-267 702,-267 638,-267 638,-267 638,-267 538,-246 538,-246 538,-246 536.59,-245.61 534.12,-244.92"/>
+<polygon fill="#668eba" stroke="#668eba" stroke-width="1.55" points="534.34,-242.69 527.68,-243.13 533.16,-246.94 534.34,-242.69"/>
+<text text-anchor="middle" x="670" y="-265.8" font-family="Noto Sans CJK TC" font-size="9.00" fill="#365a79">命題對照 HOLD</text>
+</g>
+<!-- vii&#45;&gt;gr -->
+<g id="edge14" class="edge">
+<title>vii&#45;&gt;gr</title>
+<path fill="none" stroke="#668eba" stroke-width="1.55" stroke-dasharray="5,2" d="M799.4,-221C771,-221 739.18,-221 710.62,-221"/>
+<polygon fill="#668eba" stroke="#668eba" stroke-width="1.55" points="710.5,-218.8 704.2,-221 710.5,-223.21 710.5,-218.8"/>
+<text text-anchor="middle" x="751.75" y="-226.8" font-family="Noto Sans CJK TC" font-size="9.00" fill="#365a79">定義身分 HOLD</text>
+</g>
+<!-- gate3 -->
+<g id="node17" class="node">
+<title>gate3</title>
+<path fill="#fff4e5" stroke="#d9953f" d="M841,-109C841,-109 737,-109 737,-109 731,-109 725,-103 725,-97 725,-97 725,-83 725,-83 725,-77 731,-71 737,-71 737,-71 841,-71 841,-71 847,-71 853,-77 853,-83 853,-83 853,-97 853,-97 853,-103 847,-109 841,-109"/>
+<text text-anchor="middle" x="789" y="-93.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">③ 依賴、核心引理</text>
+<text text-anchor="middle" x="789" y="-81.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">原生 kernel ／axioms</text>
+</g>
+<!-- vii&#45;&gt;gate3 -->
+<g id="edge22" class="edge">
+<title>vii&#45;&gt;gate3</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M868.87,-201.79C852.33,-178.84 823.86,-139.35 805.76,-114.25"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="807.53,-112.94 802.06,-109.12 803.96,-115.52 807.53,-112.94"/>
+</g>
+<!-- cat -->
+<g id="node14" class="node">
+<title>cat</title>
+<path fill="#f0f2f6" stroke="#93a5ba" d="M967.5,-340C967.5,-340 796.5,-340 796.5,-340 790.5,-340 784.5,-334 784.5,-328 784.5,-328 784.5,-302 784.5,-302 784.5,-296 790.5,-290 796.5,-290 796.5,-290 967.5,-290 967.5,-290 973.5,-290 979.5,-296 979.5,-302 979.5,-302 979.5,-328 979.5,-328 979.5,-334 973.5,-340 967.5,-340"/>
+<text text-anchor="middle" x="882" y="-324.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">39 篇／19,125 頁</text>
+<text text-anchor="middle" x="882" y="-312.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">目錄只列 11 篇 formal sources</text>
+<text text-anchor="middle" x="882" y="-300.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">review: unchecked；未讀其餘全部</text>
+</g>
+<!-- cat&#45;&gt;vii -->
+<g id="edge12" class="edge">
+<title>cat&#45;&gt;vii</title>
+<path fill="none" stroke="#275b87" stroke-width="1.55" stroke-dasharray="1,5" d="M882,-289.83C882,-274.28 882,-254.41 882,-240.2"/>
+</g>
+<!-- gate1&#45;&gt;gate2 -->
+<g id="edge15" class="edge">
+<title>gate1&#45;&gt;gate2</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M526.52,-90C526.62,-90 526.67,-90 526.67,-90 526.67,-90 545.21,-90 559.63,-90"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="559.98,-92.21 566.28,-90 559.98,-87.8 559.98,-92.21"/>
+</g>
+<!-- gate2&#45;&gt;gate3 -->
+<g id="edge16" class="edge">
+<title>gate2&#45;&gt;gate3</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M685.74,-90C693.3,-90 707.34,-90 718.45,-90"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="718.6,-92.21 724.9,-90 718.6,-87.8 718.6,-92.21"/>
+</g>
+<!-- gate4 -->
+<g id="node18" class="node">
+<title>gate4</title>
+<path fill="#fff4e5" stroke="#d9953f" d="M993.5,-109C993.5,-109 904.5,-109 904.5,-109 898.5,-109 892.5,-103 892.5,-97 892.5,-97 892.5,-83 892.5,-83 892.5,-77 898.5,-71 904.5,-71 904.5,-71 993.5,-71 993.5,-71 999.5,-71 1005.5,-77 1005.5,-83 1005.5,-83 1005.5,-97 1005.5,-97 1005.5,-103 999.5,-109 993.5,-109"/>
+<text text-anchor="middle" x="949" y="-93.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">④ 反例與獨立重播</text>
+<text text-anchor="middle" x="949" y="-81.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">只排除其實際範圍</text>
+</g>
+<!-- gate3&#45;&gt;gate4 -->
+<g id="edge17" class="edge">
+<title>gate3&#45;&gt;gate4</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M853.13,-90C862.64,-90 876.39,-90 885.66,-90"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="885.9,-92.21 892.2,-90 885.9,-87.8 885.9,-92.21"/>
+</g>
+<!-- footer -->
+<g id="node20" class="node">
+<title>footer</title>
+<text text-anchor="middle" x="789" y="-15.5" font-family="Noto Sans CJK TC" font-size="10.00" fill="#51677f">固定版本 a2bbc6fd79ca59f967fa6599169d1e688ca75185｜局部來源與有限反例 PASS；完整證明、原生 Lean、普遍結論 HOLD｜未證實任何數學證明循環</text>
+</g>
+<!-- gate3&#45;&gt;footer -->
+<!-- gate5 -->
+<g id="node19" class="node">
+<title>gate5</title>
+<path fill="#fff4e5" stroke="#d9953f" d="M1162.5,-109C1162.5,-109 1057.5,-109 1057.5,-109 1051.5,-109 1045.5,-103 1045.5,-97 1045.5,-97 1045.5,-83 1045.5,-83 1045.5,-77 1051.5,-71 1057.5,-71 1057.5,-71 1162.5,-71 1162.5,-71 1168.5,-71 1174.5,-77 1174.5,-83 1174.5,-83 1174.5,-97 1174.5,-97 1174.5,-103 1168.5,-109 1162.5,-109"/>
+<text text-anchor="middle" x="1110" y="-93.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">⑤ PASS / HOLD / FAIL</text>
+<text text-anchor="middle" x="1110" y="-81.2" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">缺證據不升格</text>
+</g>
+<!-- gate4&#45;&gt;gate5 -->
+<g id="edge18" class="edge">
+<title>gate4&#45;&gt;gate5</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M1005.55,-90C1011.8,-90 1026.99,-90 1039.14,-90"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="1039.2,-92.21 1045.5,-90 1039.2,-87.8 1039.2,-92.21"/>
+</g>
+<!-- gate5&#45;&gt;gate1 -->
+<g id="edge19" class="edge">
+<title>gate5:s&#45;&gt;gate1:s</title>
+<path fill="none" stroke="#c17a26" stroke-width="1.55" stroke-dasharray="5,2" d="M1110,-70C1110,-70 1043.5,-71 1043.5,-71 1043.5,-71 1016,-158 1016,-158 1016,-158 557,-158 557,-158 557,-158 526.5,-71 526.5,-71 526.5,-71 496.89,-70.4 483.47,-70.13"/>
+<polygon fill="#c17a26" stroke="#c17a26" stroke-width="1.55" points="483.34,-67.92 477,-70 483.25,-72.33 483.34,-67.92"/>
+<text text-anchor="middle" x="754" y="-171.8" font-family="Noto Sans CJK TC" font-size="9.00" fill="#8d531b">不成立／新證據：重查</text>
+</g>
+</g>
+</svg>
+
+</section><section><h2>02　PolySatElim：運算迴圈獨立對照</h2><svg width="874pt" height="90pt"
+ viewBox="0.00 0.00 873.80 90.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 75.8)">
+<title>Poly</title>
+<polygon fill="#f6f8fc" stroke="transparent" points="-14.4,14.4 -14.4,-75.8 859.4,-75.8 859.4,14.4 -14.4,14.4"/>
+<text text-anchor="middle" x="422.5" y="-46.2" font-family="Noto Sans CJK TC" font-size="14.00">PolySatElim｜另一種真正的運算迴圈（不是張量曲線的依賴）</text>
+<!-- input -->
+<g id="node1" class="node">
+<title>input</title>
+<path fill="#ffffff" stroke="#95a7bc" d="M74,-38.4C74,-38.4 12,-38.4 12,-38.4 6,-38.4 0,-32.4 0,-26.4 0,-26.4 0,-14.4 0,-14.4 0,-8.4 6,-2.4 12,-2.4 12,-2.4 74,-2.4 74,-2.4 80,-2.4 86,-8.4 86,-14.4 86,-14.4 86,-26.4 86,-26.4 86,-32.4 80,-38.4 74,-38.4"/>
+<text text-anchor="middle" x="43" y="-23.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">CNF 輸入</text>
+<text text-anchor="middle" x="43" y="-11.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">原始文字數 S₀</text>
+</g>
+<!-- elim -->
+<g id="node2" class="node">
+<title>elim</title>
+<path fill="#ffffff" stroke="#95a7bc" d="M203,-38.4C203,-38.4 135,-38.4 135,-38.4 129,-38.4 123,-32.4 123,-26.4 123,-26.4 123,-14.4 123,-14.4 123,-8.4 129,-2.4 135,-2.4 135,-2.4 203,-2.4 203,-2.4 209,-2.4 215,-8.4 215,-14.4 215,-14.4 215,-26.4 215,-26.4 215,-32.4 209,-38.4 203,-38.4"/>
+<text text-anchor="middle" x="169" y="-23.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">消去一個變數</text>
+<text text-anchor="middle" x="169" y="-11.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">Davis–Putnam</text>
+</g>
+<!-- input&#45;&gt;elim -->
+<g id="edge1" class="edge">
+<title>input&#45;&gt;elim</title>
+<path fill="none" stroke="#275b87" d="M86.33,-20.4C96,-20.4 106.38,-20.4 116.39,-20.4"/>
+<polygon fill="#275b87" stroke="#275b87" points="116.4,-22.68 122.9,-20.4 116.4,-18.13 116.4,-22.68"/>
+</g>
+<!-- size -->
+<g id="node3" class="node">
+<title>size</title>
+<path fill="#fff0dc" stroke="#95a7bc" d="M417,-38.4C417,-38.4 342,-38.4 342,-38.4 336,-38.4 330,-32.4 330,-26.4 330,-26.4 330,-14.4 330,-14.4 330,-8.4 336,-2.4 342,-2.4 342,-2.4 417,-2.4 417,-2.4 423,-2.4 429,-8.4 429,-14.4 429,-14.4 429,-26.4 429,-26.4 429,-32.4 423,-38.4 417,-38.4"/>
+<text text-anchor="middle" x="379.5" y="-23.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">工作公式 Cᵢ₊₁</text>
+<text text-anchor="middle" x="379.5" y="-11.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">上界 m → m+m²</text>
+</g>
+<!-- elim&#45;&gt;size -->
+<g id="edge2" class="edge">
+<title>elim&#45;&gt;size</title>
+<path fill="none" stroke="#275b87" d="M215.24,-20.4C246.91,-20.4 289.4,-20.4 323.09,-20.4"/>
+<polygon fill="#275b87" stroke="#275b87" points="323.21,-22.68 329.71,-20.4 323.21,-18.13 323.21,-22.68"/>
+</g>
+<!-- size&#45;&gt;elim -->
+<g id="edge3" class="edge">
+<title>size&#45;&gt;elim</title>
+<path fill="none" stroke="#bf7828" d="M329.74,-6.46C323.81,-5.2 317.79,-4.13 312,-3.4 277.16,0.98 267.81,1.21 233,-3.4 229.26,-3.9 225.42,-4.55 221.58,-5.32"/>
+<polygon fill="#bf7828" stroke="#bf7828" points="221.01,-3.11 215.13,-6.7 221.96,-7.56 221.01,-3.11"/>
+<text text-anchor="middle" x="272.5" y="-6.4" font-family="Noto Sans CJK TC" font-size="10.00">下一輪，輸入已變</text>
+</g>
+<!-- decide -->
+<g id="node4" class="node">
+<title>decide</title>
+<path fill="#ffffff" stroke="#95a7bc" d="M588,-38.4C588,-38.4 517,-38.4 517,-38.4 511,-38.4 505,-32.4 505,-26.4 505,-26.4 505,-14.4 505,-14.4 505,-8.4 511,-2.4 517,-2.4 517,-2.4 588,-2.4 588,-2.4 594,-2.4 600,-8.4 600,-14.4 600,-14.4 600,-26.4 600,-26.4 600,-32.4 594,-38.4 588,-38.4"/>
+<text text-anchor="middle" x="552.5" y="-23.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">最終餘式</text>
+<text text-anchor="middle" x="552.5" y="-11.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">是否存在空子句</text>
+</g>
+<!-- size&#45;&gt;decide -->
+<g id="edge4" class="edge">
+<title>size&#45;&gt;decide</title>
+<path fill="none" stroke="#275b87" d="M429.04,-20.4C450.61,-20.4 476.06,-20.4 498.16,-20.4"/>
+<polygon fill="#275b87" stroke="#275b87" points="498.4,-22.68 504.9,-20.4 498.4,-18.13 498.4,-22.68"/>
+<text text-anchor="middle" x="467" y="-23.4" font-family="Noto Sans CJK TC" font-size="10.00">輪數結束</text>
+</g>
+<!-- gate -->
+<g id="node5" class="node">
+<title>gate</title>
+<path fill="#f6dfe0" stroke="#b26464" d="M833,-38.4C833,-38.4 717,-38.4 717,-38.4 711,-38.4 705,-32.4 705,-26.4 705,-26.4 705,-14.4 705,-14.4 705,-8.4 711,-2.4 717,-2.4 717,-2.4 833,-2.4 833,-2.4 839,-2.4 845,-8.4 845,-14.4 845,-14.4 845,-26.4 845,-26.4 845,-32.4 839,-38.4 833,-38.4"/>
+<text text-anchor="middle" x="775" y="-23.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">全域多項式時間？</text>
+<text text-anchor="middle" x="775" y="-11.6" font-family="Noto Sans CJK TC" font-size="11.00" fill="#172b46">必須另證固定初始規模界</text>
+</g>
+<!-- decide&#45;&gt;gate -->
+<g id="edge5" class="edge">
+<title>decide&#45;&gt;gate</title>
+<path fill="none" stroke="#275b87" stroke-dasharray="5,2" d="M600.26,-20.4C628.59,-20.4 665.39,-20.4 697.83,-20.4"/>
+<polygon fill="#275b87" stroke="#275b87" points="698.19,-22.68 704.69,-20.4 698.19,-18.13 698.19,-22.68"/>
+<text text-anchor="middle" x="652.5" y="-23.4" font-family="Noto Sans CJK TC" font-size="10.00">正確性≠時間界</text>
+</g>
+</g>
+</svg>
+
+<p>原始上界 m → m+m²；m=2,6,42,1806,3263442。上界不是實際公式大小，不構成演算法下界或 P≠NP 的證明。<a href="https://github.com/MettaMazza/SFT-v4-LEAN-VERIFIED/blob/sft-echos-auto-contributions/model/SFT/EchoContributions/PolySatElim.lean#L1461-L1480">原始 Lean 定義</a> · <a href="https://api.datacite.org/dois/10.5281/zenodo.25848114">DOI 登錄</a>。</p></section><section><h2>03　驗收狀態與來源</h2><ul><li>固定 commit <code>a2bbc6fd79ca59f967fa6599169d1e688ca75185</code>；<a href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Carta/HilbertSpaceFormulation.lean">Carta.autRH / exists_autRH</a> 直接呼叫已讀。</li><li><a href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/formalization.yaml">形式化目錄</a>：11/39列入來源，review unchecked；不代表未列稿件未被其他證明使用。</li><li><a href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Langlands/Carta/AutRH/Proof.lean#L30-L62">已有 completed / incomplete order 橋接候選</a>，前提仍需核對，未判定缺橋。</li><li>R1 有限反例 PASS，但完整證明、原生Lean、普遍 GRH / Ramanujan HOLD。下一步只選共同基礎引理優先。</li></ul></section></main></html>

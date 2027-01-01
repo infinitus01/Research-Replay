@@ -13,6 +13,10 @@ Reproducible research, independent verification, negative controls, benchmark da
 - 包含上游固定版本、輸入、程式、基準與負對照、原始輸出及 SHA-256；每次後續修正另建版本。
 - 不公開私人資料、金鑰或未獲授權的原始資料。第三方檔案沿用其原始授權，各案例個別標示；本庫不宣稱替第三方授權。
 
+## 數學證明依賴圖 / Mathematical proof dependency maps
+
+- [進入專區｜算術張量曲線 R1 與 PolySatElim 迴圈](math-proof-dependencies/README.md) — 原始碼依賴、命題身分與驗收回饋分層。局部讀源 PASS；完整證明及原生 Lean HOLD。
+
 ## 案例 / Cases
 
 | 日期 | 案例 | 證據層級 | 狀態 |

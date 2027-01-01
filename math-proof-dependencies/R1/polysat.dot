@@ -1,0 +1,11 @@
+digraph Poly {
+ graph [rankdir=LR,bgcolor="#f6f8fc",pad=".2",nodesep=".35",ranksep=".48",fontname="Noto Sans CJK TC",labelloc=t,fontsize=14,label="PolySatElim｜另一種真正的運算迴圈（不是張量曲線的依賴）"];
+ node [shape=box,style="rounded,filled",fillcolor="#ffffff",color="#95a7bc",fontname="Noto Sans CJK TC",fontsize=11,fontcolor="#172b46"];
+ edge [color="#275b87",fontname="Noto Sans CJK TC",fontsize=10,arrowsize=.65];
+ input [label="CNF 輸入\n原始文字數 S₀"];
+ elim [label="消去一個變數\nDavis–Putnam"];
+ size [label="工作公式 Cᵢ₊₁\n上界 m → m+m²",fillcolor="#fff0dc"];
+ decide [label="最終餘式\n是否存在空子句"];
+ gate [label="全域多項式時間？\n必須另證固定初始規模界",fillcolor="#f6dfe0",color="#b26464"];
+ input->elim->size;size->elim [label="下一輪，輸入已變",color="#bf7828",constraint=false];size->decide [label="輪數結束"];decide->gate [style=dashed,label="正確性≠時間界"];
+}
