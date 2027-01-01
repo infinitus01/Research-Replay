@@ -1,0 +1,1 @@
+{"batch":{"any_frame_false_complete":2016,"complete":16,"none":63504,"partial":2016,"total":65536},"cases":512,"changed_only":{"false_accept":252,"false_reject":4},"duplicate_retry":0,"prior_retained":512,"same_as_success":{"false_accept":252,"false_reject":4},"same_byte_valid":4,"save_only":{"false_accept":248,"false_reject":0},"valid_commit":8}
