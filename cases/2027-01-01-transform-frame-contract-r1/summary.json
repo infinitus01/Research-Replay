@@ -1,0 +1,12 @@
+{
+  "inverse_pass": 240,
+  "point_wrong_w": 768,
+  "same_abs_volume": 57600,
+  "same_labelled": 240,
+  "same_orientation": 28800,
+  "same_orientation_wrong_label": 28560,
+  "same_shape": 57600,
+  "same_shape_wrong_label": 57360,
+  "total": 57600,
+  "vector_wrong_w": 576
+}

@@ -1,0 +1,5 @@
+python replay.py
+python verify.py
+python -I -O replay.py
+python -I -O verify.py
+Both runs must reproduce maps.csv and summary.json exactly; verifier must exit 0.
