@@ -1,0 +1,17 @@
+{
+  "center": 3844,
+  "center_not_contain": 2619,
+  "center_same_count_different_ids": 482,
+  "center_same_ids": 100,
+  "contain": 1225,
+  "contain_same_count_different_ids": 1346,
+  "contain_same_ids": 100,
+  "intersect": 8100,
+  "intersect_not_center": 4256,
+  "intersect_same_count_different_ids": 1388,
+  "intersect_same_ids": 676,
+  "pairs": 10000,
+  "triangle_actual_overlap": 0,
+  "triangle_bbox_overlap": 1,
+  "window_pairs": 30000
+}
