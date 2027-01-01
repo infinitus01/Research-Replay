@@ -1,0 +1,24 @@
+{
+  "ambiguous_threshold_decisions": 7060,
+  "cases": 33330,
+  "first_example": [
+    "0:1;1:1",
+    2,
+    0,
+    2,
+    4,
+    "0;1;2",
+    "1",
+    1
+  ],
+  "interval_match": 33330,
+  "nonunique": 4700,
+  "q1_cases": 11110,
+  "q1_nonunique": 980,
+  "q2_cases": 11110,
+  "q2_nonunique": 2740,
+  "q3_cases": 11110,
+  "q3_nonunique": 980,
+  "threshold_decisions": 133320,
+  "worlds_with_ambiguous_threshold": 4700
+}
