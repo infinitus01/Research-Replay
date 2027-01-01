@@ -1,0 +1,20 @@
+{
+  "run_id":"20270102_0100_distance_population_contract_r1",
+  "mode":"AUTO_RESEARCH","template_only":false,
+  "title":"Distance population contract R1",
+  "upstream":"https://github.com/scipy/scipy",
+  "pr":"https://github.com/scipy/scipy/pull/27541",
+  "revision":"723bcc42add9305d0a699fb8535d0da137e2efd2",
+  "source_blob":"cdb4178213d9f3334619e0fdc5977f26b9ad057f",
+  "upstream_license":"BSD-3-Clause; blob 1032aece8a8109d67f238de6865d8b08e750a8c0",
+  "scope":"Own exact rational finite model only; no SciPy execution, no native, no material or GPU inference, no defect claim",
+  "populations":"All unordered multisets with replacement: n=2..5; 1D integers -2..2; 2D grid {-1,0,1}^2",
+  "pairs":"All unordered original index pairs including equal-coordinate pairs; compare duplicated population X||X using same indices",
+  "covariance":"Sample ddof=1; dimension 1 standardized squared Euclidean, dimension 2 full Mahalanobis squared. Reject n<=dimension or singular. ddof=0 control on nonsingular originals only",
+  "controls":"Raw Euclidean; supplied original covariance; ddof=0; same pair identity, rank and ties; singular no inverse",
+  "threshold":"Inclusive squared distance <= 5/2; exact Fraction",
+  "expected":"For nonsingular same duplicated population, sample covariance scales 2(n-1)/(2n-1), squared distance inverse scale; fixed covariance and ddof0 invariant; test threshold flips separately; no universal reversal claim",
+  "independent_oracle":"Explicit pair-difference covariance and Gaussian elimination; independent population roster and pair sequence check; recompute counters, negative altered-row rejection",
+  "budget":{"solve_seconds":300,"audit_seconds":300,"max_attempts":3,"threads":1},
+  "environment":{"python":"3.12.16","cpu_visible":9,"memory_available_mib":7812,"disk_available_gib":18}
+}

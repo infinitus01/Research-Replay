@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "covariance_scale_pass": 1742,
+    "ddof0_pass": 14912,
+    "distance_scale_pass": 14912,
+    "equal_coordinate_pairs": 2372,
+    "fail_to_pass": 0,
+    "fixed_covariance_pass": 14912,
+    "nonsingular": 1742,
+    "pair_comparisons": 14912,
+    "pass_to_fail": 246,
+    "populations": 2238,
+    "populations_d1": 246,
+    "populations_d2": 1992,
+    "ranking_order_pass": 1742,
+    "ranking_ties_pass": 1742,
+    "singular_or_too_few": 496,
+    "threshold_flip": 246
+  },
+  "witness": {
+    "B": [
+      "4/3"
+    ],
+    "C": [
+      "2"
+    ],
+    "X": [
+      [
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "d": 1,
+    "n": 2,
+    "pairs": [
+      [
+        0,
+        1,
+        "2",
+        "3",
+        "2",
+        "4",
+        "4",
+        4,
+        true,
+        false
+      ]
+    ],
+    "valid": true
+  }
+}
