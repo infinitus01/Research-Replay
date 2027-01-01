@@ -1,0 +1,11 @@
+{
+  "all_samples": 929,
+  "cases": 1680,
+  "display_frames": 75040,
+  "endpoint_pass": 1319,
+  "exact_and_endpoints": 1140,
+  "exact_duration": 1456,
+  "exact_endpoints_missing": 332,
+  "omitted_events": 32393,
+  "solver_samples": 75720
+}
