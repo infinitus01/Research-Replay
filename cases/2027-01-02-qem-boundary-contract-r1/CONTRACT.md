@@ -1,0 +1,11 @@
+# QEM Boundary Contract R1 frozen before enumeration
+
+Source: Michael Garland and Paul S. Heckbert, Surface Simplification Using Quadric Error Metrics, SIGGRAPH '97, DOI 10.1145/3596711.3596727. Original author institution PDF https://publications.ri.cmu.edu/storage/publications/pub_files/pub2/garland_michael_1997_1/garland_michael_1997_1.pdf (sections 4–6 and section 7.1 discussion on planar distance). No copied paper text, source code, models, or figures.
+
+Hypothesis: point-to-plane quadratic cost (sections 4–5) alone does not certify finite planar patch geometry. Section 6 explicitly introduces boundary preservation; the experiment tests the basic metric alone, not the complete paper algorithm or a native CAD application.
+
+Input: 7 rectangular grid meshes of sizes (2,2),(2,3),(3,2),(3,3),(4,3),(4,4),(5,4), two triangulations each (uniform and checkerboard), integer coordinates in half-grid units, 2 units per grid cell. Enumerate all undirected original edges, contract the second endpoint into the first and relocate the retained vertex to first endpoint, second endpoint, or exact midpoint. Delete faces with repeated IDs only. No other changes. Every input lies in z=0 with each unit normal p=(0,0,1,0). Q is accumulated for the two endpoints, including multiplicity. Baseline E=v^T Q v. Exact integer arithmetic suffices.
+ 
+Independent gates: signed area equals original (twice area in doubled units), every retained triangle positively oriented (no zero-area triangles with distinct IDs), every edge multiplicity at most two, all retained vertices connected, Euler characteristic=1, and the multiset of boundary edges covers the four original rectangle sides once without extras/holes/overlap. Bounded gate only, not a proof of general no-self-intersection or CAD manufacturability.
+ 
+Oracle: alternative grid construction and shoelace formula plus unit-segment boundary coverage independent from producer's interval check; alternative point-to-plane sum independent from producer matrix. Check all keys, target, all metrics, PASS status; reject five independent mutations (missing row, duplicate row, target mismatch, cost corruption, fabricated gate). Compare normal and optimized clean ZIP runs byte for byte. Do not run third-party code, GPU, or local 244. Native solver/physical capacity HOLD.
