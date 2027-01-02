@@ -1,0 +1,17 @@
+{
+  "independent_Walsh_tables": 272,
+  "independent_weighted_pair_support_rows": 65520,
+  "independent_signature_completions_groups": 6640,
+  "independent_full_weight_rows": 544,
+  "all_raw_and_summary_counts_match": true,
+  "diagonal_counterexample": "PASS",
+  "xor_first_total_pure": "PASS",
+  "tampered_records_rejected": [
+    "diagonal_ambiguous_promoted",
+    "zero_variance_promoted_zero",
+    "changed_observed_signature",
+    "empirical_weights_relabelled_uniform",
+    "xor_first_total_swapped"
+  ],
+  "scope": "Uniform independent finite Walsh variance and general weighted conditional-pair formulas; no estimator theorem or native use."
+}
