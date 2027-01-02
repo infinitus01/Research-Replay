@@ -304,3 +304,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 - [Plastic History Contract R1](cases/2027-01-02-plastic-history-contract-r1/README.md) — 3,457 exact scalar histories/probe cases, 64 HOLD, 1,729/2,545 positive-hardening continuations differ despite identical endpoint strain/stress/net plastic strain; zero-hardening null 0/848. [Original MuJoCo](https://github.com/google-deepmind/mujoco), [replay ZIP](cases/2027-01-02-plastic-history-contract-r1/archive.zip). Native/physical HOLD.
 
 | 2027-01-02 | [Threshold Equality Contract R1](cases/2027-01-02-threshold-equality-contract-r1/) | Synthetic CPU exact/quantized confidence gate + independent Decimal oracle | PASS (limited); quantized-only ID acceptance FAIL; native ONNX HOLD |
+
+- [Singlet Relational Identifiability R1](cases/2027-01-02-singlet-relational-identifiability-r1/README.md) — four finite CPU replays: equal joint nested-cut counts on distinct candidate geometries, local/global identity gluing, erased-observer records, and conformal cone ambiguity. [Original manuscript](https://singlet.nightcitylabs.ai/). Conditional counterexamples only; physical verification HOLD.

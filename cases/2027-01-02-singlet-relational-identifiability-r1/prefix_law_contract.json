@@ -1,0 +1,7 @@
+{
+ "question": "Does the entire joint distribution of nested crossing counts, rather than just their means, determine world geometry?",
+ "lemma": "For a perfectly matched ordered set of N nodes, q(k) counts open edges after first k vertices: q(0)=q(N)=0, nonnegative, q(k+1)-q(k)=±1. Conversely any Dyck height path is realizable, e.g. pair every downward step to prior unused upward step. For sparse cuts, nonnegative integer heights with parity q(k)=k mod2 and |q_i-q_j|<=|k_i-k_j| for consecutive cuts plus endpoints suffice (interpolate up then down).",
+ "enumeration": "N=4,6,8,10,12 all perfect matchings vs all Dyck paths; for each signature count class size, verify multiplicity product of heights at each down step. Show many-to-one q despite all prefixes known.",
+ "constructive_joint_law": "N=262144, 3D local torus cube prefixes K=l^3, l even 2..32; q vector all zeros with prob1/2 or all 2l² with prob1/2 (axis/parity). 1D ring with two constructed Dyck perfect matchings, each prob1/2, matches entire joint q distribution exactly including variance across all 16 queried scales. No requirement local 1D edges. Verify exact crossing counts by scan and q parity.",
+ "limits": "Known nested sets/order; controls compare mean/distribution of q only, not complete spin correlation or region adjacency, possible discriminators are boundary graph, non-nested cuts, pair lengths or local microscopic dynamics."
+}

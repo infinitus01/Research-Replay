@@ -1,0 +1,505 @@
+{
+  "map": {
+    "worlds": 36,
+    "ref": {
+      "p": [
+        1,
+        2,
+        0
+      ],
+      "q": [
+        2,
+        1,
+        0
+      ],
+      "r": [
+        0,
+        2,
+        1
+      ]
+    },
+    "loopTriples": {
+      "consistent": 36,
+      "invalid": 180,
+      "total": 216
+    },
+    "cases": [
+      {
+        "name": "none",
+        "labeled": 36,
+        "gaugeClasses": 6,
+        "status": "UNKNOWN"
+      },
+      {
+        "name": "B native A->B",
+        "labeled": 6,
+        "gaugeClasses": 6,
+        "status": "UNKNOWN"
+      },
+      {
+        "name": "B native + C mirror of B",
+        "labeled": 6,
+        "gaugeClasses": 6,
+        "status": "UNKNOWN"
+      },
+      {
+        "name": "B-C interchart link only",
+        "labeled": 6,
+        "gaugeClasses": 1,
+        "status": "GAUGE_ONLY"
+      },
+      {
+        "name": "B native + B-C interchart link",
+        "labeled": 1,
+        "gaugeClasses": 1,
+        "status": "EXACT"
+      },
+      {
+        "name": "B native + independent C native",
+        "labeled": 1,
+        "gaugeClasses": 1,
+        "status": "EXACT"
+      },
+      {
+        "name": "all three and consistent",
+        "labeled": 1,
+        "gaugeClasses": 1,
+        "status": "EXACT"
+      },
+      {
+        "name": "all three with incompatible loop",
+        "labeled": 0,
+        "gaugeClasses": 0,
+        "status": "CONTRADICTION"
+      }
+    ]
+  },
+  "history": {
+    "worlds": 648,
+    "statuses": [
+      "silent / consent absent",
+      "explicit refusal",
+      "explicit consent"
+    ],
+    "target": {
+      "current": 0,
+      "B": [
+        2,
+        1
+      ],
+      "C": [
+        1,
+        2
+      ],
+      "private": [
+        1,
+        0
+      ]
+    },
+    "cases": [
+      {
+        "name": "none",
+        "candidates": 648,
+        "roles": [
+          0,
+          1
+        ],
+        "currentPublic": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 0,
+        "duplicate": 0,
+        "rejected": []
+      },
+      {
+        "name": "B only",
+        "candidates": 72,
+        "roles": [
+          0,
+          1
+        ],
+        "currentPublic": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 2,
+        "duplicate": 0,
+        "rejected": []
+      },
+      {
+        "name": "B + mirror displayed by C",
+        "candidates": 72,
+        "roles": [
+          0,
+          1
+        ],
+        "currentPublic": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 2,
+        "duplicate": 2,
+        "rejected": []
+      },
+      {
+        "name": "independent B + C",
+        "candidates": 8,
+        "roles": [
+          0,
+          1
+        ],
+        "currentPublic": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 4,
+        "duplicate": 0,
+        "rejected": []
+      },
+      {
+        "name": "independent B + C + live no consent",
+        "candidates": 8,
+        "roles": [
+          0,
+          1
+        ],
+        "currentPublic": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 4,
+        "duplicate": 0,
+        "rejected": [
+          "NO_AFFIRMATIVE_CONSENT"
+        ]
+      },
+      {
+        "name": "independent B + C + source mismatch",
+        "candidates": 8,
+        "roles": [
+          0,
+          1
+        ],
+        "currentPublic": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 4,
+        "duplicate": 0,
+        "rejected": [
+          "SOURCE_OR_LINEAGE_MISMATCH"
+        ]
+      },
+      {
+        "name": "B + live consented binding",
+        "candidates": 36,
+        "roles": [
+          0
+        ],
+        "currentPublic": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 3,
+        "duplicate": 0,
+        "rejected": []
+      },
+      {
+        "name": "B + mirror + live consented binding",
+        "candidates": 36,
+        "roles": [
+          0
+        ],
+        "currentPublic": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 3,
+        "duplicate": 2,
+        "rejected": []
+      },
+      {
+        "name": "independent B + C + live consented binding",
+        "candidates": 4,
+        "roles": [
+          0
+        ],
+        "currentPublic": [
+          [
+            2,
+            1
+          ]
+        ],
+        "privateBits": [
+          0,
+          1
+        ],
+        "accepted": 5,
+        "duplicate": 0,
+        "rejected": []
+      },
+      {
+        "name": "two valid but conflicting binding claims under strict trust",
+        "candidates": 0,
+        "roles": [],
+        "currentPublic": [],
+        "privateBits": [],
+        "accepted": 6,
+        "duplicate": 0,
+        "rejected": []
+      }
+    ],
+    "allWorldChecks": {
+      "fullNoBindRole": 0,
+      "fullNoBindPublic": 72,
+      "fullNoBindPrivate": 0,
+      "fullBindRole": 648,
+      "fullBindPublic": 648,
+      "fullBindPrivate": 0
+    }
+  },
+  "faultCases": [
+    {
+      "name": "no binding",
+      "roles": [
+        0,
+        1
+      ],
+      "origins": 0,
+      "duplicate": 0,
+      "rejected": []
+    },
+    {
+      "name": "single B claim role 0",
+      "roles": [
+        0,
+        1
+      ],
+      "origins": 1,
+      "duplicate": 0,
+      "rejected": []
+    },
+    {
+      "name": "B claim duplicated by C",
+      "roles": [
+        0,
+        1
+      ],
+      "origins": 1,
+      "duplicate": 1,
+      "rejected": []
+    },
+    {
+      "name": "B and independent C agree role 0",
+      "roles": [
+        0
+      ],
+      "origins": 2,
+      "duplicate": 0,
+      "rejected": []
+    },
+    {
+      "name": "B and independent C disagree",
+      "roles": [
+        0,
+        1
+      ],
+      "origins": 2,
+      "duplicate": 0,
+      "rejected": []
+    },
+    {
+      "name": "B plus C source-mismatched claim",
+      "roles": [
+        0,
+        1
+      ],
+      "origins": 1,
+      "duplicate": 0,
+      "rejected": [
+        "SOURCE_OR_LINEAGE_MISMATCH"
+      ]
+    },
+    {
+      "name": "B plus C refused new binding",
+      "roles": [
+        0,
+        1
+      ],
+      "origins": 1,
+      "duplicate": 0,
+      "rejected": [
+        "NO_AFFIRMATIVE_CONSENT"
+      ]
+    },
+    {
+      "name": "B contradictory same-lineage copies",
+      "roles": [
+        0,
+        1
+      ],
+      "origins": 0,
+      "duplicate": 0,
+      "rejected": [
+        "CONTRADICTORY_LINEAGE"
+      ]
+    }
+  ],
+  "faultExhaustive": {
+    "independentWorlds": 6,
+    "independentUnique": 2,
+    "independentWrong": 0,
+    "mirrorWorlds": 4,
+    "mirrorWrongNaive": 2,
+    "mirrorWrongDedup": 0
+  }
+}

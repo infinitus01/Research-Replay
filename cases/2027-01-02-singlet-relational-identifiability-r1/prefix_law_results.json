@@ -1,0 +1,115 @@
+{
+  "enumerations": [
+    {
+      "N": 4,
+      "worlds": 3,
+      "profiles": 2,
+      "unique_worlds": 1,
+      "max_class": 2
+    },
+    {
+      "N": 6,
+      "worlds": 15,
+      "profiles": 5,
+      "unique_worlds": 1,
+      "max_class": 6
+    },
+    {
+      "N": 8,
+      "worlds": 105,
+      "profiles": 14,
+      "unique_worlds": 1,
+      "max_class": 24
+    },
+    {
+      "N": 10,
+      "worlds": 945,
+      "profiles": 42,
+      "unique_worlds": 1,
+      "max_class": 120
+    },
+    {
+      "N": 12,
+      "worlds": 10395,
+      "profiles": 132,
+      "unique_worlds": 1,
+      "max_class": 720
+    }
+  ],
+  "constructed_joint_law": {
+    "N": 262144,
+    "weights": [
+      "1/2",
+      "1/2"
+    ],
+    "region_sizes": [
+      8,
+      64,
+      216,
+      512,
+      1000,
+      1728,
+      2744,
+      4096,
+      5832,
+      8000,
+      10648,
+      13824,
+      17576,
+      21952,
+      27000,
+      32768
+    ],
+    "q_vectors": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        32,
+        72,
+        128,
+        200,
+        288,
+        392,
+        512,
+        648,
+        800,
+        968,
+        1152,
+        1352,
+        1568,
+        1800,
+        2048
+      ]
+    ],
+    "joint_law_equal_exact": true,
+    "linear_span_max": [
+      1,
+      262143
+    ],
+    "ring_distance_max": [
+      1,
+      131071
+    ],
+    "max_open_height": [
+      1,
+      115712
+    ]
+  }
+}
