@@ -1,0 +1,12 @@
+# Decision Region Determination (DRD) — finite stopping condition replay
+Original reference (links only): Javdani et al., AISTATS 2014, PMLR 33:430–438, https://proceedings.mlr.press/v33/javdani14.html ; arXiv 1402.5886v1, DOI https://doi.org/10.48550/arXiv.1402.5886. Read §2–3, theorem 1; no original source code or data included.
+All generated code, region families and audit outputs are original synthetic research support. Public access to original paper is not a third-party redistribution grant; arXiv nonexclusive licence grants distribution to arXiv itself and paper copyright remains with authors. This archive includes no paper PDF, copied figures, source code, or their empirical data. R2 extends the same previously tested paper rather than a new paper. Prior R1: https://github.com/infinitus01/Research-Replay/commit/04bf7b29c3bffb0c50d4fb60a066bdf57ccd26e7 . Original source links only; scope and limitations are in REPORT_zh-TW.md.
+## Reproduction
+Python 3.10+ standard library, CPU only. Unzip. Run:
+    python -I -O -B replay.py archive.zip
+Replay recreates both primary and independent validation in temporary directories and verifies every output SHA-256 exactly. No network, installed packages, GPU or 244 required.
+Input: CONTRACT.md fixed finite hypothesis and region model.
+families.jsonl: one row per hypothesis count n=3/4 and distinct nonempty region family covering all hypotheses. family_mask has bit r-1 for inclusion of region r; each region r is a hypothesis bitmask. groups: pairs (decision-region membership bitmask, hypothesis bitmask), indexes relative to listed regions. k from §3.2 bound; hyperedge_multisets counts order-k multisets of subregions sharing no decision region. candidate_bitmasks: one bit v-1 for each nonempty candidate hypothesis mask v with safe/hec/pair_false/triple_false/underspecified_false conditions. min_witness indexed by v-1, 0 means safe; positive integer size of smallest subset with no common region. Raw enumerates all candidate subsets regardless of whether a particular test menu reaches them.
+summary.json: aggregate counts and two explicit witnesses plus exact 3-world example cost.
+audit_summary.json: independent direct membership intersection, stars-and-bars count, inclusion-exclusion covering count, and decision-cost lower bound.
+Report: REPORT_zh-TW.md. SHA256SUMS records all included bytes; archive CRC and manifest check enforced in replay.
