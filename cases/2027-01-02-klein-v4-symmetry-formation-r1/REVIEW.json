@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "floors": 17,
+  "primality_trial_members": 524284,
+  "burnside_checks": 17,
+  "stratified_null_checks": 34,
+  "jacobi_checks": 48,
+  "sparse_full4": 1,
+  "cyclic_cases": 127,
+  "counts": {
+    "actual": 21,
+    "zero_only": 28
+  }
+}

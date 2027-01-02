@@ -1,0 +1,7257 @@
+{
+  "scope": "finite; a=3..19; bit endpoints fixed; nonprime Jacobi geometry not Frobenius proof",
+  "floors": [
+    {
+      "a": 3,
+      "members": 4,
+      "orbit_sizes": {
+        "2": 2
+      },
+      "four_orbits": 0,
+      "mod3_all_fail": 0,
+      "four_orbits_by_prime_count": {},
+      "four_orbit_eligible": {
+        "3": 0,
+        "30": 0,
+        "210": 0
+      },
+      "four_orbits_all_prime": 0,
+      "stratified_expected_all_prime": {
+        "30": 0.0,
+        "210": 0.0
+      }
+    },
+    {
+      "a": 4,
+      "members": 8,
+      "orbit_sizes": {
+        "2": 2,
+        "4": 1
+      },
+      "four_orbits": 1,
+      "mod3_all_fail": 0,
+      "four_orbits_by_prime_count": {
+        "3": 1
+      },
+      "four_orbit_eligible": {
+        "3": 1,
+        "30": 0,
+        "210": 0
+      },
+      "four_orbits_all_prime": 0,
+      "stratified_expected_all_prime": {
+        "30": 0.0,
+        "210": 0.0
+      }
+    },
+    {
+      "a": 5,
+      "members": 16,
+      "orbit_sizes": {
+        "2": 4,
+        "4": 2
+      },
+      "four_orbits": 2,
+      "mod3_all_fail": 0,
+      "four_orbits_by_prime_count": {
+        "2": 1,
+        "3": 1
+      },
+      "four_orbit_eligible": {
+        "3": 2,
+        "30": 0,
+        "210": 0
+      },
+      "four_orbits_all_prime": 0,
+      "stratified_expected_all_prime": {
+        "30": 0.0,
+        "210": 0.0
+      }
+    },
+    {
+      "a": 6,
+      "members": 32,
+      "orbit_sizes": {
+        "2": 4,
+        "4": 6
+      },
+      "four_orbits": 6,
+      "mod3_all_fail": 2,
+      "four_orbits_by_prime_count": {
+        "0": 2,
+        "2": 2,
+        "3": 2
+      },
+      "four_orbit_eligible": {
+        "3": 4,
+        "30": 2,
+        "210": 1
+      },
+      "four_orbits_all_prime": 0,
+      "stratified_expected_all_prime": {
+        "30": 0.0,
+        "210": 0.0
+      }
+    },
+    {
+      "a": 7,
+      "members": 64,
+      "orbit_sizes": {
+        "2": 8,
+        "4": 12
+      },
+      "four_orbits": 12,
+      "mod3_all_fail": 3,
+      "four_orbits_by_prime_count": {
+        "0": 3,
+        "1": 2,
+        "2": 4,
+        "3": 3
+      },
+      "four_orbit_eligible": {
+        "3": 9,
+        "30": 4,
+        "210": 2
+      },
+      "four_orbits_all_prime": 0,
+      "stratified_expected_all_prime": {
+        "30": 0.43666666666666665,
+        "210": 0.0
+      }
+    },
+    {
+      "a": 8,
+      "members": 128,
+      "orbit_sizes": {
+        "2": 8,
+        "4": 28
+      },
+      "four_orbits": 28,
+      "mod3_all_fail": 9,
+      "four_orbits_by_prime_count": {
+        "0": 10,
+        "1": 4,
+        "2": 8,
+        "3": 4,
+        "4": 2
+      },
+      "four_orbit_eligible": {
+        "3": 19,
+        "30": 6,
+        "210": 4
+      },
+      "four_orbits_all_prime": 2,
+      "stratified_expected_all_prime": {
+        "30": 0.7409060846560847,
+        "210": 2.0
+      }
+    },
+    {
+      "a": 9,
+      "members": 256,
+      "orbit_sizes": {
+        "2": 16,
+        "4": 56
+      },
+      "four_orbits": 56,
+      "mod3_all_fail": 16,
+      "four_orbits_by_prime_count": {
+        "0": 18,
+        "1": 14,
+        "2": 19,
+        "3": 4,
+        "4": 1
+      },
+      "four_orbit_eligible": {
+        "3": 40,
+        "30": 10,
+        "210": 4
+      },
+      "four_orbits_all_prime": 1,
+      "stratified_expected_all_prime": {
+        "30": 0.77617455490236,
+        "210": 1.0
+      }
+    },
+    {
+      "a": 10,
+      "members": 512,
+      "orbit_sizes": {
+        "2": 16,
+        "4": 120
+      },
+      "four_orbits": 120,
+      "mod3_all_fail": 40,
+      "four_orbits_by_prime_count": {
+        "0": 48,
+        "1": 27,
+        "2": 33,
+        "3": 11,
+        "4": 1
+      },
+      "four_orbit_eligible": {
+        "3": 80,
+        "30": 36,
+        "210": 21
+      },
+      "four_orbits_all_prime": 1,
+      "stratified_expected_all_prime": {
+        "30": 2.3427298912930716,
+        "210": 2.27925
+      }
+    },
+    {
+      "a": 11,
+      "members": 1024,
+      "orbit_sizes": {
+        "2": 32,
+        "4": 240
+      },
+      "four_orbits": 240,
+      "mod3_all_fail": 75,
+      "four_orbits_by_prime_count": {
+        "0": 97,
+        "1": 65,
+        "2": 58,
+        "3": 15,
+        "4": 5
+      },
+      "four_orbit_eligible": {
+        "3": 165,
+        "30": 68,
+        "210": 41
+      },
+      "four_orbits_all_prime": 5,
+      "stratified_expected_all_prime": {
+        "30": 3.1601317866937153,
+        "210": 3.211942859320225
+      }
+    },
+    {
+      "a": 12,
+      "members": 2048,
+      "orbit_sizes": {
+        "2": 32,
+        "4": 496
+      },
+      "four_orbits": 496,
+      "mod3_all_fail": 165,
+      "four_orbits_by_prime_count": {
+        "0": 219,
+        "1": 138,
+        "2": 107,
+        "3": 28,
+        "4": 4
+      },
+      "four_orbit_eligible": {
+        "3": 331,
+        "30": 99,
+        "210": 54
+      },
+      "four_orbits_all_prime": 4,
+      "stratified_expected_all_prime": {
+        "30": 3.1387624118415665,
+        "210": 3.037150613570423
+      }
+    },
+    {
+      "a": 13,
+      "members": 4096,
+      "orbit_sizes": {
+        "2": 64,
+        "4": 992
+      },
+      "four_orbits": 992,
+      "mod3_all_fail": 320,
+      "four_orbits_by_prime_count": {
+        "0": 452,
+        "1": 290,
+        "2": 194,
+        "3": 50,
+        "4": 6
+      },
+      "four_orbit_eligible": {
+        "3": 672,
+        "30": 207,
+        "210": 113
+      },
+      "four_orbits_all_prime": 6,
+      "stratified_expected_all_prime": {
+        "30": 5.317891683786775,
+        "210": 5.242172582144701
+      }
+    },
+    {
+      "a": 14,
+      "members": 8192,
+      "orbit_sizes": {
+        "2": 64,
+        "4": 2016
+      },
+      "four_orbits": 2016,
+      "mod3_all_fail": 672,
+      "four_orbits_by_prime_count": {
+        "0": 1005,
+        "1": 561,
+        "2": 334,
+        "3": 104,
+        "4": 12
+      },
+      "four_orbit_eligible": {
+        "3": 1344,
+        "30": 559,
+        "210": 331
+      },
+      "four_orbits_all_prime": 12,
+      "stratified_expected_all_prime": {
+        "30": 10.300130445205875,
+        "210": 11.257182103467615
+      }
+    },
+    {
+      "a": 15,
+      "members": 16384,
+      "orbit_sizes": {
+        "2": 128,
+        "4": 4032
+      },
+      "four_orbits": 4032,
+      "mod3_all_fail": 1323,
+      "four_orbits_by_prime_count": {
+        "0": 2051,
+        "1": 1149,
+        "2": 651,
+        "3": 172,
+        "4": 9
+      },
+      "four_orbit_eligible": {
+        "3": 2709,
+        "30": 1075,
+        "210": 541
+      },
+      "four_orbits_all_prime": 9,
+      "stratified_expected_all_prime": {
+        "30": 15.554183019399566,
+        "210": 14.685784444580197
+      }
+    },
+    {
+      "a": 16,
+      "members": 32768,
+      "orbit_sizes": {
+        "2": 128,
+        "4": 8128
+      },
+      "four_orbits": 8128,
+      "mod3_all_fail": 2709,
+      "four_orbits_by_prime_count": {
+        "0": 4243,
+        "1": 2387,
+        "2": 1230,
+        "3": 250,
+        "4": 18
+      },
+      "four_orbit_eligible": {
+        "3": 5419,
+        "30": 1761,
+        "210": 972
+      },
+      "four_orbits_all_prime": 18,
+      "stratified_expected_all_prime": {
+        "30": 19.9179405889148,
+        "210": 20.39742023380434
+      }
+    },
+    {
+      "a": 17,
+      "members": 65536,
+      "orbit_sizes": {
+        "2": 256,
+        "4": 16256
+      },
+      "four_orbits": 16256,
+      "mod3_all_fail": 5376,
+      "four_orbits_by_prime_count": {
+        "0": 8833,
+        "1": 4648,
+        "2": 2294,
+        "3": 452,
+        "4": 29
+      },
+      "four_orbit_eligible": {
+        "3": 10880,
+        "30": 3580,
+        "210": 2060
+      },
+      "four_orbits_all_prime": 29,
+      "stratified_expected_all_prime": {
+        "30": 32.22692069098774,
+        "210": 34.657879743470275
+      }
+    },
+    {
+      "a": 18,
+      "members": 131072,
+      "orbit_sizes": {
+        "2": 256,
+        "4": 32640
+      },
+      "four_orbits": 32640,
+      "mod3_all_fail": 10880,
+      "four_orbits_by_prime_count": {
+        "0": 18290,
+        "1": 9310,
+        "2": 4184,
+        "3": 806,
+        "4": 50
+      },
+      "four_orbit_eligible": {
+        "3": 21760,
+        "30": 8635,
+        "210": 4430
+      },
+      "four_orbits_all_prime": 50,
+      "stratified_expected_all_prime": {
+        "30": 62.165508930910505,
+        "210": 58.481259509837415
+      }
+    },
+    {
+      "a": 19,
+      "members": 262144,
+      "orbit_sizes": {
+        "2": 512,
+        "4": 65280
+      },
+      "four_orbits": 65280,
+      "mod3_all_fail": 21675,
+      "four_orbits_by_prime_count": {
+        "0": 37573,
+        "1": 18443,
+        "2": 7773,
+        "3": 1411,
+        "4": 80
+      },
+      "four_orbit_eligible": {
+        "3": 43605,
+        "30": 16755,
+        "210": 9000
+      },
+      "four_orbits_all_prime": 80,
+      "stratified_expected_all_prime": {
+        "30": 97.65034671281167,
+        "210": 97.22729774718867
+      }
+    }
+  ],
+  "totals": {
+    "members": 524284,
+    "orbits": {
+      "1": 0,
+      "2": 1532,
+      "4": 130305
+    },
+    "four_orbits_all_prime": 217,
+    "four_orbits_by_prime_count": {
+      "0": 72844,
+      "1": 37038,
+      "2": 16892,
+      "3": 3314,
+      "4": 217
+    },
+    "four_orbit_eligible": {
+      "3": 87040,
+      "30": 32797,
+      "210": 17574
+    },
+    "mod3_all_fail": 43265,
+    "stratified_expected_all_prime": {
+      "30": 253.7282934680704,
+      "210": 253.47733983738385
+    }
+  },
+  "examples_by_prime_count": {
+    "3": {
+      "a": 4,
+      "orbit": [
+        19,
+        23,
+        25,
+        29
+      ],
+      "isprime": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "2": {
+      "a": 5,
+      "orbit": [
+        35,
+        47,
+        49,
+        61
+      ],
+      "isprime": [
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    "0": {
+      "a": 6,
+      "orbit": [
+        69,
+        81,
+        111,
+        123
+      ],
+      "isprime": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "1": {
+      "a": 7,
+      "orbit": [
+        139,
+        175,
+        209,
+        245
+      ],
+      "isprime": [
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "4": {
+      "a": 8,
+      "orbit": [
+        277,
+        337,
+        431,
+        491
+      ],
+      "isprime": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "first_prime_quartets": [
+    {
+      "a": 8,
+      "orbit": [
+        277,
+        337,
+        431,
+        491
+      ]
+    },
+    {
+      "a": 8,
+      "orbit": [
+        307,
+        359,
+        409,
+        461
+      ]
+    },
+    {
+      "a": 9,
+      "orbit": [
+        653,
+        709,
+        827,
+        883
+      ]
+    },
+    {
+      "a": 10,
+      "orbit": [
+        1373,
+        1493,
+        1579,
+        1699
+      ]
+    },
+    {
+      "a": 11,
+      "orbit": [
+        2281,
+        2417,
+        3727,
+        3863
+      ]
+    },
+    {
+      "a": 11,
+      "orbit": [
+        2293,
+        2801,
+        3343,
+        3851
+      ]
+    },
+    {
+      "a": 11,
+      "orbit": [
+        2311,
+        2551,
+        3593,
+        3833
+      ]
+    },
+    {
+      "a": 11,
+      "orbit": [
+        2341,
+        2633,
+        3511,
+        3803
+      ]
+    }
+  ],
+  "sparse": {
+    "tested": 81,
+    "full4": [
+      {
+        "a": 19,
+        "b": 9,
+        "orbit": [
+          524801,
+          525313,
+          1047551,
+          1048063
+        ],
+        "primes": 4,
+        "size": 4,
+        "full4": true
+      }
+    ],
+    "rows": [
+      {
+        "a": 3,
+        "b": 1,
+        "orbit": [
+          11,
+          13
+        ],
+        "primes": 2,
+        "size": 2,
+        "full4": false
+      },
+      {
+        "a": 4,
+        "b": 1,
+        "orbit": [
+          19,
+          23,
+          25,
+          29
+        ],
+        "primes": 3,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 5,
+        "b": 1,
+        "orbit": [
+          35,
+          47,
+          49,
+          61
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 5,
+        "b": 2,
+        "orbit": [
+          37,
+          41,
+          55,
+          59
+        ],
+        "primes": 3,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 6,
+        "b": 1,
+        "orbit": [
+          67,
+          95,
+          97,
+          125
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 6,
+        "b": 2,
+        "orbit": [
+          69,
+          81,
+          111,
+          123
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 7,
+        "b": 1,
+        "orbit": [
+          131,
+          191,
+          193,
+          253
+        ],
+        "primes": 3,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 7,
+        "b": 2,
+        "orbit": [
+          133,
+          161,
+          223,
+          251
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 7,
+        "b": 3,
+        "orbit": [
+          137,
+          145,
+          239,
+          247
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 8,
+        "b": 1,
+        "orbit": [
+          259,
+          383,
+          385,
+          509
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 8,
+        "b": 2,
+        "orbit": [
+          261,
+          321,
+          447,
+          507
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 8,
+        "b": 3,
+        "orbit": [
+          265,
+          289,
+          479,
+          503
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 9,
+        "b": 1,
+        "orbit": [
+          515,
+          767,
+          769,
+          1021
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 9,
+        "b": 2,
+        "orbit": [
+          517,
+          641,
+          895,
+          1019
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 9,
+        "b": 3,
+        "orbit": [
+          521,
+          577,
+          959,
+          1015
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 9,
+        "b": 4,
+        "orbit": [
+          529,
+          545,
+          991,
+          1007
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 10,
+        "b": 1,
+        "orbit": [
+          1027,
+          1535,
+          1537,
+          2045
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 10,
+        "b": 2,
+        "orbit": [
+          1029,
+          1281,
+          1791,
+          2043
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 10,
+        "b": 3,
+        "orbit": [
+          1033,
+          1153,
+          1919,
+          2039
+        ],
+        "primes": 3,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 10,
+        "b": 4,
+        "orbit": [
+          1041,
+          1089,
+          1983,
+          2031
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 11,
+        "b": 1,
+        "orbit": [
+          2051,
+          3071,
+          3073,
+          4093
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 11,
+        "b": 2,
+        "orbit": [
+          2053,
+          2561,
+          3583,
+          4091
+        ],
+        "primes": 3,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 11,
+        "b": 3,
+        "orbit": [
+          2057,
+          2305,
+          3839,
+          4087
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 11,
+        "b": 4,
+        "orbit": [
+          2065,
+          2177,
+          3967,
+          4079
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 11,
+        "b": 5,
+        "orbit": [
+          2081,
+          2113,
+          4031,
+          4063
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 12,
+        "b": 1,
+        "orbit": [
+          4099,
+          6143,
+          6145,
+          8189
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 12,
+        "b": 2,
+        "orbit": [
+          4101,
+          5121,
+          7167,
+          8187
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 12,
+        "b": 3,
+        "orbit": [
+          4105,
+          4609,
+          7679,
+          8183
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 12,
+        "b": 4,
+        "orbit": [
+          4113,
+          4353,
+          7935,
+          8175
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 12,
+        "b": 5,
+        "orbit": [
+          4129,
+          4225,
+          8063,
+          8159
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 13,
+        "b": 1,
+        "orbit": [
+          8195,
+          12287,
+          12289,
+          16381
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 13,
+        "b": 2,
+        "orbit": [
+          8197,
+          10241,
+          14335,
+          16379
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 13,
+        "b": 3,
+        "orbit": [
+          8201,
+          9217,
+          15359,
+          16375
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 13,
+        "b": 4,
+        "orbit": [
+          8209,
+          8705,
+          15871,
+          16367
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 13,
+        "b": 5,
+        "orbit": [
+          8225,
+          8449,
+          16127,
+          16351
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 13,
+        "b": 6,
+        "orbit": [
+          8257,
+          8321,
+          16255,
+          16319
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 14,
+        "b": 1,
+        "orbit": [
+          16387,
+          24575,
+          24577,
+          32765
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 14,
+        "b": 2,
+        "orbit": [
+          16389,
+          20481,
+          28671,
+          32763
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 14,
+        "b": 3,
+        "orbit": [
+          16393,
+          18433,
+          30719,
+          32759
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 14,
+        "b": 4,
+        "orbit": [
+          16401,
+          17409,
+          31743,
+          32751
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 14,
+        "b": 5,
+        "orbit": [
+          16417,
+          16897,
+          32255,
+          32735
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 14,
+        "b": 6,
+        "orbit": [
+          16449,
+          16641,
+          32511,
+          32703
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 15,
+        "b": 1,
+        "orbit": [
+          32771,
+          49151,
+          49153,
+          65533
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 15,
+        "b": 2,
+        "orbit": [
+          32773,
+          40961,
+          57343,
+          65531
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 15,
+        "b": 3,
+        "orbit": [
+          32777,
+          36865,
+          61439,
+          65527
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 15,
+        "b": 4,
+        "orbit": [
+          32785,
+          34817,
+          63487,
+          65519
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 15,
+        "b": 5,
+        "orbit": [
+          32801,
+          33793,
+          64511,
+          65503
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 15,
+        "b": 6,
+        "orbit": [
+          32833,
+          33281,
+          65023,
+          65471
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 15,
+        "b": 7,
+        "orbit": [
+          32897,
+          33025,
+          65279,
+          65407
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 16,
+        "b": 1,
+        "orbit": [
+          65539,
+          98303,
+          98305,
+          131069
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 16,
+        "b": 2,
+        "orbit": [
+          65541,
+          81921,
+          114687,
+          131067
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 16,
+        "b": 3,
+        "orbit": [
+          65545,
+          73729,
+          122879,
+          131063
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 16,
+        "b": 4,
+        "orbit": [
+          65553,
+          69633,
+          126975,
+          131055
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 16,
+        "b": 5,
+        "orbit": [
+          65569,
+          67585,
+          129023,
+          131039
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 16,
+        "b": 6,
+        "orbit": [
+          65601,
+          66561,
+          130047,
+          131007
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 16,
+        "b": 7,
+        "orbit": [
+          65665,
+          66049,
+          130559,
+          130943
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 1,
+        "orbit": [
+          131075,
+          196607,
+          196609,
+          262141
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 2,
+        "orbit": [
+          131077,
+          163841,
+          229375,
+          262139
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 3,
+        "orbit": [
+          131081,
+          147457,
+          245759,
+          262135
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 4,
+        "orbit": [
+          131089,
+          139265,
+          253951,
+          262127
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 5,
+        "orbit": [
+          131105,
+          135169,
+          258047,
+          262111
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 6,
+        "orbit": [
+          131137,
+          133121,
+          260095,
+          262079
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 7,
+        "orbit": [
+          131201,
+          132097,
+          261119,
+          262015
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 17,
+        "b": 8,
+        "orbit": [
+          131329,
+          131585,
+          261631,
+          261887
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 1,
+        "orbit": [
+          262147,
+          393215,
+          393217,
+          524285
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 2,
+        "orbit": [
+          262149,
+          327681,
+          458751,
+          524283
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 3,
+        "orbit": [
+          262153,
+          294913,
+          491519,
+          524279
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 4,
+        "orbit": [
+          262161,
+          278529,
+          507903,
+          524271
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 5,
+        "orbit": [
+          262177,
+          270337,
+          516095,
+          524255
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 6,
+        "orbit": [
+          262209,
+          266241,
+          520191,
+          524223
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 7,
+        "orbit": [
+          262273,
+          264193,
+          522239,
+          524159
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 18,
+        "b": 8,
+        "orbit": [
+          262401,
+          263169,
+          523263,
+          524031
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 1,
+        "orbit": [
+          524291,
+          786431,
+          786433,
+          1048573
+        ],
+        "primes": 3,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 2,
+        "orbit": [
+          524293,
+          655361,
+          917503,
+          1048571
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 3,
+        "orbit": [
+          524297,
+          589825,
+          983039,
+          1048567
+        ],
+        "primes": 0,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 4,
+        "orbit": [
+          524305,
+          557057,
+          1015807,
+          1048559
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 5,
+        "orbit": [
+          524321,
+          540673,
+          1032191,
+          1048543
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 6,
+        "orbit": [
+          524353,
+          532481,
+          1040383,
+          1048511
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 7,
+        "orbit": [
+          524417,
+          528385,
+          1044479,
+          1048447
+        ],
+        "primes": 2,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 8,
+        "orbit": [
+          524545,
+          526337,
+          1046527,
+          1048319
+        ],
+        "primes": 1,
+        "size": 4,
+        "full4": false
+      },
+      {
+        "a": 19,
+        "b": 9,
+        "orbit": [
+          524801,
+          525313,
+          1047551,
+          1048063
+        ],
+        "primes": 4,
+        "size": 4,
+        "full4": true
+      }
+    ]
+  },
+  "characters": {
+    "witnesses": [
+      {
+        "vector": [
+          -1,
+          -1,
+          -1
+        ],
+        "residues_mod120": [
+          43,
+          53,
+          67,
+          77
+        ],
+        "prime": 43,
+        "composite": 77
+      },
+      {
+        "vector": [
+          -1,
+          -1,
+          1
+        ],
+        "residues_mod120": [
+          19,
+          29,
+          91,
+          101
+        ],
+        "prime": 19,
+        "composite": 91
+      },
+      {
+        "vector": [
+          -1,
+          1,
+          -1
+        ],
+        "residues_mod120": [
+          13,
+          37,
+          83,
+          107
+        ],
+        "prime": 13,
+        "composite": 133
+      },
+      {
+        "vector": [
+          -1,
+          1,
+          1
+        ],
+        "residues_mod120": [
+          11,
+          59,
+          61,
+          109
+        ],
+        "prime": 11,
+        "composite": 299
+      },
+      {
+        "vector": [
+          1,
+          -1,
+          -1
+        ],
+        "residues_mod120": [
+          7,
+          17,
+          103,
+          113
+        ],
+        "prime": 7,
+        "composite": 247
+      },
+      {
+        "vector": [
+          1,
+          -1,
+          1
+        ],
+        "residues_mod120": [
+          31,
+          41,
+          79,
+          89
+        ],
+        "prime": 31,
+        "composite": 161
+      },
+      {
+        "vector": [
+          1,
+          1,
+          -1
+        ],
+        "residues_mod120": [
+          23,
+          47,
+          73,
+          97
+        ],
+        "prime": 23,
+        "composite": 143
+      },
+      {
+        "vector": [
+          1,
+          1,
+          1
+        ],
+        "residues_mod120": [
+          1,
+          49,
+          71,
+          119
+        ],
+        "prime": 71,
+        "composite": 49
+      }
+    ],
+    "zero_sum_ordered_with_replacement": 343000,
+    "all_vertices_ordered": 40320,
+    "ratio": 0.11755102040816326,
+    "balanced_incomplete_distinct_composites": [
+      [
+        77,
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      [
+        187,
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      [
+        403,
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      [
+        413,
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      [
+        49,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        119,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        121,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        169,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ]
+  },
+  "cyclic": {
+    "tested": 127,
+    "formula_zero_only": 28,
+    "mod3_actual": 21,
+    "lost_nonzero_multiple": [
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          -4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          5463,
+          6827,
+          7509,
+          5973,
+          5589,
+          5493,
+          5469
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          -4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          6827,
+          7509,
+          5973,
+          5589,
+          5493,
+          5469,
+          5463
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          -4,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          5469,
+          5463,
+          6827,
+          7509,
+          5973,
+          5589,
+          5493
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          -4,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          5493,
+          5469,
+          5463,
+          6827,
+          7509,
+          5973,
+          5589
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          6,
+          -4,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          5589,
+          5493,
+          5469,
+          5463,
+          6827,
+          7509,
+          5973
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          -4,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "integer_values": [
+          5973,
+          5589,
+          5493,
+          5469,
+          5463,
+          6827,
+          7509
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -4
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "integer_values": [
+          7509,
+          5973,
+          5589,
+          5493,
+          5469,
+          5463,
+          6827
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      }
+    ],
+    "rows": [
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "mods3": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "integer_values": [
+          383,
+          447,
+          479,
+          495,
+          503,
+          507,
+          509
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "mods3": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "integer_values": [
+          447,
+          479,
+          495,
+          503,
+          507,
+          509,
+          383
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          -2,
+          2,
+          -2,
+          2,
+          -2,
+          2,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          703,
+          863,
+          943,
+          983,
+          1003,
+          1013,
+          765
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        "mods3": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        "integer_values": [
+          479,
+          495,
+          503,
+          507,
+          509,
+          383,
+          447
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          735,
+          879,
+          951,
+          987,
+          1005,
+          763,
+          893
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          -2,
+          2,
+          -2,
+          2,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        "integer_values": [
+          863,
+          943,
+          983,
+          1003,
+          1013,
+          765,
+          703
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          4,
+          -2,
+          4,
+          -2,
+          4,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1375,
+          1711,
+          1879,
+          1963,
+          2005,
+          1525,
+          1405
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "mods3": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "integer_values": [
+          495,
+          503,
+          507,
+          509,
+          383,
+          447,
+          479
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          -2,
+          2,
+          -2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          751,
+          887,
+          955,
+          989,
+          759,
+          891,
+          957
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          0,
+          0,
+          -2,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          879,
+          951,
+          987,
+          1005,
+          763,
+          893,
+          735
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "mods3": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "integer_values": [
+          1391,
+          1719,
+          1883,
+          1965,
+          1515,
+          1781,
+          1469
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          -2,
+          2,
+          -2,
+          2,
+          0,
+          -2,
+          2
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          943,
+          983,
+          1003,
+          1013,
+          765,
+          703,
+          863
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "integer_values": [
+          1455,
+          1751,
+          1899,
+          1973,
+          1517,
+          1403,
+          1725
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          -2,
+          4,
+          -2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1711,
+          1879,
+          1963,
+          2005,
+          1525,
+          1405,
+          1375
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          -4,
+          4,
+          -4,
+          4,
+          2,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        "integer_values": [
+          2735,
+          3415,
+          3755,
+          3925,
+          3029,
+          2805,
+          2749
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        "mods3": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        "integer_values": [
+          503,
+          507,
+          509,
+          383,
+          447,
+          479,
+          495
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          0,
+          0,
+          -2,
+          2,
+          -2,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          759,
+          891,
+          957,
+          751,
+          887,
+          955,
+          989
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          -2,
+          2,
+          0,
+          0,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        "integer_values": [
+          887,
+          955,
+          989,
+          759,
+          891,
+          957,
+          751
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          4,
+          -2,
+          4,
+          4,
+          -2,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1399,
+          1723,
+          1885,
+          1495,
+          1771,
+          1909,
+          1501
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          0,
+          -2,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          951,
+          987,
+          1005,
+          763,
+          893,
+          735,
+          879
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "mods3": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "integer_values": [
+          1463,
+          1755,
+          1901,
+          1499,
+          1773,
+          1467,
+          1757
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        "mods3": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        "integer_values": [
+          1719,
+          1883,
+          1965,
+          1515,
+          1781,
+          1469,
+          1391
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          -2,
+          2,
+          -2,
+          -4,
+          4,
+          2,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          2743,
+          3419,
+          3757,
+          2987,
+          3541,
+          2933,
+          2781
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          -2,
+          2,
+          0,
+          -2,
+          2,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          983,
+          1003,
+          1013,
+          765,
+          703,
+          863,
+          943
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          4,
+          -2,
+          4,
+          4,
+          4,
+          -2,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1495,
+          1771,
+          1909,
+          1501,
+          1399,
+          1723,
+          1885
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          1751,
+          1899,
+          1973,
+          1517,
+          1403,
+          1725,
+          1455
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          0,
+          0,
+          0,
+          -2,
+          -4,
+          4,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          2775,
+          3435,
+          3765,
+          2989,
+          2795,
+          3445,
+          2909
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          4,
+          -2,
+          4,
+          4,
+          4,
+          4,
+          -2
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1879,
+          1963,
+          2005,
+          1525,
+          1405,
+          1375,
+          1711
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          -2,
+          2,
+          0,
+          -2,
+          -4,
+          4
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          2903,
+          3499,
+          3797,
+          2997,
+          2797,
+          2747,
+          3421
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          4,
+          -4,
+          4,
+          2,
+          0,
+          -2,
+          -4
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          3415,
+          3755,
+          3925,
+          3029,
+          2805,
+          2749,
+          2735
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          -4,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          5463,
+          6827,
+          7509,
+          5973,
+          5589,
+          5493,
+          5469
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "mods3": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "integer_values": [
+          507,
+          509,
+          383,
+          447,
+          479,
+          495,
+          503
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          -2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          763,
+          893,
+          735,
+          879,
+          951,
+          987,
+          1005
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          -2,
+          2,
+          -2,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          891,
+          957,
+          751,
+          887,
+          955,
+          989,
+          759
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "integer_values": [
+          1403,
+          1725,
+          1455,
+          1751,
+          1899,
+          1973,
+          1517
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          -2,
+          2,
+          0,
+          0,
+          0,
+          -2,
+          2
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          955,
+          989,
+          759,
+          891,
+          957,
+          751,
+          887
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        "integer_values": [
+          1467,
+          1757,
+          1463,
+          1755,
+          1901,
+          1499,
+          1773
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          -2,
+          4,
+          4,
+          -2,
+          4,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1723,
+          1885,
+          1495,
+          1771,
+          1909,
+          1501,
+          1399
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          -4,
+          4,
+          2,
+          -2,
+          2,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        "integer_values": [
+          2747,
+          3421,
+          2903,
+          3499,
+          3797,
+          2997,
+          2797
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          -2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "mods3": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          987,
+          1005,
+          763,
+          893,
+          735,
+          879,
+          951
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "integer_values": [
+          1499,
+          1773,
+          1467,
+          1757,
+          1463,
+          1755,
+          1901
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "mods3": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "integer_values": [
+          1755,
+          1901,
+          1499,
+          1773,
+          1467,
+          1757,
+          1463
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          -2,
+          2,
+          0,
+          0,
+          -2,
+          2,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          2779,
+          3437,
+          2907,
+          3501,
+          2923,
+          3509,
+          2925
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "integer_values": [
+          1883,
+          1965,
+          1515,
+          1781,
+          1469,
+          1391,
+          1719
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          0,
+          -2,
+          2,
+          0,
+          -2,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          2907,
+          3501,
+          2923,
+          3509,
+          2925,
+          2779,
+          3437
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          -2,
+          -4,
+          4,
+          2,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          1
+        ],
+        "integer_values": [
+          3419,
+          3757,
+          2987,
+          3541,
+          2933,
+          2781,
+          2743
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          4,
+          -2,
+          -2,
+          4,
+          4,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          5467,
+          6829,
+          5803,
+          6997,
+          5845,
+          5557,
+          5485
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          -2,
+          2,
+          0,
+          -2,
+          2,
+          -2,
+          2
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          1003,
+          1013,
+          765,
+          703,
+          863,
+          943,
+          983
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        "integer_values": [
+          1515,
+          1781,
+          1469,
+          1391,
+          1719,
+          1883,
+          1965
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          -2,
+          4,
+          4,
+          4,
+          -2,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1771,
+          1909,
+          1501,
+          1399,
+          1723,
+          1885,
+          1495
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          -4,
+          4,
+          2,
+          0,
+          0,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        "integer_values": [
+          2795,
+          3445,
+          2909,
+          2775,
+          3435,
+          3765,
+          2989
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "mods3": [
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "integer_values": [
+          1899,
+          1973,
+          1517,
+          1403,
+          1725,
+          1455,
+          1751
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          -2,
+          2,
+          0,
+          -2,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          2923,
+          3509,
+          2925,
+          2779,
+          3437,
+          2907,
+          3501
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          -2,
+          -4,
+          4,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          3435,
+          3765,
+          2989,
+          2795,
+          3445,
+          2909,
+          2775
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2
+        ],
+        "integer_values": [
+          5483,
+          6837,
+          5805,
+          5547,
+          6869,
+          5813,
+          5549
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          -2,
+          4,
+          4,
+          4,
+          4,
+          -2,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1963,
+          2005,
+          1525,
+          1405,
+          1375,
+          1711,
+          1879
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          -4,
+          4,
+          2,
+          0,
+          -2,
+          2,
+          -2
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          2987,
+          3541,
+          2933,
+          2781,
+          2743,
+          3419,
+          3757
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          -2,
+          2,
+          0,
+          -2,
+          -4,
+          4,
+          2
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          3499,
+          3797,
+          2997,
+          2797,
+          2747,
+          3421,
+          2903
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          5547,
+          6869,
+          5813,
+          5549,
+          5483,
+          6837,
+          5805
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          -4,
+          4,
+          2,
+          0,
+          -2,
+          -4,
+          4
+        ],
+        "mods3": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          3755,
+          3925,
+          3029,
+          2805,
+          2749,
+          2735,
+          3415
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          -2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          -2
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          5803,
+          6997,
+          5845,
+          5557,
+          5485,
+          5467,
+          6829
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          -4,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          6827,
+          7509,
+          5973,
+          5589,
+          5493,
+          5469,
+          5463
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          -6,
+          6,
+          4,
+          2,
+          0,
+          -2,
+          -4
+        ],
+        "mods3": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          10923,
+          13653,
+          11605,
+          11093,
+          10965,
+          10933,
+          10925
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "mods3": [
+          2,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        "integer_values": [
+          509,
+          383,
+          447,
+          479,
+          495,
+          503,
+          507
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          -2,
+          2,
+          -2,
+          2,
+          -2,
+          2
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          765,
+          703,
+          863,
+          943,
+          983,
+          1003,
+          1013
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "integer_values": [
+          893,
+          735,
+          879,
+          951,
+          987,
+          1005,
+          763
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          4,
+          4,
+          -2,
+          4,
+          -2,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1405,
+          1375,
+          1711,
+          1879,
+          1963,
+          2005,
+          1525
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          -2,
+          2,
+          -2,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          957,
+          751,
+          887,
+          955,
+          989,
+          759,
+          891
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          2,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        "mods3": [
+          2,
+          2,
+          0,
+          2,
+          0,
+          0,
+          2
+        ],
+        "integer_values": [
+          1469,
+          1391,
+          1719,
+          1883,
+          1965,
+          1515,
+          1781
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          2,
+          0,
+          2,
+          2,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          2,
+          0,
+          2,
+          2,
+          2
+        ],
+        "integer_values": [
+          1725,
+          1455,
+          1751,
+          1899,
+          1973,
+          1517,
+          1403
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          -2,
+          -4,
+          4,
+          -4,
+          4,
+          2,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          2749,
+          2735,
+          3415,
+          3755,
+          3925,
+          3029,
+          2805
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          0,
+          -2,
+          2,
+          -2
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          989,
+          759,
+          891,
+          957,
+          751,
+          887,
+          955
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          4,
+          4,
+          -2,
+          4,
+          4,
+          -2,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1501,
+          1399,
+          1723,
+          1885,
+          1495,
+          1771,
+          1909
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          2,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          1757,
+          1463,
+          1755,
+          1901,
+          1499,
+          1773,
+          1467
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          0,
+          -2,
+          2,
+          -2,
+          -4,
+          4,
+          2
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          2781,
+          2743,
+          3419,
+          3757,
+          2987,
+          3541,
+          2933
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          4,
+          4,
+          -2,
+          4,
+          4,
+          4,
+          -2
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1885,
+          1495,
+          1771,
+          1909,
+          1501,
+          1399,
+          1723
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          0,
+          -2,
+          -4,
+          4
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          0,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          2909,
+          2775,
+          3435,
+          3765,
+          2989,
+          2795,
+          3445
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          4,
+          2,
+          -2,
+          2,
+          0,
+          -2,
+          -4
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          3421,
+          2903,
+          3499,
+          3797,
+          2997,
+          2797,
+          2747
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          -4,
+          6,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          5469,
+          5463,
+          6827,
+          7509,
+          5973,
+          5589,
+          5493
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          -2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          1005,
+          763,
+          893,
+          735,
+          879,
+          951,
+          987
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        "mods3": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        "integer_values": [
+          1517,
+          1403,
+          1725,
+          1455,
+          1751,
+          1899,
+          1973
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        "integer_values": [
+          1773,
+          1467,
+          1757,
+          1463,
+          1755,
+          1901,
+          1499
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          -2,
+          -4,
+          4,
+          2,
+          -2,
+          2,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          2797,
+          2747,
+          3421,
+          2903,
+          3499,
+          3797,
+          2997
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        "mods3": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        "integer_values": [
+          1901,
+          1499,
+          1773,
+          1467,
+          1757,
+          1463,
+          1755
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          -2,
+          2,
+          0,
+          0,
+          -2,
+          2
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          2925,
+          2779,
+          3437,
+          2907,
+          3501,
+          2923,
+          3509
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          0,
+          -2,
+          2,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "integer_values": [
+          3437,
+          2907,
+          3501,
+          2923,
+          3509,
+          2925,
+          2779
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          4,
+          4,
+          -2,
+          -2,
+          4,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          5485,
+          5467,
+          6829,
+          5803,
+          6997,
+          5845,
+          5557
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        "integer_values": [
+          1965,
+          1515,
+          1781,
+          1469,
+          1391,
+          1719,
+          1883
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          -2,
+          -4,
+          4,
+          2,
+          0,
+          0,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          2989,
+          2795,
+          3445,
+          2909,
+          2775,
+          3435,
+          3765
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          -2,
+          2,
+          0,
+          -2,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          3501,
+          2923,
+          3509,
+          2925,
+          2779,
+          3437,
+          2907
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          2,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "mods3": [
+          2,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "integer_values": [
+          5549,
+          5483,
+          6837,
+          5805,
+          5547,
+          6869,
+          5813
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          -2,
+          -4,
+          4,
+          2,
+          0,
+          -2,
+          2
+        ],
+        "mods3": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          3757,
+          2987,
+          3541,
+          2933,
+          2781,
+          2743,
+          3419
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "mods3": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "integer_values": [
+          5805,
+          5547,
+          6869,
+          5813,
+          5549,
+          5483,
+          6837
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          -2,
+          -2,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          6829,
+          5803,
+          6997,
+          5845,
+          5557,
+          5485,
+          5467
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          -4,
+          -6,
+          6,
+          4,
+          2,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "integer_values": [
+          10925,
+          10923,
+          13653,
+          11605,
+          11093,
+          10965,
+          10933
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          -2,
+          2,
+          -2,
+          2,
+          -2
+        ],
+        "mods3": [
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          1013,
+          765,
+          703,
+          863,
+          943,
+          983,
+          1003
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          4,
+          4,
+          4,
+          -2,
+          4,
+          -2,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1525,
+          1405,
+          1375,
+          1711,
+          1879,
+          1963,
+          2005
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          2,
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          1781,
+          1469,
+          1391,
+          1719,
+          1883,
+          1965,
+          1515
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          0,
+          -2,
+          -4,
+          4,
+          -4,
+          4,
+          2
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          2805,
+          2749,
+          2735,
+          3415,
+          3755,
+          3925,
+          3029
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          4,
+          4,
+          4,
+          -2,
+          4,
+          4,
+          -2
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          1909,
+          1501,
+          1399,
+          1723,
+          1885,
+          1495,
+          1771
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          -2,
+          2,
+          -2,
+          -4,
+          4
+        ],
+        "mods3": [
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          2933,
+          2781,
+          2743,
+          3419,
+          3757,
+          2987,
+          3541
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          4,
+          2,
+          0,
+          0,
+          0,
+          -2,
+          -4
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          3445,
+          2909,
+          2775,
+          3435,
+          3765,
+          2989,
+          2795
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          -4,
+          6,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          5493,
+          5469,
+          5463,
+          6827,
+          7509,
+          5973,
+          5589
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        "mods3": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        "integer_values": [
+          1973,
+          1517,
+          1403,
+          1725,
+          1455,
+          1751,
+          1899
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          0,
+          -2,
+          -4,
+          4,
+          2,
+          -2,
+          2
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          2997,
+          2797,
+          2747,
+          3421,
+          2903,
+          3499,
+          3797
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          -2,
+          2,
+          0,
+          0,
+          -2
+        ],
+        "mods3": [
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        "integer_values": [
+          3509,
+          2925,
+          2779,
+          3437,
+          2907,
+          3501,
+          2923
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          4,
+          4,
+          4,
+          -2,
+          -2,
+          4,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          5557,
+          5485,
+          5467,
+          6829,
+          5803,
+          6997,
+          5845
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          0,
+          -2,
+          -4,
+          4,
+          2,
+          0,
+          0
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          1,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          3765,
+          2989,
+          2795,
+          3445,
+          2909,
+          2775,
+          3435
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        "mods3": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        "integer_values": [
+          5813,
+          5549,
+          5483,
+          6837,
+          5805,
+          5547,
+          6869
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "integer_values": [
+          6837,
+          5805,
+          5547,
+          6869,
+          5813,
+          5549,
+          5483
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          -2,
+          -4,
+          -6,
+          6,
+          4,
+          2,
+          0
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          10933,
+          10925,
+          10923,
+          13653,
+          11605,
+          11093,
+          10965
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          4,
+          4,
+          4,
+          4,
+          -2,
+          4,
+          -2
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          2005,
+          1525,
+          1405,
+          1375,
+          1711,
+          1879,
+          1963
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          -2,
+          -4,
+          4,
+          -4,
+          4
+        ],
+        "mods3": [
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          3029,
+          2805,
+          2749,
+          2735,
+          3415,
+          3755,
+          3925
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          4,
+          2,
+          0,
+          -2,
+          2,
+          -2,
+          -4
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          3541,
+          2933,
+          2781,
+          2743,
+          3419,
+          3757,
+          2987
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          6,
+          -4,
+          6,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          5589,
+          5493,
+          5469,
+          5463,
+          6827,
+          7509,
+          5973
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          2,
+          0,
+          -2,
+          -4,
+          4,
+          2,
+          -2
+        ],
+        "mods3": [
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "integer_values": [
+          3797,
+          2997,
+          2797,
+          2747,
+          3421,
+          2903,
+          3499
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          4,
+          4,
+          4,
+          4,
+          -2,
+          -2,
+          4
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          5845,
+          5557,
+          5485,
+          5467,
+          6829,
+          5803,
+          6997
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "mods3": [
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "integer_values": [
+          6869,
+          5813,
+          5549,
+          5483,
+          6837,
+          5805,
+          5547
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "sums": [
+          0,
+          -2,
+          -4,
+          -6,
+          6,
+          4,
+          2
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        "integer_values": [
+          10965,
+          10933,
+          10925,
+          10923,
+          13653,
+          11605,
+          11093
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "sums": [
+          4,
+          2,
+          0,
+          -2,
+          -4,
+          4,
+          -4
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "integer_values": [
+          3925,
+          3029,
+          2805,
+          2749,
+          2735,
+          3415,
+          3755
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          -4,
+          6
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "integer_values": [
+          5973,
+          5589,
+          5493,
+          5469,
+          5463,
+          6827,
+          7509
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "sums": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          -2,
+          -2
+        ],
+        "mods3": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "integer_values": [
+          6997,
+          5845,
+          5557,
+          5485,
+          5467,
+          6829,
+          5803
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": true
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "sums": [
+          2,
+          0,
+          -2,
+          -4,
+          -6,
+          6,
+          4
+        ],
+        "mods3": [
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        "integer_values": [
+          11093,
+          10965,
+          10933,
+          10925,
+          10923,
+          13653,
+          11605
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "sums": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          -4
+        ],
+        "mods3": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "integer_values": [
+          7509,
+          5973,
+          5589,
+          5493,
+          5469,
+          5463,
+          6827
+        ],
+        "nonzero_sum": true,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "sums": [
+          4,
+          2,
+          0,
+          -2,
+          -4,
+          -6,
+          6
+        ],
+        "mods3": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "integer_values": [
+          11605,
+          11093,
+          10965,
+          10933,
+          10925,
+          10923,
+          13653
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "sums": [
+          6,
+          4,
+          2,
+          0,
+          -2,
+          -4,
+          -6
+        ],
+        "mods3": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "integer_values": [
+          13653,
+          11605,
+          11093,
+          10965,
+          10933,
+          10925,
+          10923
+        ],
+        "nonzero_sum": false,
+        "survive_mod3": false
+      }
+    ]
+  }
+}

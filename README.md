@@ -306,3 +306,5 @@ Reproducible research, independent verification, negative controls, benchmark da
 | 2027-01-02 | [Threshold Equality Contract R1](cases/2027-01-02-threshold-equality-contract-r1/) | Synthetic CPU exact/quantized confidence gate + independent Decimal oracle | PASS (limited); quantized-only ID acceptance FAIL; native ONNX HOLD |
 
 - [Singlet Relational Identifiability R1](cases/2027-01-02-singlet-relational-identifiability-r1/README.md) — four finite CPU replays: equal joint nested-cut counts on distinct candidate geometries, local/global identity gluing, erased-observer records, and conformal cone ambiguity. [Original manuscript](https://singlet.nightcitylabs.ai/). Conditional counterexamples only; physical verification HOLD.
+
+- [Klein V4 Symmetry Formation R1](cases/2027-01-02-klein-v4-symmetry-formation-r1/README.md) — 524,284 fixed-width odd binary integers; 130,305 four-element orbits, 217 all-prime. A finite cyclic-survivor discrepancy (28 exact-nonzero vs 21 modulo 3), and composite Jacobi-cube controls. [Pinned source](https://github.com/Dr-Logvinovich/klein-v4-mirror-primes/tree/bf1880225beaeed783a319d158c704a8a99c9edd). General claims HOLD.
