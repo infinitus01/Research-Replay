@@ -1,0 +1,8 @@
+# Weighted Quantization Objective Contract R1
+Source: [llama.cpp](https://github.com/ggml-org/llama.cpp), [issue #36379](https://github.com/ggml-org/llama.cpp/issues/36379), [fixed source](https://github.com/ggml-org/llama.cpp/blob/4d2408eae12dd2c937c6ee5d3325f2fcbcd9b009/ggml/src/ggml-quants.c#L2305-L2310). The fixed upstream Q8_0 function does not use the optional importance weights. The upstream source is MIT licensed. This is original synthetic arithmetic, not a native llama.cpp benchmark, upstream code reproduction, or model quality result.
+
+Fixed roster: 81 ordered pairs of rational coefficients, three symmetric code ranges, six weight pairs, seven candidate scales. A positive weighted loss minimizes calibration loss only over this finite scale set. No calibration authority for all-zero weights: UNKNOWN. Equal code count/scale count does not establish equivalent real storage or performance.
+
+Results: 1,458 rows, 1,215 evaluated and 243 UNKNOWN. Calibration loss improves vs maxabs baseline in 272 rows and never worsens, but 200 simultaneously worsen swapped-weight loss. 168 each worsen the plus/minus correlated activation objective (sets may overlap). Weighted loss improves vs uniform minimizer in 200 rows; uniform loss worsens in 312. The exact two-coordinate witness is included in summary.json. These are counts in a frozen synthetic roster, not population rates.
+
+Independent audit enumerates every integer code using cleared-denominator distances and evaluates correlated loss by explicit sample sums. Python 3 standard library only. Reproduce from extracted archive: python solve.py; python audit.py. Compare SHA256SUMS. Native quality/KLD, speed, energy, actual model, and GPU HOLD; no upstream modification.

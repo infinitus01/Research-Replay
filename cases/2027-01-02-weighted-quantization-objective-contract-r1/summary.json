@@ -1,0 +1,61 @@
+{
+  "rows": 1458,
+  "tested": 1215,
+  "unknown": 243,
+  "cal_better_vs_base": 272,
+  "cal_worse_vs_base": 0,
+  "weighted_better_vs_uniform": 200,
+  "uniform_worse_vs_uniform": 312,
+  "swap_worse_vs_base": 272,
+  "cal_improves_but_swap_worse": 200,
+  "cal_improves_but_cov_plus_worse": 168,
+  "cal_improves_but_cov_minus_worse": 168,
+  "witness": {
+    "v": [
+      "-3",
+      "-1"
+    ],
+    "q": 7,
+    "w": [
+      1,
+      8
+    ],
+    "status": "PASS",
+    "base": {
+      "s": "3/7",
+      "k": [
+        -7,
+        -2
+      ],
+      "uniform": "1/49",
+      "cal": "8/49",
+      "swap": "1/49",
+      "cov_plus": "1/49",
+      "cov_minus": "1/49"
+    },
+    "uniform": {
+      "s": "27/56",
+      "k": [
+        -6,
+        -2
+      ],
+      "uniform": "5/392",
+      "cal": "17/784",
+      "swap": "73/784",
+      "cov_plus": "13/784",
+      "cov_minus": "1/112"
+    },
+    "cal": {
+      "s": "27/56",
+      "k": [
+        -6,
+        -2
+      ],
+      "uniform": "5/392",
+      "cal": "17/784",
+      "swap": "73/784",
+      "cov_plus": "13/784",
+      "cov_minus": "1/112"
+    }
+  }
+}
