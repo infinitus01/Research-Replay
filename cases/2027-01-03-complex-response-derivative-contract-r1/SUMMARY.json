@@ -1,0 +1,22 @@
+{
+  "central_exact": 4374,
+  "complex_rows": 36,
+  "cs_in_domain": 162,
+  "cs_in_domain_exact": 162,
+  "cs_out_coincidental": 0,
+  "cs_out_of_domain": 4212,
+  "holomorphic_rows": 18,
+  "nonholomorphic_rows": 18,
+  "output_swap_coincidental": 2,
+  "phase_rotation_diff_jacobian": 4176,
+  "phase_rotation_same_power": 4374,
+  "power_central_exact": 918,
+  "power_gradient_nonzero": 3392,
+  "real_projection_exact": 810,
+  "scalar_rows": 4374,
+  "transpose_coincidental": 6,
+  "vector_entries_exact": 288,
+  "vector_power_gradient_exact": 48,
+  "vector_rows": 72,
+  "zero_amplitude": 358
+}
