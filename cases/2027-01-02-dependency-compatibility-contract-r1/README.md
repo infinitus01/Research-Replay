@@ -1,0 +1,7 @@
+# Dependency Compatibility Contract R1
+
+Fictional packages A/B/C/T, three integer versions. 1944 finite parameter cases, 209952 assignments independently enumerated. Individual declared minima do not ensure a jointly compatible installation. 260 cases with individually available minima have no compatible tuple; 1262 feasible cases have invalid exact minimum tuples; 1026 compatible newest tuples do not validate the exact minimum. 336 feasible cases cannot use all-newest. 400 of 6072 compatible tuples fail a separate synthetic execution predicate. The counts describe this frozen model, not prevalence in real packages.
+
+Source motivation: [PyVista](https://github.com/pyvista/pyvista), [PR #9734](https://github.com/pyvista/pyvista/pull/9734), [pinned pyproject](https://github.com/pyvista/pyvista/blob/a6d56f8b564f7d67ef695bc92d0c5f19634e565d/pyproject.toml), [MIT source license](https://github.com/pyvista/pyvista/blob/a6d56f8b564f7d67ef695bc92d0c5f19634e565d/LICENSE). Own independent finite model, no upstream code copied or run; native dependencies and PyVista tests HOLD. No package installation, network resolution or hardware execution.
+
+Replay: verify SHA256SUMS, then run `python solve.py` and `python audit.py`; verify regenerated outputs. Python standard library only. Package compatibility and runtime test are separate claims. Optional T is absent by explicit marker, not missing by omission. All generated data is synthetic. Own scripts are provided under MIT license.

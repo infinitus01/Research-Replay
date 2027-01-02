@@ -1,0 +1,11 @@
+{
+  "cases": 1944,
+  "compatible_exec_fail": 400,
+  "compatible_tuples": 6072,
+  "exact_min": 370,
+  "feasible": 1632,
+  "feasible_but_min_invalid": 1262,
+  "feasible_but_newest_invalid": 336,
+  "individual_but_infeasible": 260,
+  "newest_pass_min_unsupported": 1026
+}

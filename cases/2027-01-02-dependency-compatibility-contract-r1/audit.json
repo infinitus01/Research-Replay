@@ -1,0 +1,10 @@
+{
+  "full_assignments_checked": 209952,
+  "receipt_cases": {
+    "FAIL": 19,
+    "PASS": 1,
+    "UNKNOWN": 7
+  },
+  "row_count": 1944,
+  "status": "PASS"
+}
