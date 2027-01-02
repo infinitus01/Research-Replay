@@ -1,0 +1,90 @@
+{
+  "rows": 23040,
+  "stats": {
+    "repeat": {
+      "rows": 4608,
+      "semantic_fail": 0,
+      "payload_fail": 0,
+      "equal_payload_semantic_fail": 0
+    },
+    "reuse": {
+      "rows": 4608,
+      "semantic_fail": 0,
+      "payload_fail": 0,
+      "equal_payload_semantic_fail": 0
+    },
+    "stale": {
+      "rows": 4608,
+      "semantic_fail": 4608,
+      "payload_fail": 3396,
+      "equal_payload_semantic_fail": 1212
+    },
+    "wrong_policy": {
+      "rows": 4608,
+      "semantic_fail": 4608,
+      "payload_fail": 3150,
+      "equal_payload_semantic_fail": 1458
+    },
+    "wrong_axis": {
+      "rows": 4608,
+      "semantic_fail": 4608,
+      "payload_fail": 3020,
+      "equal_payload_semantic_fail": 1588
+    }
+  },
+  "repeat_preparations": 4608,
+  "reuse_preparations": 1536,
+  "witness": {
+    "v": [
+      null,
+      -1,
+      -1,
+      null
+    ],
+    "axis": "row",
+    "policy": "omit",
+    "t": -1,
+    "expected": [
+      "B",
+      "row",
+      "omit",
+      [
+        [
+          "PASS",
+          [
+            "B1"
+          ],
+          0
+        ],
+        [
+          "PASS",
+          [
+            "B2"
+          ],
+          0
+        ]
+      ]
+    ],
+    "observed": [
+      "B",
+      "column",
+      "omit",
+      [
+        [
+          "PASS",
+          [
+            "B2"
+          ],
+          0
+        ],
+        [
+          "PASS",
+          [
+            "B1"
+          ],
+          0
+        ]
+      ]
+    ]
+  }
+}

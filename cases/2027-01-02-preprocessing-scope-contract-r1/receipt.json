@@ -1,0 +1,197 @@
+{
+  "cases": [
+    {
+      "receipt": {
+        "generation": "B",
+        "axis": "row",
+        "policy": "omit"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "receipt": {
+        "generation": "B",
+        "axis": "row",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "B",
+        "axis": "row"
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "receipt": {
+        "generation": "B",
+        "axis": "column",
+        "policy": "omit"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "B",
+        "axis": "column",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "B",
+        "axis": "column"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "B",
+        "policy": "omit"
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "receipt": {
+        "generation": "B",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "B"
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "axis": "row",
+        "policy": "omit"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "axis": "row",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "axis": "row"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "axis": "column",
+        "policy": "omit"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "axis": "column",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "axis": "column"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "policy": "omit"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "generation": "A"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "axis": "row",
+        "policy": "omit"
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "receipt": {
+        "axis": "row",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "axis": "row"
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "receipt": {
+        "axis": "column",
+        "policy": "omit"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "axis": "column",
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "axis": "column"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {
+        "policy": "omit"
+      },
+      "verdict": "UNKNOWN"
+    },
+    {
+      "receipt": {
+        "policy": "propagate"
+      },
+      "verdict": "FAIL"
+    },
+    {
+      "receipt": {},
+      "verdict": "UNKNOWN"
+    }
+  ],
+  "counts": {
+    "PASS": 1,
+    "FAIL": 19,
+    "UNKNOWN": 7
+  }
+}
