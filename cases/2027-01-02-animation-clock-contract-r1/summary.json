@@ -1,0 +1,57 @@
+{
+  "correct": {
+    "contract_fail": 0,
+    "endpoint_only_false_pass_maps": 0,
+    "payload_equal_but_contract_fail": 0,
+    "payload_mismatch": 0,
+    "policy_mismatch": 0,
+    "revision_mismatch": 0,
+    "rows": 2079,
+    "sample_mismatch": 0,
+    "time_mismatch": 0
+  },
+  "nearest_discrete": {
+    "contract_fail": 1386,
+    "endpoint_only_false_pass_maps": 42,
+    "payload_equal_but_contract_fail": 1113,
+    "payload_mismatch": 273,
+    "policy_mismatch": 1386,
+    "revision_mismatch": 0,
+    "rows": 2079,
+    "sample_mismatch": 672,
+    "time_mismatch": 0
+  },
+  "raw_presentation": {
+    "contract_fail": 1674,
+    "endpoint_only_false_pass_maps": 54,
+    "payload_equal_but_contract_fail": 634,
+    "payload_mismatch": 1040,
+    "policy_mismatch": 0,
+    "revision_mismatch": 0,
+    "rows": 2079,
+    "sample_mismatch": 1360,
+    "time_mismatch": 1674
+  },
+  "rounded_source_time": {
+    "contract_fail": 1764,
+    "endpoint_only_false_pass_maps": 63,
+    "payload_equal_but_contract_fail": 903,
+    "payload_mismatch": 861,
+    "policy_mismatch": 0,
+    "revision_mismatch": 0,
+    "rows": 2079,
+    "sample_mismatch": 1260,
+    "time_mismatch": 1764
+  },
+  "stale_identity_map": {
+    "contract_fail": 2079,
+    "endpoint_only_false_pass_maps": 63,
+    "payload_equal_but_contract_fail": 1039,
+    "payload_mismatch": 1040,
+    "policy_mismatch": 0,
+    "revision_mismatch": 2079,
+    "rows": 2079,
+    "sample_mismatch": 1360,
+    "time_mismatch": 1674
+  }
+}

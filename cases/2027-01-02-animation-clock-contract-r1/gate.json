@@ -1,0 +1,97 @@
+[
+  {
+    "actual": "PASS",
+    "expected": "PASS",
+    "name": "intact"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "missing_source_time"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "unknown_source_time"
+  },
+  {
+    "actual": "FAIL",
+    "expected": "FAIL",
+    "name": "changed_source_time"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "missing_revision"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "unknown_revision"
+  },
+  {
+    "actual": "FAIL",
+    "expected": "FAIL",
+    "name": "changed_revision"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "missing_sample_policy"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "unknown_sample_policy"
+  },
+  {
+    "actual": "FAIL",
+    "expected": "FAIL",
+    "name": "changed_sample_policy"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "missing_sample_receipt"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "unknown_sample_receipt"
+  },
+  {
+    "actual": "FAIL",
+    "expected": "FAIL",
+    "name": "changed_sample_receipt"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "missing_asset_version"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "unknown_asset_version"
+  },
+  {
+    "actual": "FAIL",
+    "expected": "FAIL",
+    "name": "changed_asset_version"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "missing_asset_id"
+  },
+  {
+    "actual": "UNKNOWN",
+    "expected": "UNKNOWN",
+    "name": "unknown_asset_id"
+  },
+  {
+    "actual": "FAIL",
+    "expected": "FAIL",
+    "name": "changed_asset_id"
+  }
+]

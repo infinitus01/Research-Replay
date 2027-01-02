@@ -1,0 +1,8 @@
+{
+  "exact_independent_integer_oracle": "PASS",
+  "rows": 10395,
+  "summary": "PASS",
+  "tamper_rejected": 4,
+  "tamper_total": 4,
+  "unique_coverage": "PASS"
+}
