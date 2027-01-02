@@ -1,0 +1,5 @@
+{
+  "oracle": "integer dyadic nearest-even; exact rational interval inclusion",
+  "rows": 2016,
+  "status": "PASS"
+}

@@ -1,0 +1,11 @@
+{
+  "guard_unknown": 352,
+  "guard_wrong": 0,
+  "input_conversion_changed_exact": 144,
+  "naive_false_defined": 0,
+  "naive_wrong_or_unavailable": 64,
+  "order_dependent_threshold_groups": 34,
+  "original_undefined": 288,
+  "rows": 2016,
+  "threshold_groups": 336
+}
